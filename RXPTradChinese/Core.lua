@@ -55,6 +55,10 @@ end
 
 ns.CHARS, ns.TWVARIANTS, ns.PHRASES, ns.FIXES = nil, nil, nil, nil
 
+-- ZoneFix.lua needs these to tell a variant-form difference (溼 / 濕) from a
+-- different word altogether (北 / 南), which must never be "corrected".
+ns.VariantMap = twMap
+
 ----------------------------------------------------------------------
 -- the converter
 ----------------------------------------------------------------------
@@ -137,6 +141,22 @@ end
 
 ns.Convert = convert
 
+function ns.ClearCache()
+    cache = {}
+    cacheCount = 0
+end
+
+-- EnCore.lua loads after this file and installs the English path.  Resolve it
+-- at call time so hooks work whether or not that file is present.
+local function display(s)
+    local f = ns.TranslateDisplay
+    local out = f and f(s) or convert(s)
+    -- swap variant place-name spellings for the client's own (ZoneFix.lua)
+    local fix = ns.FixPlaces
+    if fix then out = fix(out) end
+    return out
+end
+
 ----------------------------------------------------------------------
 -- hook RXP's display path
 ----------------------------------------------------------------------
@@ -148,7 +168,7 @@ local function hookStepText()
     local orig = RXP.ReplaceNpcIds
     RXP.ReplaceNpcIds = function(text, element)
         local r = orig(text, element)
-        if type(r) == "string" then return convert(r) end
+        if type(r) == "string" then return display(r) end
         return r
     end
     hooked.steps = true
@@ -164,7 +184,7 @@ local function hookMenuNames()
             if type(key) ~= "string" then return nil end
             local v = existing[key]
             if v then return v end
-            v = convert(key)
+            v = display(key)
             if v == key then return nil end
             rawset(t, key, v)
             return v
@@ -179,7 +199,7 @@ local function hookGuideName()
     local orig = RXP.GetGuideName
     RXP.GetGuideName = function(...)
         local r = orig(...)
-        if type(r) == "string" then return convert(r) end
+        if type(r) == "string" then return display(r) end
         return r
     end
     hooked.name = true
@@ -193,7 +213,7 @@ local function hookHeader()
     if not fs or type(fs.SetText) ~= "function" then return end
     local orig = fs.SetText
     fs.SetText = function(self, txt, ...)
-        if type(txt) == "string" then txt = convert(txt) end
+        if type(txt) == "string" then txt = display(txt) end
         return orig(self, txt, ...)
     end
     hooked.header = true
@@ -215,20 +235,150 @@ f:SetScript("OnEvent", function(self)
 end)
 
 ----------------------------------------------------------------------
--- /rxptc  — status and a quick self-test
+-- SavedVariables
+----------------------------------------------------------------------
+local sv = CreateFrame("Frame")
+sv:RegisterEvent("ADDON_LOADED")
+sv:SetScript("OnEvent", function(self, _, name)
+    if name ~= addonName then return end
+    RXPTC_Official = RXPTC_Official or {}   -- official zhTW names, by id
+    RXPTC_Harvest  = RXPTC_Harvest  or {}   -- display text still in English
+    self:UnregisterAllEvents()
+end)
+
+----------------------------------------------------------------------
+-- a window to copy the harvest out of
+----------------------------------------------------------------------
+local exportFrame
+
+local function showExport(body, count)
+    if not exportFrame then
+        local f = CreateFrame("Frame", "RXPTCExport", UIParent, "BasicFrameTemplateWithInset")
+        f:SetSize(620, 460)
+        f:SetPoint("CENTER")
+        f:SetMovable(true)
+        f:EnableMouse(true)
+        f:RegisterForDrag("LeftButton")
+        f:SetScript("OnDragStart", f.StartMoving)
+        f:SetScript("OnDragStop", f.StopMovingOrSizing)
+        f.title = f:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+        f.title:SetPoint("TOP", 0, -6)
+
+        local hint = f:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+        hint:SetPoint("TOPLEFT", 14, -28)
+        hint:SetText("點一下內容，按 Ctrl+A 全選、Ctrl+C 複製")
+        f.hint = hint
+
+        local scroll = CreateFrame("ScrollFrame", "RXPTCExportScroll", f,
+                                   "UIPanelScrollFrameTemplate")
+        scroll:SetPoint("TOPLEFT", 14, -46)
+        scroll:SetPoint("BOTTOMRIGHT", -34, 14)
+
+        local edit = CreateFrame("EditBox", nil, scroll)
+        edit:SetMultiLine(true)
+        edit:SetFontObject("ChatFontNormal")
+        edit:SetWidth(560)
+        edit:SetAutoFocus(false)
+        edit:SetScript("OnEscapePressed", function() f:Hide() end)
+        scroll:SetScrollChild(edit)
+        f.edit = edit
+        exportFrame = f
+    end
+    exportFrame.title:SetText(("RXP 繁化 — 未翻譯字串 %d 筆"):format(count))
+    exportFrame.edit:SetText(body)
+    exportFrame:Show()
+    exportFrame.edit:SetFocus()
+    exportFrame.edit:HighlightText()
+end
+
+----------------------------------------------------------------------
+-- /rxptc
 ----------------------------------------------------------------------
 SLASH_RXPTC1 = "/rxptc"
 SlashCmdList["RXPTC"] = function(msg)
     local function say(s) print("|cff46bf72RXP 繁化|r " .. s) end
     msg = msg and msg:match("^%s*(.-)%s*$") or ""
-    if msg ~= "" then
-        say(msg .. "  ->  " .. convert(msg))
+    local cmd, rest = msg:match("^(%S*)%s*(.-)$")
+
+    if cmd == "harvest" then
+        local n = 0
+        for _ in pairs(RXPTC_Harvest or {}) do n = n + 1 end
+        say(("偵測到的未翻譯字串：%d 筆"):format(n))
+        say("用 /rxptc export 開視窗複製出來給我")
+        return
+
+    elseif cmd == "places" and rest == "export" then
+        local list = ns.AuditPlaceNames and ns.AuditPlaceNames() or {}
+        local rows = {}
+        for i = 1, #list do rows[#rows+1] = list[i].raw .. "\t" .. list[i].out end
+        if #rows == 0 then say("沒有對不上的地名") return end
+        showExport(table.concat(rows, "\n"), #rows)
+        return
+
+    elseif cmd == "export" then
+        local rows, n = {}, 0
+        for text, row in pairs(RXPTC_Harvest or {}) do
+            n = n + 1
+            rows[#rows + 1] = ("%d\t%s\t%s"):format(row.n or 1, row.how or "?", text)
+        end
+        table.sort(rows, function(a, b)
+            return (tonumber(a:match("^%d+")) or 0) > (tonumber(b:match("^%d+")) or 0)
+        end)
+        if n == 0 then
+            say("目前沒有偵測到未翻譯的字串")
+            return
+        end
+        showExport(table.concat(rows, "\n"), n)
+        return
+
+    elseif cmd == "reset" then
+        RXPTC_Harvest = {}
+        say("偵測紀錄已清空")
+        return
+
+    elseif cmd == "places" then
+        local n, _, _ = ns.PlaceNameStats and ns.PlaceNameStats() or 0
+        say(("客戶端官方地名清單：%d 筆"):format(n or 0))
+        local list = ns.AuditPlaceNames and ns.AuditPlaceNames()
+        if not list then
+            say("讀不到 RXP 的攻略清單（RXPDB.guides）")
+            return
+        end
+        if #list == 0 then
+            say("攻略清單裡的地名全部都對得上官方名稱，沒有要修的")
+            return
+        end
+        say(("客戶端不認得的地名：%d 個，用 /rxptc places export 複製出來"):format(#list))
+        for i = 1, math.min(#list, 12) do
+            say(("  %s  ->  %s"):format(list[i].raw, list[i].out))
+        end
+        if #list > 12 then say(("  …另外還有 %d 個"):format(#list - 12)) end
+        return
+
+    elseif cmd == "forget" then
+        RXPTC_Official = {}
+        if ns.ClearCache then ns.ClearCache() end
+        say("官方譯名快取已清空，下次顯示時會重新向遊戲查詢")
+        return
+
+    elseif msg ~= "" then
+        local f = ns.TranslateDisplay or convert
+        say(msg .. "  ->  " .. f(msg))
         return
     end
-    say(("字典：單字 %d、台灣變體 %d、詞組 %d"):format(nChars, nTw, nPhrases))
+
+    local c = ns.EnCounts or {}
+    local s = ns.EnStats or {}
+    say(("簡繁字典：單字 %d、台灣變體 %d、詞組 %d"):format(nChars, nTw, nPhrases))
+    say(("英翻中：選單 %d、句型 %d、NPC譯名 %d、片段 %d"):format(
+        c.menu or 0, c.tpl or 0, c.names or 0, c.frag or 0))
+    say(("官方譯名來源：任務 %d、目標 %d、道具 %d、地名 %d"):format(
+        c.quest or 0, c.objective or 0, c.item or 0, c.zone or 0))
     say(("掛鉤：步驟 %s｜選單 %s｜攻略名 %s｜標題 %s"):format(
         hooked.steps and "OK" or "未掛", hooked.menu and "OK" or "未掛",
         hooked.name and "OK" or "未掛", hooked.header and "OK" or "未掛"))
+    say(("本次已翻譯：選單 %d、句型 %d、片段 %d、未命中 %d"):format(
+        s.menu or 0, s.tpl or 0, s.frag or 0, s.none or 0))
     say("測試：无限指南 22-30级  ->  " .. convert("无限指南 22-30级"))
-    say("用法：/rxptc <要測試的文字>")
+    say("指令：/rxptc <文字>｜harvest｜export｜reset｜forget")
 end
