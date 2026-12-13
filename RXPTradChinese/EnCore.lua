@@ -27,6 +27,9 @@ text splices an unrelated item into the sentence.
 -- load the tab-separated blobs
 ----------------------------------------------------------------------
 local TPL, MENU, FIXED, PLAIN, NAMES, NAMES2, FRAG = {}, {}, {}, {}, {}, {}, {}
+-- English place names mined from the corpus; RXP's own zhCN leaves some of
+-- them untranslated ("18-21级 The Barrens"), so the sweep needs them
+local ZONEEN = {}
 local NAMEFIX, NAMEFIXS = {}, {}
 local RULES = {}   -- ordered: { pattern, replacement, resolveTail }
 local IDQ, IDO, IDI, ZONE = {}, {}, {}, {}
@@ -64,6 +67,7 @@ if ns.RULES then
 end
 local nNames = loadTSV(ns.NAMES, NAMES)
 local nNames2= loadTSV(ns.NAMES2, NAMES2)
+local nZoneEn= loadTSV(ns.ZONEEN, ZONEEN)
 local nFrag  = loadTSV(ns.FRAG,  FRAG)
 local nIdq   = loadTSV(ns.IDQ,   IDQ)
 local nIdo   = loadTSV(ns.IDO,   IDO)          -- value looks like "840:2"
@@ -71,7 +75,7 @@ local nIdi   = loadTSV(ns.IDI,   IDI)
 local nZone  = loadTSV(ns.ZONE,  ZONE)
 
 ns.TPL, ns.MENU, ns.FIXED, ns.PLAIN = nil, nil, nil, nil
-ns.NAMES, ns.NAMES2, ns.FRAG = nil, nil, nil
+ns.NAMES, ns.NAMES2, ns.FRAG, ns.ZONEEN = nil, nil, nil, nil
 ns.NAMEFIX, ns.NAMEFIXS = nil, nil
 ns.RULES = nil
 ns.IDQ, ns.IDO, ns.IDI, ns.ZONE = nil, nil, nil, nil
@@ -526,6 +530,7 @@ local function buildSweep()
     end
     add(NAMES)
     add(NAMES2)
+    add(ZONEEN)
     for _, list in pairs(sweepIdx) do
         table.sort(list, function(a, b) return #a > #b end)
     end
@@ -940,8 +945,21 @@ local function translateOne(text)
     if stripped ~= "" then
         local w, h = wholeLine(unlocalise(stripped))
         if not w then w, h = wholeLine(stripped) end
+        -- RXP marks guides it considers unused with a leading asterisk, and
+        -- one extra character is enough to miss the table
+        local star = ""
+        if not w then
+            local bare = stripped:match("^%*%s*(.+)$")
+            if bare then
+                w, h = wholeLine(bare)
+                if w then star = stripped:sub(1, #stripped - #bare) end
+            end
+        end
         if w then
-            w = fixNames(w)
+            -- RXP's own zhCN leaves words untranslated too ("18-21级 The
+            -- Barrens"), so a finished line still gets the known-term sweep
+            w = sweepEnglish(w)
+            w = star .. fixNames(w)
             if ns.Convert then w = ns.Convert(w) end
             local out = icons .. w
             if lead ~= "" or trail ~= "" then out = lead .. out .. trail end
