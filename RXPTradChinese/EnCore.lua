@@ -26,7 +26,9 @@ text splices an unrelated item into the sentence.
 ----------------------------------------------------------------------
 -- load the tab-separated blobs
 ----------------------------------------------------------------------
-local TPL, MENU, NAMES, NAMES2, FRAG = {}, {}, {}, {}, {}
+local TPL, MENU, FIXED, PLAIN, NAMES, NAMES2, FRAG = {}, {}, {}, {}, {}, {}, {}
+local NAMEFIX, NAMEFIXS = {}, {}
+local RULES = {}   -- ordered: { pattern, replacement, resolveTail }
 local IDQ, IDO, IDI, ZONE = {}, {}, {}, {}
 
 local function loadTSV(blob, target, asNumber)
@@ -44,6 +46,22 @@ end
 
 local nTpl   = loadTSV(ns.TPL,   TPL)
 local nMenu  = loadTSV(ns.MENU,  MENU)
+local nFixed = loadTSV(ns.FIXED, FIXED)
+local nPlain = loadTSV(ns.PLAIN, PLAIN)
+local nNfix  = loadTSV(ns.NAMEFIX, NAMEFIX)
+local nNfixS = loadTSV(ns.NAMEFIXS, NAMEFIXS)
+
+-- RULES is an ordered list, so it cannot go through loadTSV's hash table
+local nRules = 0
+if ns.RULES then
+    for line in ns.RULES:gmatch("[^\n]+") do
+        local pat, rep, flag = line:match("^([^\t]+)\t([^\t]+)\t([01])$")
+        if pat then
+            nRules = nRules + 1
+            RULES[nRules] = { pat, rep, flag == "1" }
+        end
+    end
+end
 local nNames = loadTSV(ns.NAMES, NAMES)
 local nNames2= loadTSV(ns.NAMES2, NAMES2)
 local nFrag  = loadTSV(ns.FRAG,  FRAG)
@@ -52,7 +70,10 @@ local nIdo   = loadTSV(ns.IDO,   IDO)          -- value looks like "840:2"
 local nIdi   = loadTSV(ns.IDI,   IDI)
 local nZone  = loadTSV(ns.ZONE,  ZONE)
 
-ns.TPL, ns.MENU, ns.NAMES, ns.NAMES2, ns.FRAG = nil, nil, nil, nil, nil
+ns.TPL, ns.MENU, ns.FIXED, ns.PLAIN = nil, nil, nil, nil
+ns.NAMES, ns.NAMES2, ns.FRAG = nil, nil, nil
+ns.NAMEFIX, ns.NAMEFIXS = nil, nil
+ns.RULES = nil
 ns.IDQ, ns.IDO, ns.IDI, ns.ZONE = nil, nil, nil, nil
 
 ----------------------------------------------------------------------
@@ -472,12 +493,218 @@ local function fragmentPass(text, names, warns, picked)
 end
 
 ----------------------------------------------------------------------
+-- final sweep: known English terms left in an otherwise translated line
+----------------------------------------------------------------------
+-- RXP's own zhCN text leaves some words in English ("拾取他的 Head"), so a
+-- template can match and still produce a half-English line.  Every name the
+-- addon knows is swept over the finished string, longest match first, at word
+-- boundaries so a term is never cut out of the middle of another word.
+local ASCIIWORD_SWEEP = "[A-Za-z][A-Za-z][A-Za-z]"
+local sweepIdx, sweepMap
+
+local function buildSweep()
+    sweepIdx, sweepMap = {}, {}
+    local function add(src)
+        for en, tw in pairs(src) do
+            if #en >= 3 and not sweepMap[en] then
+                sweepMap[en] = tw
+                local w = en:match("^[%a']+")
+                if w then
+                    w = w:lower()
+                    local list = sweepIdx[w]
+                    if not list then list = {}; sweepIdx[w] = list end
+                    list[#list + 1] = en
+                end
+            end
+        end
+    end
+    add(NAMES)
+    add(NAMES2)
+    for _, list in pairs(sweepIdx) do
+        table.sort(list, function(a, b) return #a > #b end)
+    end
+end
+
+local function sweepEnglish(text)
+    if not sweepIdx or not text:find(ASCIIWORD_SWEEP) then return text end
+    local out = {}
+    local i, n = 1, #text
+    while i <= n do
+        -- step over colour and texture markup, which is ASCII but not words
+        local c = text:sub(i, i)
+        if c == "|" then
+            local nxt = text:sub(i + 1, i + 1)
+            if nxt == "T" then
+                local e = text:find("|t", i + 2, true)
+                if e then out[#out + 1] = text:sub(i, e + 1); i = e + 2
+                else out[#out + 1] = text:sub(i); break end
+            elseif nxt == "c" then
+                local tag = text:match("^|cRXP_%u+_", i) or text:match("^|c%x%x%x%x%x%x%x%x", i)
+                if tag then out[#out + 1] = tag; i = i + #tag
+                else out[#out + 1] = "|"; i = i + 1 end
+            elseif nxt == "r" then
+                out[#out + 1] = "|r"; i = i + 2
+            else
+                out[#out + 1] = "|"; i = i + 1
+            end
+        else
+            local ws, we = text:find("[%a']+", i)
+            if not ws then out[#out + 1] = text:sub(i); break end
+            local brace = text:find("|", i, true)
+            if brace and brace < ws then
+                out[#out + 1] = text:sub(i, brace - 1); i = brace
+            else
+                out[#out + 1] = text:sub(i, ws - 1)
+                local cands = sweepIdx[text:sub(ws, we):lower()]
+                local matched = false
+                if cands then
+                    for k = 1, #cands do
+                        local cand = cands[k]
+                        if text:sub(ws, ws + #cand - 1) == cand then
+                            local after = ws + #cand
+                            local nxt = text:sub(after, after)
+                            if nxt == "" or not nxt:match("[%a']") then
+                                out[#out + 1] = sweepMap[cand]
+                                i = after
+                                matched = true
+                                break
+                            end
+                        end
+                    end
+                end
+                if not matched then
+                    out[#out + 1] = text:sub(ws, we)
+                    i = we + 1
+                end
+            end
+        end
+    end
+    return table.concat(out)
+end
+
+----------------------------------------------------------------------
+-- mainland name -> Taiwan name
+----------------------------------------------------------------------
+-- A whole-line translation carries RXP's zhCN names, and most of those differ
+-- from the Taiwan ones.  Longest match first so a short name nested in a
+-- longer one does not win.
+local nfixIdx
+
+local function buildNameFix()
+    nfixIdx = {}
+    for cn in pairs(NAMEFIX) do
+        local head = cn:sub(1, 3)          -- one UTF-8 character
+        local list = nfixIdx[head]
+        if not list then list = {}; nfixIdx[head] = list end
+        list[#list + 1] = cn
+    end
+    for _, list in pairs(nfixIdx) do
+        table.sort(list, function(a, b) return #a > #b end)
+    end
+end
+
+local function fixNames(text)
+    if not nfixIdx or text == "" then return text end
+    local out, i, n = {}, 1, #text
+    while i <= n do
+        local b = text:byte(i)
+        local len = (b < 0x80 and 1) or (b < 0xE0 and 2) or (b < 0xF0 and 3) or 4
+        local cands = (len == 3) and nfixIdx[text:sub(i, i + 2)] or nil
+        local hit
+        if cands then
+            for k = 1, #cands do
+                local cn = cands[k]
+                if text:sub(i, i + #cn - 1) == cn then hit = cn; break end
+            end
+        end
+        -- a two-character name only counts when it stands alone, so it is
+        -- never cut out of the middle of a longer word
+        if not hit and len == 3 then
+            local two = text:sub(i, i + 5)
+            if NAMEFIXS[two] then
+                local prevB = (i > 1) and text:byte(i - 1) or 0
+                local nextB = text:byte(i + 6) or 0
+                if prevB < 0xE0 and nextB < 0xE0 then
+                    out[#out + 1] = NAMEFIXS[two]
+                    i = i + 6
+                    hit = true
+                    len = 0
+                end
+            end
+        end
+        if hit and len ~= 0 then
+            out[#out + 1] = NAMEFIX[hit]
+            i = i + #hit
+        elseif not hit then
+            out[#out + 1] = text:sub(i, i + len - 1)
+            i = i + len
+        end
+    end
+    return table.concat(out)
+end
+
+----------------------------------------------------------------------
+-- prefix rules: translate the verb, keep the name
+----------------------------------------------------------------------
+-- "Accept Chen's Empty Keg" matches no template, because that quest is not in
+-- the id map.  Rewriting the verb alone gives "接受任務 Chen's Empty Keg",
+-- which reads; the name is then put through the usual lookup in case it is
+-- known after all.
+local function applyRules(text)
+    for i = 1, #RULES do
+        local rule = RULES[i]
+        local tail = text:match(rule[1])
+        if tail then
+            local body = tail
+            if rule[3] then
+                local spans = fragmentPass(tail, nil, nil, {})
+                local bare = stripEdges(spans)
+                local tw = twName(bare)
+                -- After "Accept" / "Turn in" the tail IS a quest name, so the
+                -- id maps are safe here; twName leaves them out because a
+                -- place name can share a quest's title.
+                if not tw then
+                    local id = IDQ[bare]
+                    if id then tw = official("Q", id) end
+                end
+                if not tw then
+                    local id = IDO[bare]
+                    if id then tw = official("O", id) end
+                end
+                body = tw or spans
+            end
+            -- the replacement holds %1 for the tail; escape the tail's own %
+            local out = rule[2]:gsub("%%1", (body:gsub("%%", "%%%%")))
+            return out
+        end
+    end
+    return nil
+end
+
+----------------------------------------------------------------------
 -- the entry point
 ----------------------------------------------------------------------
 local ASCIIWORD = "[A-Za-z][A-Za-z][A-Za-z]"
-local stats = { menu = 0, tpl = 0, frag = 0, none = 0 }
+local stats = { menu = 0, fixed = 0, plain = 0, tpl = 0, rule = 0, frag = 0, none = 0 }
 
 local function translateEnglish(text)
+    local exact = FIXED[text]
+    if exact then
+        stats.fixed = stats.fixed + 1
+        return exact, "fixed"
+    end
+
+    -- Whole line, in the form the hooks actually receive.
+    local whole2 = PLAIN[text]
+    if not whole2 then
+        local bare = text:gsub("%s*<<.*$", "")
+        if bare ~= text then whole2 = PLAIN[bare] end
+    end
+    if whole2 then
+        stats.plain = stats.plain + 1
+        return whole2, "plain"
+    end
+
     -- Guide picker text (group / subgroup / guide name) is matched whole.
     -- RXP may still carry its class filter, so try without it too.
     local whole = MENU[text]
@@ -498,6 +725,12 @@ local function translateEnglish(text)
         local body = fill(tpl, names, warns, textures, picked)
         stats.tpl = stats.tpl + 1
         return body, "tpl"
+    end
+
+    local ruled = applyRules(text)
+    if ruled then
+        stats.rule = stats.rule + 1
+        return ruled, "rule"
     end
 
     local body, changed = fragmentPass(text, names, warns, picked)
@@ -542,29 +775,74 @@ function ns.ClearEnCache()
     memo, memoCount = {}, 0
 end
 
-function ns.TranslateDisplay(text)
-    if type(text) ~= "string" or text == "" then return text end
-    if not visibleText(text):find(ASCIIWORD) then
-        return ns.Convert and ns.Convert(text) or text
-    end
+-- Strings we produced.  RXP re-draws from its own frames, so a translated
+-- string comes back through the hook; without this it would be translated a
+-- second time and, worse, logged as if it were fresh English from a guide.
+local produced = {}
 
+local function translateOne(text)
     local hit = memo[text]
     if hit then return hit end
 
     local result, how = translateEnglish(text)
+    -- RXP's own zhCN leaves some words in English, so known terms are swept
+    -- out of the finished line as well as out of the slots
+    result = sweepEnglish(result)
+    result = fixNames(result)
     -- a mixed string may still hold Simplified characters
     if ns.Convert then result = ns.Convert(result) end
     harvest(text, result, how)
 
-    if memoCount > 8000 then ns.ClearEnCache() end
+    if memoCount > 8000 then
+        ns.ClearEnCache()
+        produced = {}
+    end
     memo[text] = result
+    produced[result] = true
     memoCount = memoCount + 1
     return result
 end
 
+function ns.TranslateDisplay(text)
+    if type(text) ~= "string" or text == "" then return text end
+    if produced[text] then return text end
+    if not visibleText(text):find(ASCIIWORD) then
+        return ns.Convert and ns.Convert(text) or text
+    end
+
+    -- The window header is "name\nsubgroup", and RXP uses newlines inside step
+    -- text too.  Whole-string matching can never hit those, so each line is
+    -- translated on its own.
+    if text:find("\n", 1, true) then
+        local memoed = memo[text]
+        if memoed then return memoed end
+        local out = {}
+        for line in (text .. "\n"):gmatch("([^\n]*)\n") do
+            if line == "" then
+                out[#out + 1] = ""
+            elseif visibleText(line):find(ASCIIWORD) then
+                out[#out + 1] = translateOne(line)
+            else
+                out[#out + 1] = ns.Convert and ns.Convert(line) or line
+            end
+        end
+        local joined = table.concat(out, "\n")
+        memo[text] = joined
+        produced[joined] = true
+        return joined
+    end
+
+    return translateOne(text)
+end
+
+buildSweep()
+buildNameFix()
+
 ns.EnStats = stats
 ns.EnCounts = {
-    tpl = nTpl, menu = nMenu, names = nNames, names2 = nNames2, frag = nFrag,
+    tpl = nTpl, menu = nMenu, fixed = nFixed, plain = nPlain,
+    namefix = nNfix + nNfixS, rules = nRules,
+    names = nNames, names2 = nNames2, frag = nFrag,
     quest = nIdq, objective = nIdo, item = nIdi, zone = nZone,
 }
 
