@@ -744,6 +744,22 @@ end
 local ASCIIWORD = "[A-Za-z][A-Za-z][A-Za-z]"
 local stats = { menu = 0, fixed = 0, plain = 0, tpl = 0, rule = 0, frag = 0, none = 0 }
 
+-- Whole-line tables only, for the stripped form of the line.  RXP hands the
+-- hooks a line with its markup resolved to hex codes and often an icon in
+-- front, so the raw string almost never equals a table key; the key is what is
+-- left once that is taken off.  The values carry their own colours.
+local function wholeLine(text)
+    if text == "" then return nil end
+    local bare = text:gsub("%s*<<.*$", "")
+    local v = FIXED[text] or FIXED[bare]
+    if v then stats.fixed = stats.fixed + 1; return v, "fixed" end
+    v = PLAIN[text] or PLAIN[bare]
+    if v then stats.plain = stats.plain + 1; return v, "plain" end
+    v = MENU[text] or MENU[bare]
+    if v then stats.menu = stats.menu + 1; return v, "menu" end
+    return nil
+end
+
 local function translateEnglish(text)
     local exact = FIXED[text]
     if exact then
@@ -908,6 +924,35 @@ local function translateOne(text)
     local flat = text:sub(#lead + 1, #text - #trail):gsub("%s%s+", " ")
 
     local result, how
+
+    -- Take the line apart the way RXP put it together: any icons it pinned to
+    -- the front, then its colour markup.  What is left is what the whole-line
+    -- tables are keyed on; their values bring their own colours back.
+    local icons, rest = "", flat
+    while true do
+        local s, e = rest:find("^|T[^|]*|t")
+        if not s then break end
+        icons = icons .. rest:sub(s, e)
+        rest = rest:sub(e + 1)
+    end
+    local stripped = visibleText(rest)
+    stripped = stripped:gsub("^%s+", ""):gsub("%s+$", ""):gsub("%s%s+", " ")
+    if stripped ~= "" then
+        local w, h = wholeLine(unlocalise(stripped))
+        if not w then w, h = wholeLine(stripped) end
+        if w then
+            w = fixNames(w)
+            if ns.Convert then w = ns.Convert(w) end
+            local out = icons .. w
+            if lead ~= "" or trail ~= "" then out = lead .. out .. trail end
+            harvest(text, out, h)
+            memo[text] = out
+            produced[out] = true
+            memoCount = memoCount + 1
+            return out
+        end
+    end
+
     local plain = unlocalise(flat)
     if plain ~= flat then
         -- try the guide file's own wording first; if that is not known either,
