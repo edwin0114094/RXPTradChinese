@@ -1732,7 +1732,7 @@ Turn in In Favor of Elune	交任務 月神的恩賜
 Accept Garments of the Moon	接受任務 月光之衣
 Talk to Aldia up stairs	與 |cFF00FF25奧蒂亞|r 對話
 Buy and equip a [Small Throwing Knife]	|cFF0E8312購買並裝備一把|r [小飛刀]
-Talk to Tallonkai Swiftroot atop the Tree	|Tinterface/worldmap/chatbubble_64grey.blp:20|在樹頂上與 |cFF00FF25塔隆凱·捷根|r 對話
+Talk to Tallonkai Swiftroot atop the Tree	在樹頂上與 |cFF00FF25塔隆凱·捷根|r 對話
 Accept Twisted Hatred	接受任務 扭曲的仇恨
 Accept The Emerald Dreamcatcher	接受任務 翡翠攝夢符
 Talk to Jeena Featherbow	與 |cFF00FF25吉娜·羽弓|r 對話
@@ -12067,7 +12067,7 @@ Kill Mottled Boars.	擊殺 |cFFFF5722雜斑野豬|r。
 Accept Invaders in Our Home	接受任務 家園裡的入侵者
 Kill the stealthed Northwatch Scouts.	擊殺潛行中的|cFFFF5722北衛軍斥候|r。
 Turn in Invaders in Our Home	交任務 家園裡的入侵者
-Cast |T136218:0.[Summon Imp] to summon your Imp	施放|T136218:0.[召喚小鬼]來召喚你的小鬼
+Cast .[Summon Imp] to summon your Imp	施放.[召喚小鬼]來召喚你的小鬼
 Talk to Galgar and Foreman Thazz'ril.	與 |cFF00FF25戈加爾|r 和 |cFF00FF25工頭塔茲利爾|r 對話。
 Kill Scorpid Workers. Loot them for their [Scorpid Worker Tails].	擊殺|cFFFF5722蠍子|r，拾取[工蠍的尾巴]。
 Click on the sleeping Lazy Peons.	點擊熟睡中的|cFF00FF25懶惰的苦工|r。
@@ -12208,7 +12208,7 @@ Talk to Ruul Eagletalon.	與 |cFF00FF25盧爾·鷹爪|r 對話。
 Kill Plainstriders and Prairie Wolfs. Loot them for the [Plainstrider Talons] and [Prairie Wolf Paw].	擊殺|cFFFF5722平原陸行鳥|r和|cFFFF5722草原狼|r，拾取[|cFF00BCD4平原陸行鳥的爪子|r]和[|cFF00BCD4草原狼的爪子|r]。
 Kill Palemane Gnolls.	擊殺|cFFFF5722白鬃豺狼人|r。
 Keep an eye out for the rares Snagglespear and Arra'chea (they give a quest's worth of experience).	|cFFFCDC00留意稀有怪物 |cFFFF5722斷矛|r 和 |cFFFF5722阿蘭其亞|r （它們給予任務級別的經驗）|r。
-Kill Swoops. Loot them for the |T135992:0[Trophy Swoop Quills].	擊殺|cFFFF5722猛鷲，從其身上拾取|T135992:0|r[|cFF00BCD4猛鷲的羽毛|r]。
+Kill Swoops. Loot them for the [Trophy Swoop Quills].	擊殺|cFFFF5722猛鷲|r，從其身上拾取[|cFF00BCD4猛鷲的羽毛|r]。
 You don't need to complete this quest at this point	你現在不需要完成這個任務
 Kill Plainstrider and Wolfs. Loot them for the [Plainstrider Talons] and [Prairie Wolf Paw].	擊殺|cFFFF5722平原陸行鳥|r和|cff00ecff狼|r，從其身上拾取[|cFF00BCD4平原陸行鳥的爪子|r]和[|cFF00BCD4草原狼的爪子|r]。
 Use the [Winterhoof Cleansing Totem] next to the well	|cFFFCDC00在井旁使用|r [淨化冰蹄之井圖騰]|cFFFCDC00|r
@@ -17066,8 +17066,7 @@ Level up your [Cooking] using the [Chunks of Boar Meat] you farmed earlier. Leve
 Talk to Silva Fil'naveth	與 |cFF00FF25希爾瓦·菲納雯斯|r 對話
 Fly to Rut'theran Village	飛往魯瑟蘭村
 It will be faster this way so you don't need to swim for a longer time	|cFFFCDC00這樣會更快，你就不用遊那麼久了|r
-Buy |T133046:0|[Rock Hammer] if you can afford it	|cFF0E8312如果買得起，|r|cFF0E8312就購買一把|r |T133046:0|[巨型石錘]
-Buy |T133052:0|[Hammer] if you can afford it	|cFF0E8312如果買得起，|r|cFF0E8312就購買一把|r |T133052:0|[錘子]
+Buy [Hammer] if you can afford it	|cFF0E8312如果買得起，|r|cFF0E8312就購買一把|r [錘子]
 Buy a [Reinforced Bow]	|cFF0E8312購買|r [強化弓]
 Discover the Furbolg Camp	探索熊怪營地
 Kill Darkshore Threshers. Loot them for their Eyes	擊殺|cFFFF5722黑海岸蛇頸龍|r並從它們身上拾取|cFF00BCD4眼睛|r
@@ -33084,6 +33083,43 @@ to deathskip out of Orgrimmar	通過死亡跳出奧格瑞瑪
 Travel south alongside the river toward Far Watch Post	沿著河流向南前往遠望崗哨
 Skip this quest for now if it won't drop	如果任務物品沒有掉落，暫時跳過這個任務
 This quest is VERY difficult to solo. Skip it if you can't find a group	這個任務單人完成非常困難，如果找不到隊伍就跳過
+This is a pre-quest for "The New Plague"	這是 "The New Plague" 的前置任務
+This does not need to be finished now	這個現在不用做完
+You can collect plenty of these at the end of the dungeon as well	副本最後也能收集到很多
+Wait for the roleplay. -- Probably skipping this quest.	等待劇情演出。-- 這個任務大概會跳過。
+Skip this step if you are unable to find a group for him	如果找不到隊伍打他，就跳過這一步
+She walks around slightly in the Royal Gallery	她會在皇家迴廊一帶走動
+NOTE: This quest does NOT give bonus XP similar to other dungeon quests, and takes significantly longer to complete. Consider skipping this quest if your group agrees	注意：這個任務不像其他副本任務那樣給額外經驗，而且花的時間長很多。如果隊友同意，可以考慮跳過
+If you just trained earlier, skip this step	如果你剛才已經學過技能，就跳過這一步
+If there is too much competition and you cannot complete this quest quickly, feel free to skip this step	如果搶怪的人太多、沒辦法快速完成，可以直接跳過這一步
+Die at the exact location indicated by the arrow, then respawn at the graveyard.	在箭頭指示的確切位置死亡，然後在墓地復活。
+You won't complete this quest in this guide	這份指南不會做完這個任務
+You can do this after you've killed him	殺掉他之後再做這個
+Whilst you're doing this, start opening the Website Unstuck tool, and select your character. Do NOT confirm it yet though	做這件事的同時，先開啟官網的脫離卡死（Unstuck）工具並選好角色，但先不要按確認
+Wait for quest credit before the deathskip.	等任務計數跳了再做死亡傳送。
+Use the [Unfilled Red Waterskin] at Stonewatch Falls	在石堡瀑布使用 [Unfilled Red Waterskin]
+Use [Hissing Serum] by the worm upstairs	在樓上的蟲子旁使用 [Hissing Serum]
+These can be difficult to see	這些東西不太好找
+Swim over to Menethil Harbor	游到米奈希爾港
+Skip this step if you are level 18 or above	如果你已經 18 級以上，就跳過這一步
+Repair your equipment.	修理你的裝備。
+Only turn in now for an off-hand upgrade	只有在需要副手裝升級時才現在交任務
+NOTE: Itemrack currently can cause problems after logout skipping where your ingame UI freezes. Make sure to disable the addon or make a /reload command you can click when/if that happens	注意：Itemrack 這個插件目前在登出傳送後可能導致介面卡住。請先停用它，或是準備一個能隨時點的 /reload 巨集
+Keep an eye out for this. It can spawn in many different locations and be hard to see	留意一下，它的刷新點很多而且不好找
+It is recommended to do this in a group of at least 3 players	建議至少 3 人組隊再做
+If possible, have somebody in your group share the following quest	如果可以，請隊友分享下面這個任務
+Exit the Hall of Thanes. Fastest way is running straight down the corridor from the final boss room	離開領主大廳。最快的方式是從最終首領房間沿著走廊直直往下跑
+Drop down onto the ramp below	往下跳到下面的斜坡
+Do not focus on completing this	不用特別為了完成這個停下來
+Do NOT spirit res! Run back as a [Ghost] into the instance portal	不要在墓地復活！用靈魂狀態跑回副本傳送門
+Die to any mobs inside to get back to the start of the instance faster. The graveyard is right outside the instance portal	故意死在裡面的怪手上，可以更快回到副本入口。墓地就在副本傳送門外面
+Complete this now as you may not have a chance to finish it later	現在就完成，之後可能沒機會了
+Check with your group if they would like to do the quest "Chol'aruk the Ravener" (lvl 20 elite)	問一下隊友要不要做 "Chol'aruk the Ravener" 這個任務（20 級精英）
+Captain Truman is back at the start of the dungeon	Captain Truman 在副本入口那邊
+Be careful of Horde players if you are on a PVP server	如果你在 PVP 伺服器，小心部落玩家
+Approach the body of Edward Heartweaver near Rath'mael	走近 Rath'mael 旁邊 Edward Heartweaver 的屍體
+Another player may have already started the event. If it is in progress, skip this step.	可能已經有別的玩家觸發了這個事件。如果正在進行中，就跳過這一步。
+All the quests are picked up inside the dungeon	所有任務都在副本裡面接
 ]==]
 
 -- Prefix rules, tried in order after the templates: translate the
