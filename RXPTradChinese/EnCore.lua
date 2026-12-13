@@ -913,6 +913,44 @@ local function unlocalise(s)
 end
 ns.Unlocalise = unlocalise
 
+-- RXP's own zhCN, and the imported Chinese packs, leave a bare English
+-- conjunction standing between two translated names: "擊殺 鋼鬃捕獵者 and
+-- 鋼鬃探路者".  Swap it only when Chinese sits on both sides, so an English
+-- sentence that is still waiting to be translated is left alone.
+local CONJ = { [" and "] = " 和 ", [" or "] = " 或 " }
+
+-- the colour markup sits between the name and the conjunction
+-- ("…捕獵者|r and |cFFFF5722鋼鬃…"), so the neighbours have to be read past it
+local function byteBefore(s, i)
+    while i >= 2 and s:sub(i - 1, i) == "|r" do i = i - 2 end
+    return s:byte(i) or 0
+end
+
+local function byteAfter(s, i)
+    while s:sub(i, i + 1) == "|c" do i = i + 10 end
+    return s:byte(i) or 0
+end
+
+local function joinWords(s)
+    if not s:find(" ", 1, true) then return s end
+    for en, tw in pairs(CONJ) do
+        local from = 1
+        while true do
+            local a, b = s:find(en, from, true)
+            if not a or a == 1 then break end
+            local prev = byteBefore(s, a - 1)
+            local nxt = byteAfter(s, b + 1)
+            if prev >= 0x80 and nxt >= 0x80 then
+                s = s:sub(1, a - 1) .. tw .. s:sub(b + 1)
+                from = a + #tw
+            else
+                from = b
+            end
+        end
+    end
+    return s
+end
+
 local function translateOne(text)
     local hit = memo[text]
     if hit then return hit end
@@ -961,7 +999,7 @@ local function translateOne(text)
             w = sweepEnglish(w)
             w = star .. fixNames(w)
             if ns.Convert then w = ns.Convert(w) end
-            local out = icons .. w
+            local out = icons .. joinWords(w)
             if lead ~= "" or trail ~= "" then out = lead .. out .. trail end
             harvest(text, out, h)
             memo[text] = out
@@ -971,22 +1009,28 @@ local function translateOne(text)
         end
     end
 
-    local plain = unlocalise(flat)
-    if plain ~= flat then
+    -- The icons come off here too.  The sentence rules are anchored at the
+    -- start of the line ("^Accept (.+)"), so an icon in front of the verb --
+    -- which is how RXP draws every quest row -- stopped them matching, and
+    -- "Accept 盜竊的蜘蛛" came through with its verb still in English.
+    local plain = unlocalise(rest)
+    if plain ~= rest then
         -- try the guide file's own wording first; if that is not known either,
         -- fall back to the string as RXP handed it over, so a word RXP already
         -- translated is never pushed back into English
         result, how = translateEnglish(plain)
-        if how == "none" then result, how = translateEnglish(flat) end
+        if how == "none" then result, how = translateEnglish(rest) end
     else
-        result, how = translateEnglish(flat)
+        result, how = translateEnglish(rest)
     end
+    if icons ~= "" then result = icons .. result end
     -- RXP's own zhCN leaves some words in English, so known terms are swept
     -- out of the finished line as well as out of the slots
     result = sweepEnglish(result)
     result = fixNames(result)
     -- a mixed string may still hold Simplified characters
     if ns.Convert then result = ns.Convert(result) end
+    result = joinWords(result)
     if lead ~= "" or trail ~= "" then result = lead .. result .. trail end
     harvest(text, result, how)
 
