@@ -52168,6 +52168,7 @@ Silithid Mounds	異種蠍土堆
 Silithid Eggs	異種蠍卵
 Innkeeper Velandra	旅店老闆維蘭德拉
 Forge	勘察員的鋤頭
+Rework	重製版
 Mushrooms	蘑菇
 Be careful as the	小心
 to combine them into the	組合成
