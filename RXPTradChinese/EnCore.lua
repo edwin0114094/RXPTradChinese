@@ -30,6 +30,8 @@ local TPL, MENU, FIXED, PLAIN, NAMES, NAMES2, FRAG = {}, {}, {}, {}, {}, {}, {}
 -- English place names mined from the corpus; RXP's own zhCN leaves some of
 -- them untranslated ("18-21级 The Barrens"), so the sweep needs them
 local ZONEEN = {}
+-- English creature name -> creature id, read out of RXP's own guide files
+local NPCID = {}
 local NAMEFIX, NAMEFIXS = {}, {}
 local RULES = {}   -- ordered: { pattern, replacement, resolveTail }
 local IDQ, IDO, IDI, ZONE = {}, {}, {}, {}
@@ -68,6 +70,7 @@ end
 local nNames = loadTSV(ns.NAMES, NAMES)
 local nNames2= loadTSV(ns.NAMES2, NAMES2)
 local nZoneEn= loadTSV(ns.ZONEEN, ZONEEN)
+local nNpcId = loadTSV(ns.NPCID, NPCID)
 local nFrag  = loadTSV(ns.FRAG,  FRAG)
 local nIdq   = loadTSV(ns.IDQ,   IDQ)
 local nIdo   = loadTSV(ns.IDO,   IDO)          -- value looks like "840:2"
@@ -75,7 +78,7 @@ local nIdi   = loadTSV(ns.IDI,   IDI)
 local nZone  = loadTSV(ns.ZONE,  ZONE)
 
 ns.TPL, ns.MENU, ns.FIXED, ns.PLAIN = nil, nil, nil, nil
-ns.NAMES, ns.NAMES2, ns.FRAG, ns.ZONEEN = nil, nil, nil, nil
+ns.NAMES, ns.NAMES2, ns.FRAG, ns.ZONEEN, ns.NPCID = nil, nil, nil, nil, nil
 ns.NAMEFIX, ns.NAMEFIXS = nil, nil
 ns.RULES = nil
 ns.IDQ, ns.IDO, ns.IDI, ns.ZONE = nil, nil, nil, nil
@@ -186,6 +189,46 @@ local function official(tag, id)
 end
 
 ----------------------------------------------------------------------
+-- creature names, learned from the player's own target
+----------------------------------------------------------------------
+-- RXP's bundled name table is Blizzard's, and the Chinese guide tree does not
+-- cover Forever's new zones, so for those creatures there is nothing to look
+-- up -- except the client itself, which knows every one of them.  The GUID of
+-- anything the player targets carries the creature id, and UnitName gives this
+-- client's own name for it, so the pairs arrive just by playing.
+local function learnUnit(unit)
+    if not UnitGUID or not UnitName then return end
+    local guid = UnitGUID(unit)
+    if not guid then return end
+    local id = guid:match("^Creature%-%d+%-%d+%-%d+%-%d+%-(%d+)")
+            or guid:match("^Vehicle%-%d+%-%d+%-%d+%-%d+%-(%d+)")
+    if not id then return end
+    local name = UnitName(unit)
+    if not name or name == "" then return end
+    local store = RXPTC_Npc
+    if not store then store = {}; RXPTC_Npc = store end
+    if store[id] ~= name then
+        store[id] = name
+        if ns.ClearEnCache then ns.ClearEnCache() end
+    end
+end
+
+if CreateFrame then
+    local f = CreateFrame("Frame")
+    f:RegisterEvent("PLAYER_TARGET_CHANGED")
+    f:RegisterEvent("UPDATE_MOUSEOVER_UNIT")
+    f:SetScript("OnEvent", function(_, e)
+        learnUnit(e == "PLAYER_TARGET_CHANGED" and "target" or "mouseover")
+    end)
+end
+
+function ns.NpcLearned()
+    local n = 0
+    for _ in pairs(RXPTC_Npc or {}) do n = n + 1 end
+    return n
+end
+
+----------------------------------------------------------------------
 -- class names, straight from the client
 ----------------------------------------------------------------------
 local CLASS = {}
@@ -221,6 +264,12 @@ local function lookupName(s)
 
     local c = CLASS[s:lower()]
     if c then return c end
+
+    local nid = NPCID[s]
+    if nid then
+        local learned = RXPTC_Npc and RXPTC_Npc[nid]
+        if learned and learned ~= "" then return learned end
+    end
 
     local id = IDI[s]
     if id then

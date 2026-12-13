@@ -52607,3 +52607,299 @@ Goldenmist Village	金霧村
 Windrunner Village	風行村
 ]==]
 
+ns.NPCID = [==[
+Ailee Farheart	251362
+Rorian the Dayseeker	251361
+Elatrell Featherlight	251368
+Juvenile Vuldrens	250873
+Juvenile Vuldren	250873
+Pesky Cirrusflies	251169
+Pesky Cirrusfly	251169
+Blademaster Ren	251964
+Halaan Hawk Eye	257554
+Halaan Hawk-Eye	257554
+Myriaal Mistwake	263113
+Xyton Silverwind	251373
+Dorii Brightwhisper	251379
+Windshaper Boro	251374
+Tai'ree Farsight	251376
+Destin Thriceforged	251364
+Ventaari Brightwish	251487
+Uualia Suncrest	251537
+Dalia the Collector	251363
+Falorne Fallwind	251371
+Yala Windwatcher	249363
+Al'Aketh Converts	251160
+Roiling Winds	251143
+Al'Aketh Convert	251160
+Cirrusfly Queen	251404
+Minor Manifestation of Earth	5891
+Spirit Healer	6491
+Akeri Duskblade	251389
+Aetheen of the Gales	251366
+Valreaa Valewind	257551
+Bears	250926
+Scrawny Ursera	250926
+Ursera Scavengers	250937
+Ursera Scavenger	250937
+Urs'anah	251115
+Hanaa Nightwind	252095
+Al'Aketh Brutes	251145
+Al'Aketh Neophytes	251448
+Al'Aketh Brute	251145
+Al'Aketh Neophyte	251448
+Malduko Cloudcrush	256935
+Constable Aonda	251523
+Galestriders	251661
+Galestrider	251661
+Veena Vericloud	254358
+Belandiel Farflight	254360
+Rathiril Sunlance	251903
+Miriaan Mistblade	254087
+Nasalanna Windsinger	257020
+Coriella Calmbreeze	254089
+Illaya Amberwind	251902
+Aarnor Galestrike	254082
+Corsan Earthrazer	254088
+Naeluna Swiftmend	254081
+Elayaa Easewind	254084
+Teeri Wellwind	251906
+Indari Sunseam	251993
+Taleen Shimmerthread	251991
+Tephri Thriceforged	257421
+Zerril Softbreeze	251905
+Prideclaws	251245
+Prideclaw	251245
+High Order Apprentices	257521
+High Order Apprentice	257521
+Highlands Bandits	251918
+Highlands Bandit	251918
+Bennic	255534
+Aedi Thriceforged	251913
+Naleeia Tattermend	257018
+Raan Wildwind	263664
+Windshaper Novice Seers	257532
+Windshaper Novice Seer	257532
+Hippogryph Youths	251291
+Hippogryph Protectors	251284
+Hippogryph Matriarch	251261
+Matriarch	251261
+Hippogryph Youth	251291
+Hippogryph Protector	251284
+Vulgara	254589
+Halassa Fernbreeze	257021
+Mendalass Tattermend	257024
+Nyassa Swiftdraught	257019
+Messana Crestwind	257022
+Danarii Bellowveil	252172
+Sania Silverstream	251904
+Shenaan Spellwind	254086
+Fenn Fairweather	251992
+Missionary Jasaan	257065
+Peacekeeper Vaaniel	252155
+Skypriest Aanders	256966
+Al'Aketh Stormcallers	252068
+Al'Aketh Stormcaller	252068
+Living Lightning	251662
+Commander Cyclas	251966
+Fendaal Windstone	273017
+Al'Aketh Assassins	254626
+Al'Aketh Assassin	254626
+Falfaan Halfwind	271465
+Nyalah Brightfire	257006
+Donaal Downbreeze	255940
+Alvarion Windfield	252448
+Lotheluum Starbreeze	252359
+Ealaane Nimbuswalker	259012
+Talaanis Shadowsong	252476
+Valennia Stormfist	253590
+Skyhoppers	251314
+Skyhopper	251314
+Elaadrin Evengale	252475
+Dondallion Whisperwind	253204
+Iaadaria Bitterwind	253004
+Bloodstained Satchel	581822
+Ornery Galestrider	251707
+Fillion Flamebreeze	253284
+Shriekling Fledgling	253282
+Shriekling Matriarch	253283
+Windsong Crawlers	254588
+Windsong Crawler	254588
+Antelariaa Cloudgaze	252390
+Ayessa Dawnsinger	251968
+Endaria Mistgaze	254344
+Syriel Nightrain	254345
+Riaani Nightwind	256083
+Aamelia Windfield	252800
+Hungry Bandits	252802
+Hungry Bandit	252802
+Ornery Galestriders	251707
+Flutterflies	251622
+Flutterfly	251622
+Malfunctioning Cyclone Construct	250929
+Sessaria Skystride	252382
+Olariaan Swiftburn	268592
+Skypriest Faladiel	268602
+Bandit Highwaymen	252820
+Bandit Highwayman	252820
+Kuramaa	268605
+Aamelia Windfield's	252800
+Railee Thriceforged	257422
+Belann Windwood	256507
+Seena Skybreaker	252377
+Eltheen Nightbreeze	252379
+Quel'ana Quickgale	252389
+Anathamaas Aetherwind	252373
+Vuldren	250874
+Quel'dora Quickgale	254411
+Vuldren Alpha	250874
+Urs'endris	255853
+Ur'endra	258443
+Daeann Steelwind	252479
+Al'Aketh Brawlers	270201
+Al'Aketh Healer	254596
+Al'Aketh Brawler	270201
+Al'Aketh Preacher	253195
+Al'Aketh Pillager	253511
+Yorana Windyreed	252378
+Al'Aketh Preachers	253195
+Al'Aketh Pillagers	253511
+Al'Aketh Healers	254596
+Commander Belguilos	252666
+Talaanis	252476
+Dead Cultist	253372
+Brother Zendraas	272045
+Zaal Stormshield	257196
+Shadowgale Shrieklings	256092
+Shadowgale Shriekling	256092
+Strange Hermit	251684
+Wind Hollows	251676
+Wind Hollow	251676
+Resaan Nimbuswalker	259013
+Elegael Thornpaw	257944
+Al'Aketh Footsoldiers	252665
+Al'Aketh Stormchasers	252664
+Al'Aketh Footsoldier	252665
+Al'Aketh Stormchaser	252664
+Vayn Moongaze	254151
+Commander Haalien	253622
+Neyasteel Mossmender	258275
+Bryaes Galechaser	258277
+Mithraless Sterngale	258288
+Baeo Sharpstrike	258289
+Nayeela Snarlfang	258138
+Telenos Leafwhisper	258137
+Naaleos Leafwhisper	258134
+Jorel Windsinger	258130
+Denaaris Stargale	259084
+Sheldras Moontree	5504
+Catherine Leland	5494
+Thurman Mullby	1285
+Auctioneer Jaxon	15659
+Elsharin	5497
+Highlord Bolvar Fordragon	1748
+Randal Emerson	275491
+Gilbert Gray	267118
+Muln Earthfury	259118
+Alaana Stormwalker	259119
+Turak Runetotem	3033
+Tal	2995
+Innkeeper Gryshka	6929
+Thatog	268701
+Borstan	3368
+Kor'geld	3348
+Ormak Grimshot	3352
+Xao'tsu	10088
+Grezz Ragefist	3353
+Yelmak	3347
+Whuut	11046
+Migi	268682
+Thra	268684
+Thrall	4949
+Nazgrel	3230
+Vol'jin	10540
+Zor Lonetree	4047
+Kardris Dreamseeker	3344
+Ormok	3328
+Pephredo	5882
+Takrin Pathseeker	3336
+Kargal Battlescar	3337
+Deathguard Terrence	1738
+Apothecary Johaan	1518
+Hadric Harlson	267009
+Dark Enforcers	275437
+Dark Enforcer	275437
+Michael Garrett	4551
+Auctioneer Cain	15682
+Alba Fairmoon	253092
+Ozwin Ironsprocket	253395
+Manifest Clerk Philmor	268511
+Sentinel Glynda Nal'Shea	2930
+Elaine Trias	483
+Khara Deepwater	1684
+Thundris Windweaver	3649
+Eldrun Stormbreaker	258098
+Mathrengyl Bearwalker	4217
+Dendrite Starblaze	11802
+Avatar of Saeyleenan	272054
+Deathguard Linnea	1495
+Tabitha Heartweaver	250686
+Owen Thadd	211022
+Archmage Ansirem Runeweaver	2543
+Tordrin Sternblade	248415
+Kelsey Fargo	247226
+Brother Paxton	951
+Merell Ross	248277
+Josephine Carson	251507
+Isaac Chan	258930
+Beldin Steelgrill	1376
+Teo Hammerstorm	257446
+Grund Drokda	2756
+Snow Leopard Prowler	269075
+Mountaineer Thalos	1965
+Hands Springsprocket	6782
+Eric Brighthammer	265813
+Senir Whitebeard	1252
+Maxan Anvol	1226
+Gremlock Pilsnor	1699
+Tognus Flintfire	1241
+Mountaineer Gretchen	271546
+Pilot Stonegear	1377
+Pilot Bellowfiz	1378
+Father Gavin	1253
+Bruegs Kindleborn	257597
+Braldir Ashmantle	257808
+Shanda	3595
+Sentinel Kyra Starsong	2081
+Sentinel Eralya Leafshadow	275683
+Denatharion	4218
+Byancie	6094
+Deathguard Kristof	251001
+Theodore Griffs	11835
+Morbin Lightbane	266484
+Varimathras	2425
+Apothecary Renferrel	1937
+Master Apothecary Faranell	2055
+Karos Razok	2226
+Skeleton	250618
+Cadaver	250621
+Ragged Ghoul	250622
+Mangled Cadaver	250623
+Skeletal Mage	250624
+Skeletal Soldier	250626
+Ghoul	250627
+Plague Ghoul	250630
+Fallen Berserker	250656
+Living Monstrosity	250689
+Flesh Golem	255109
+Fallen Necromancer	255964
+Witherfang	250483
+The Baron	250660
+Rath'mael	250657
+Edward Heartweaver	250842
+Tawny Grisette	4554
+Oran Snakewrithe	7825
+Ezekiel Graves	4585
+Unfinished Abomination	271613
+]==]
+
