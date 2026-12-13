@@ -105,6 +105,11 @@ local IdxQ, IdxO, IdxI = buildIndex(IDQ), buildIndex(IDO), buildIndex(IDI)
 ----------------------------------------------------------------------
 local pending = {}
 
+-- bumped whenever the client answers with a name we did not have, so the
+-- name-correction veto below knows its evidence has grown
+local officialN = 0
+local function OfficialCount() return officialN end
+
 local function official(tag, id)
     if not id then return nil end
     local key = tag .. tostring(id)
@@ -168,6 +173,7 @@ local function official(tag, id)
     end
 
     if got and got ~= "" then
+        if store[key] == nil then officialN = officialN + 1 end
         store[key] = got
         pending[key] = nil
         return got
@@ -603,6 +609,56 @@ local function buildNameFix()
     end
 end
 
+-- RXP ships its own zhTW creature table, and on this client some of it is
+-- wrong: it calls Grimtotem Brute 恐怖圖騰蠻卒 while the quest log says
+-- 恐怖圖騰蠻兵, so one step showed the same mob under two names.  The client
+-- is the authority -- it is what the player's own objectives display -- so a
+-- correction is dropped when the client's text uses the form we were about to
+-- replace and never uses the form we would have put there.  Nothing is vetoed
+-- until the client has actually answered, and the verdicts are recomputed
+-- whenever more official names arrive.
+local vetoMemo, vetoBlob, vetoSeen, vetoStore = {}, nil, -1, nil
+
+local function buildVetoBlob()
+    local store = RXPTC_Official
+    if not store then return nil end
+    local parts = {}
+    for _, v in pairs(store) do
+        if type(v) == "string" then parts[#parts + 1] = v end
+    end
+    vetoStore = store
+    vetoBlob = table.concat(parts, "\1")
+    -- with no evidence yet, stay stale so the next call looks again: the store
+    -- is restored from SavedVariables without going through official()
+    vetoSeen = (#parts > 0) and OfficialCount() or -1
+    vetoMemo = {}
+    return vetoBlob
+end
+
+local function vetoed(cn, tw)
+    if not tw or tw == cn then return false end
+    if OfficialCount() ~= vetoSeen or RXPTC_Official ~= vetoStore then
+        buildVetoBlob()
+    end
+    local blob = vetoBlob
+    if not blob or blob == "" then return false end
+    local v = vetoMemo[cn]
+    if v == nil then
+        v = blob:find(cn, 1, true) ~= nil and blob:find(tw, 1, true) == nil
+        vetoMemo[cn] = v
+    end
+    return v
+end
+
+function ns.NameVetoStats()
+    if OfficialCount() ~= vetoSeen or RXPTC_Official ~= vetoStore then
+        buildVetoBlob()
+    end
+    local n = 0
+    for _, v in pairs(vetoMemo) do if v then n = n + 1 end end
+    return OfficialCount(), n
+end
+
 local function fixNames(text)
     if not nfixIdx or text == "" then return text end
     local out, i, n = {}, 1, #text
@@ -625,7 +681,8 @@ local function fixNames(text)
                 local prevB = (i > 1) and text:byte(i - 1) or 0
                 local nextB = text:byte(i + 6) or 0
                 if prevB < 0xE0 and nextB < 0xE0 then
-                    out[#out + 1] = NAMEFIXS[two]
+                    out[#out + 1] = vetoed(two, NAMEFIXS[two]) and two
+                                    or NAMEFIXS[two]
                     i = i + 6
                     hit = true
                     len = 0
@@ -633,7 +690,7 @@ local function fixNames(text)
             end
         end
         if hit and len ~= 0 then
-            out[#out + 1] = NAMEFIX[hit]
+            out[#out + 1] = vetoed(hit, NAMEFIX[hit]) and hit or NAMEFIX[hit]
             i = i + #hit
         elseif not hit then
             out[#out + 1] = text:sub(i, i + len - 1)
@@ -784,13 +841,25 @@ local function translateOne(text)
     local hit = memo[text]
     if hit then return hit end
 
-    local result, how = translateEnglish(text)
+    -- The tables are keyed on whitespace-normalised text, because that is how
+    -- the corpus was read.  The game hands the line over with whatever spacing
+    -- the guide file carries, and 26% of guide lines keep a leading space from
+    -- ">> text" -- so a raw lookup misses the whole-line table and the line
+    -- drops to the fragment pass, which translates the words it knows and
+    -- leaves the glue words ("and", "before starting...") in English.
+    -- Normalise for the lookup, then put the original edges back.
+    local lead = text:match("^%s*") or ""
+    local trail = (#lead < #text) and (text:match("%s*$") or "") or ""
+    local flat = text:sub(#lead + 1, #text - #trail):gsub("%s%s+", " ")
+
+    local result, how = translateEnglish(flat)
     -- RXP's own zhCN leaves some words in English, so known terms are swept
     -- out of the finished line as well as out of the slots
     result = sweepEnglish(result)
     result = fixNames(result)
     -- a mixed string may still hold Simplified characters
     if ns.Convert then result = ns.Convert(result) end
+    if lead ~= "" or trail ~= "" then result = lead .. result .. trail end
     harvest(text, result, how)
 
     if memoCount > 8000 then

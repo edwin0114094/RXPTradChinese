@@ -24,9 +24,13 @@ Part 4: Helm & Chest	第4部：頭盔和胸部
 RestedXP Alliance 1-20	RestedXP 聯盟 1-20級
 1-6 Shadowglen	1-6級 幽影谷
 6-11 Teldrassil	6-11級 泰達希爾
+1-7 Shadowglen	1-7級 幽影谷
+7-13 Teldrassil	7-13級 泰達希爾
 1-6 Northshire	1-6級 北郡
 6-11 Elwynn Forest	6-11級 艾爾文森林
 11-13 Loch Modan	11-13級 洛克莫丹
+6-13 Elwynn Forest	6-13級 艾爾文森林
+13-15 Loch Modan	13-15級 洛克莫丹
 1-6 Coldridge Valley	1-6級 寒脊山谷
 6-11 Dun Morogh	6-11級 丹莫羅
 11-12 Voidwalker Quest	11-12級 虛空行者任務
@@ -34,12 +38,20 @@ RestedXP Alliance 1-20	RestedXP 聯盟 1-20級
 12-14 Loch Modan (Dwarf/Gnome)	12-14級 洛克莫丹 (矮人/侏儒)
 6-11 Dun Morogh (Hunter)	6-11級 丹莫羅 (獵人)
 11-13 Loch Modan (Hunter)	11-13級 洛克莫丹 (獵人)
+1-7 Coldridge Valley	1-7級 寒脊山谷
+6-12 Dun Morogh	6-12級 丹莫羅
+12-13 Voidwalker Quest	12-13級 虛空行者任務
+12-15 Loch Modan	12-15級 洛克莫丹
 13-15 Westfall	13-15級 西部荒野
 14-16 Darkshore	14-16級 黑海岸
 16-19 Darkshore	16-19級 黑海岸
 19-20 Redridge	19-20級 赤脊山
 19-21 Darkshore/Ashenvale	19-21級 黑海岸/灰谷
 20-21 Darkshore/Ashenvale	20-21級 黑海岸/灰谷
+14-15 Westfall	14-15級 西部荒野
+11-16 Darkshore	11-16級 黑海岸
+13-16 Darkshore	13-16級 黑海岸
+15-16 Darkshore	15-16級 黑海岸
 RestedXP ADV AoE Alliance Mage	RestedXP 聯盟法師 A怪進階指南
 1-10 ADV Elwynn Forest Human Mage AoE	1-10級 艾爾文森林 人類法師 A怪進階指南
 10-11 ADV Dun Morogh Human Mage AoE	10-11級 丹莫羅 人類法師 A怪進階指南
@@ -90,6 +102,8 @@ RestedXP Horde 1-22	RestedXP 部落 1-22級
 17-22 Stonetalon/Barrens/Ashenvale	17-22級 石爪山脈/貧瘠之地/灰谷
 13-20 The Barrens	13-20級 貧瘠之地
 20-24 Stonetalon/Barrens	20-24級 石爪山脈/貧瘠之地
+14-18 The Barrens	14-18級 貧瘠之地
+18-22 Stonetalon/Barrens/Ashenvale	18-22級 石爪山脈/貧瘠之地/灰谷
 RestedXP Horde Mage AoE	RestedXP 部落法師 A怪指南
 12-17 The Barrens AoE	12-17級 貧瘠之地 A怪指南
 17-21 Stonetalon/Barrens AoE	17-21級 石爪山脈/荒蕪之地 A怪指南
@@ -110,11 +124,31 @@ H_3_AT_Champion_Daily_Quests	H_3_銀色錦標賽_冠軍_日常_任務
 I_3.1_AT_Crusader_Daily_Quests	I_3.1_銀色錦標賽_十字軍_日常_任務
 J_3.2_AT_Silver_Covenant_Daily_Quests	J_3.2_銀色錦標賽_銀色盟約_日常_任務
 J_3.2AT_Sunreavers_Daily_Quests	J_3.2_銀色錦標賽_奪日者_日常_任務
+|cRXP_LOOT_1.0|r - Becoming a Champion	|cRXP_LOOT_1.0|r - 成為冠軍
+|cRXP_FRIENDLY_2.0|r - Exodar Champion	|cRXP_FRIENDLY_2.0|r - 埃索達的冠軍
+|cRXP_FRIENDLY_2.0|r - Stormwind Champion	|cRXP_FRIENDLY_2.0|r - 暴風城的冠軍
+|cRXP_FRIENDLY_2.0|r - Ironforge Champion	|cRXP_FRIENDLY_2.0|r - 鐵爐堡的冠軍
+|cRXP_FRIENDLY_2.0|r - Gnomeregan Champion	|cRXP_FRIENDLY_2.0|r - 諾莫瑞根的冠軍
+|cRXP_FRIENDLY_2.0|r - Darnassus Champion	|cRXP_FRIENDLY_2.0|r - 達納蘇斯的冠軍
+|cRXP_FRIENDLY_2.0|r - Orgrimmar Champion	|cRXP_FRIENDLY_2.0|r - 奧格瑞瑪的冠軍
+|cRXP_FRIENDLY_2.0|r - Sen'jin Champion	|cRXP_FRIENDLY_2.0|r - 森金冠軍
+|cRXP_FRIENDLY_2.0|r - Thunder Bluff Champion	|cRXP_FRIENDLY_2.0|r - 雷霆崖的冠軍
+|cRXP_FRIENDLY_2.0|r - Undercity Champion	|cRXP_FRIENDLY_2.0|r - 幽暗城的冠軍
+|cRXP_FRIENDLY_2.0|r - Silvermoon Champion	|cRXP_FRIENDLY_2.0|r - 銀月城的冠軍
+|cRXP_PICK_2.1|r - The Black Knight's Quest Story	|cRXP_PICK_2.1|r - 黑騎士任務線
+|cRXP_ENEMY_3.0|r - Champion Daily Quests	|cRXP_ENEMY_3.0|r - 冠軍日常任務
+|cRXP_ENEMY_3.1|r - Crusader Daily Quests	|cRXP_ENEMY_3.1|r - 十字軍日常任務
+|cRXP_ENEMY_3.2|r - Silver Covenant Daily Quests	|cRXP_ENEMY_3.2|r - 銀色盟約日常任務
+|cRXP_ENEMY_3.2|r - Sunreavers Daily Quests	|cRXP_ENEMY_3.2|r - 奪日者日常任務
 +The Molten Front	熔火前線
 A_1_TMF_Start	A_1_熔火前線_開始
 B_1_TSOM_Start	B_1_瑪洛恩庇護所_開始
 C_1_TSOM_Druids	C_1_瑪洛恩庇護所_德魯伊
 D_1_TSOM_Wardens	D_1_瑪洛恩庇護所_守望者
+|cRXP_LOOT_1.0|r - The Invasion	|cRXP_LOOT_1.0|r - 進攻火焰之地
+|cRXP_FRIENDLY_2.0|r - The Molten Front	|cRXP_FRIENDLY_2.0|r - 熔火前線
+|cRXP_ENEMY_2.5|r - The Molten Front + Druids	|cRXP_ENEMY_2.5|r - 熔火前線 + 德魯伊
+|cRXP_PICK_2.5|r - The Molten Front + Wardens	|cRXP_PICK_2.5|r - 熔火前線 + 守望者
 +Tol Barad	托爾巴拉德
 Tol Barad Daily Quests	托爾巴拉德 日常任務
 +RestedXP Northrend Daily Quests	RestedXP 諾森德日常任務
@@ -136,8 +170,10 @@ RestedXP Death Knight Start	RestedXP 死亡騎士開始
 +Profession Leveling	專業技能升級
 1-450 Herbalism (H)	1-450 草藥學 (部落)
 1-450 Herbalism (A)	1-450 草藥學 (聯盟)
+1-450 Herbalism	1-450 草藥學
 1-450 Mining (H)	1-450 採礦 (部落)
 1-450 Mining (A)	1-450 採礦 (聯盟)
+1-450 Mining	1-450 採礦
 RestedXP Speed Leveling	RestedXP 快速升級
 RestedXP Midnight	RestedXP 至暗之夜
 |cFFFCDC00(1-90)|r Default	|cFFFCDC00(1-90)|r 默認
@@ -241,6 +277,49 @@ a) ZandalariTroll Intro 2	a) 贊達拉巨魔 開場2
 a) MagharOrc Intro 2	a) 瑪格漢獸人 開場2
 a) Vulpera Intro 2	a) 狐人 開場 2
 a) Horde Legion Intro 2	a) 部落軍團開場 2
+|cFFFCDC00LEVEL 1-10|r	|cFFFCDC001-10級|r
+No House Skip	不跳過房屋
+|cFF1EFF001|r - Plaguelands	|cFF1EFF001|r - 瘟疫之地
+|cFF1EFF001|r - The Frozen Throne	|cFF1EFF001|r - 冰封王座
+|cFF1EFF001|r - Mardum	|cFF1EFF001|r - 馬頓
+|cFF1EFF001|r - The Forbidden Reach	|cFF1EFF001|r - 禁忌離島
+The Wandering Isle |cRXP_ENEMY_(Alternative)|r	迷蹤島|cRXP_ENEMY_（備選版）|r
+|cFF1EFF001|r - Harandar	|cFF1EFF001|r - 哈籟恩達爾
+|cFF1EFF001|r - Harandar Skip	|cFF1EFF001|r - 哈籟恩達爾 跳過
+|cFF1EFF001|r - Hall of Awakening	|cFF1EFF001|r - 覺醒大廳
+|cFF1EFF001|r - Hall of Awakening Skip	|cFF1EFF001|r - 覺醒大廳 跳過
+Arathi Highlands Catch-Up |cRXP_ENEMY_(Alternative)|r	阿拉希高地 升級追趕攻略|cRXP_ENEMY_（備選版）|r
+|cFF1EFF001|r - Exile's Reach	|cFF1EFF001|r - 流放者離島
+Ammen Vale |cRXP_ENEMY_(Alternative)|r	埃門谷|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Azuremyst Isle	|cFF1EFF002|r - 秘藍島
+Coldridge Valley |cRXP_ENEMY_(Alternative)|r	寒脊山谷 |cRXP_ENEMY_(Alternative)|r
+New Tinkertown |cRXP_ENEMY_(Alternative)|r	新工匠鎮|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Dun Morogh	|cFF1EFF002|r - 丹莫羅
+Northshire Valley |cRXP_ENEMY_(Alternative)|r	北郡山谷|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Elwynn Forest	|cFF1EFF002|r - 艾爾文森林
+Shadowglen |cRXP_ENEMY_(Alternative)|r	幽影谷|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Teldrassil	|cFF1EFF002|r - 泰達希爾
+Gilneas |cRXP_ENEMY_(Alternative)|r	吉爾尼斯|cRXP_ENEMY_（備選版）|r
+|cFF1EFF001|r - Shadowforge City	|cFF1EFF001|r - 暗爐城
+|cFF1EFF001|r - Boralus	|cFF1EFF001|r - 伯拉勒斯
+|cFF1EFF001|r - The Vindicaar	|cFF1EFF001|r - 維迪卡爾
+|cFF1EFF001|r - Mechagon City	|cFF1EFF001|r - 麥卡貢市
+|cFF1EFF001|r - Telogrus Rift	|cFF1EFF001|r - 泰洛古斯裂隙
+Sunstrider Isle |cRXP_ENEMY_(Alternative)|r	逐日島|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Eversong Woods	|cFF1EFF002|r - 永歌森林
+|cFF1EFF002|r - Valley of Trials	|cFF1EFF002|r - 試煉谷
+Valley of Trials |cRXP_ENEMY_(Alternative)|r	試煉谷|cRXP_ENEMY_（備選版）|r
+Echo Isles |cRXP_ENEMY_(Alternative)|r	迴音群島|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Echo Isles	|cFF1EFF002|r - 迴音群島
+Camp Narache |cRXP_ENEMY_(Alternative)|r	納拉其營地|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Mulgore	|cFF1EFF002|r - 莫高雷
+Deathknell |cRXP_ENEMY_(Alternative)|r	喪鐘鎮|cRXP_ENEMY_（備選版）|r
+|cFF1EFF002|r - Tirisfal Glades	|cFF1EFF002|r - 提瑞斯法林地
+Kezan & The Lost Isles |cRXP_ENEMY_(Alternative)|r	科贊與失落群島|cRXP_ENEMY_（備選版）|r
+|cFF1EFF001|r - Highmountain Tauren	|cFF1EFF001|r - 至高嶺牛頭人
+|cFF1EFF001|r - The Nighthold	|cFF1EFF001|r - 暗夜要塞
+|cFF1EFF001|r - Dazar'alor	|cFF1EFF001|r - 達薩羅
+|cFF1EFF001|r - Orgrimmar	|cFF1EFF001|r - 奧格瑞瑪
 RestedXP War Within Endgame	RestedXP 地心之戰 最後的較量
 RestedXP Legion Remix	RestedXP軍團再臨：幻境新生
 a) Stormwind Quests	a) 暴風城 任務
@@ -336,8 +415,43 @@ z) Artifact Weapon: Arms	z) 神器 武器: 武器
 z) Artifact Weapon: Fury	z) 神器 武器: 狂怒
 z) Artifact Weapon: Warrior Protection	z) 神器 武器: 戰士 防護
 a) Order Hall Warrior Part 1	a) Order Hall 戰士 第1部分
+Artifact Weapon: Blood	神器武器：鮮血
+Artifact Weapon: Frost	神器 武器: 福斯特
+Artifact Weapon: Unholy	神器武器: 邪惡
+|cFF00CCFF1|r - Order Hall Intro|r	|cFF00CCFF1|r - Order Hall 序章|r
+Artifact Weapon: Havoc	神器武器：Havoc
+Artifact Weapon: Vengeance	神器 武器: 復仇
+Artifact Weapon: Balance	神器 武器: 平衡
+Artifact Weapon: Feral	神器 武器: 野性
+Artifact Weapon: Guardian	神器 武器: 守護者
+Artifact Weapon: Restoration	神器 武器: Restoration
+Artifact Weapon: Beast Mastery	神器 武器: 野獸控制
+Artifact Weapon: Marksmanship	神器 武器: 射擊
+Artifact Weapon: Survival	神器 武器: 生存
+Artifact Weapon: Arcane	神器 武器: 奧術
+Artifact Weapon: Fire	神器 武器: 火焰
+Artifact Weapon: Brewmaster	神器 武器: Brewmaster
+Artifact Weapon: Mistweaver	神器 武器: Mistweaver
+Artifact Weapon: Windwalker	神器 武器: 踏風
+Artifact Weapon: Holy	神器 武器: 神聖
+Artifact Weapon: Protection	神器武器：防護
+Artifact Weapon: Retribution	神器 武器: Retribution
+Artifact Weapon: Paladin Protection	神器 武器: 聖騎士 防護
+Artifact Weapon: Discipline	神器 武器: 戒律
+Artifact Weapon: Shadow	神器 武器: 暗影
+Artifact Weapon: Assassination	神器 武器: Assassination
+Artifact Weapon: Outlaw	神器武器：狂徒
+Artifact Weapon: Subtlety	神器 武器: Subtlety
+Artifact Weapon: Elemental	神器 武器: 元素
+Artifact Weapon: Enhancement	神器 武器: Enhancement
+Artifact Weapon: Affliction	神器 武器: Affliction
+Artifact Weapon: Demonology	神器 武器: Demonology
+Artifact Weapon: Destruction	神器 武器: Destruction
+Artifact Weapon: Arms	神器 武器: 武器
+Artifact Weapon: Fury	神器 武器: 狂怒
 1-450 Skinning (H)	1-450 剝皮 (部落)
 1-450 Skinning (A)	1-450 剝皮 (聯盟)
+1-450 Skinning	1-450 剝皮
 RestedXP Rune & Books Guide	RestedXP符文與書籍指南
 Gloves	手套
 Chest	胸部
@@ -351,18 +465,28 @@ Furious Thunder - 8 (Teldrassil)	狂怒雷霆 - 8級（泰達希爾）
 Void Plague - 8 (Teldrassil)	虛空疫病 - 8級（泰達希爾）
 Mutilate - 8 (Teldrassil)	毀傷 - 8級（泰達希爾）
 Shared Pain - 8 (Teldrassil)	分擔痛苦 - 8級（泰達希爾）
-1-7 Coldridge Valley	1-7級 寒脊山谷
 6-11 Dun Morogh SoD	6-11級 丹莫羅 探索賽季
+7-12 Dun Morogh	7-12級 丹莫羅
 1-6 Northshire SoD	1-6級 北郡 探索賽季
 6-12 Elwynn Forest SoD	6-12級 艾爾文森林 探索賽季
+6-12 Elwynn Forest	6-12級 艾爾文森林
 1-7 Shadowglen SoD	1-7級 幽影谷 探索賽季
 7-13 Teldrassil SoD	7-13級 泰達希爾 探索賽季
 12-13 Dun Morogh SoD	12-13級 丹莫羅 探索賽季
 13-16 Loch Modan SoD	13-16級 洛克莫丹 探索賽季
+12-13 Dun Morogh	12-13級 丹莫羅
+13-16 Loch Modan	13-16級 洛克莫丹
 13-20 Darkshore SoD	13-20級 黑海岸 探索賽季
 20-22 Darkshore SoD	20-22級 黑海岸 探索賽季
+13-20 Darkshore	13-20級 黑海岸
+13-22 Darkshore	13-22級 黑海岸
+15-18 Darkshore	15-18級 黑海岸
+20-22 Darkshore	20-22級 黑海岸
+20-22 Darkshore/Ashenvale	20-22級 黑海岸/灰谷
 16-17 Westfall SoD	16-17級 西部荒野 探索賽季
 17-22 Redridge SoD	17-22級 赤脊山 探索賽季
+16-17 Westfall	16-17級 西部荒野
+17-22 Redridge	17-22級 赤脊山
 Karazhan Crypts Attunement	卡拉贊地穴開門任務
 Scarlet Enclave Introduction	血色領地序章
 Belt	腰帶
@@ -530,6 +654,85 @@ Shadow Specialization - 60 (Blasted Lands)	暗影專精 - 60 (詛咒之地)
 Sword Specialization - 60 (Deadwind Pass)	劍類武器專精 - 60 (逆風小徑)
 Meditation Specialization - 30 (Thousand Needles)	冥想專精 - 30 (千針石林)
 Healing Specialization - 40 (Arathi Highlands)	治療專精 - 40 (阿拉希高地)
+Consumed by Rage - 25 (Wetlands)	噬心狂怒 - 25 (溼地)
+Cobra Slayer - 25 (Wetlands)	眼鏡蛇屠夫 - 25 (溼地)
+Serendipity - 25 (The Barrens)	妙手回春 - 25 (The Barrens)
+Lone Wolf - 25 (The Barrens)	獨來獨往 - 25 (貧瘠之地)
+Survival of the Fittest - 25 (The Barrens)	優勝劣汰 - 25 (貧瘠之地)
+Warbringer - 25 (The Barrens)	戰神 - 25 (The Barrens)
+Dual Wield Specialization - 25 (The Barrens)	雙武器專精 - 25 (The Barrens)
+Demonic Pact - 25 (The Barrens)	惡魔契約 - 25 (The Barrens)
+Divine Sacrifice - 25 (The Barrens)	神聖犧牲 - 25 (貧瘠之地)
+Rewind Time - 25 (The Barrens)	時光倒轉 - 25 (The Barrens)
+Main Gauche - 25 (The Barrens)	左右開弓 - 25 (The Barrens)
+Mind Sear - 25 (Reputation)	精神灼燒 - 25 (聲望)
+Serpent Spread - 25 (Reputation)	毒蛇擴散 - 25 (聲望)
+Skull Bash - 25 (Reputation)	迎頭痛擊 - 25 (聲望)
+Single-Minded Fury - 25 (Reputation)	魯莽怒火 - 25 (聲望)
+Healing Rain - 25 (Reputation)	治療之雨 - 25 (聲望)
+Everlasting Affliction - 25 (Reputation)	持久痛苦 - 25 (聲望)
+Beacon of Light - 25 (Reputation)	聖光道標 - 25 (聲望)
+Arcane Surge - 25 (Reputation)	奧術湧動 - 25 (聲望)
+Just a Flesh Wound - 25 (Reputation)	只是皮肉傷 - 25 (聲望)
+Flagellation - 25 (Duskwood)	狂熱鞭笞 - 25 (暮色森林)
+Mass Regeneration - 25 (Duskwood)	群體再生 - 25 (暮色森林)
+Spirit of the Redeemer - 40 (Azeroth)	救贖者之魂 - 40 (艾澤拉斯)
+Melee Specialist - 40 (Azeroth)	近戰專家 - 40 (艾澤拉斯)
+King of the Jungle - 40 (Azeroth)	叢林之王 - 40 (艾澤拉斯)
+Precise Timing - 40 (Azeroth)	精準猛擊 - 40 (艾澤拉斯)
+Two-Handed Mastery - 40 (Azeroth)	雙手武器精通 - 40 (艾澤拉斯)
+Demonic Knowledge - 40 (Azeroth)	惡魔知識 - 40 (艾澤拉斯)
+Infusion of Light - 40 (Azeroth)	聖光灌注 - 40 (艾澤拉斯)
+Missile Barrage - 40 (Azeroth)	飛彈速射 - 40 (艾澤拉斯)
+Waylay - 40 (Azeroth)	埋伏 - 40 (艾澤拉斯)
+Mind Spike - 35 (Azeroth)	心靈尖刺 - 35 (艾澤拉斯)
+Trap Launcher - 35 (Azeroth)	陷阱發射器 - 35 (艾澤拉斯)
+Eclipse - 35 (Azeroth)	日月之蝕 - 35 (艾澤拉斯)
+Enraged Regeneration - 35 (Azeroth)	狂怒回覆 - 35 (艾澤拉斯)
+Ancestral Awakening - 35 (Azeroth)	先祖復甦 - 35 (艾澤拉斯)
+Shadow and Flame - 35 (Azeroth)	影與焰 - 35 (艾澤拉斯)
+The Art of War - 35 (Azeroth)	戰爭藝術 - 35 (艾澤拉斯)
+Brain Freeze - 35 (Azeroth)	冰冷智慧 - 35 (艾澤拉斯)
+Poisoned Knife - 35 (Azeroth)	劇毒之刃 - 35 (艾澤拉斯)
+Expanded Intellect (Stormwind)	智慧延展（暴風城）
+Expanded Intellect (Orgrimmar)	智慧延展（奧格瑞瑪）
+Aspect of the Viper/Heart of the Lion (Stormwind)	蝰蛇守護/雄獅之心（暴風城）
+Aspect of the Viper/Heart of the Lion (Orgrimmar)	蝰蛇守護/雄獅之心（奧格瑞瑪）
+Soul Harvesting/Portal of Summoning/Fel Armor (Stormwind)	靈魂收割/召喚傳送門/邪甲術（暴風城）
+Soul Harvesting/Portal of Summoning/Fel Armor (Orgrimmar)	靈魂收割/召喚傳送門/邪甲術（奧格瑞瑪）
+Redirect/Occult Poison/Numbing Poison/Sebacious Poison/Atrophic Poison (Stormwind)	轉嫁/玄秘毒藥/麻痺毒藥/解離毒藥/萎縮毒藥（暴風城）
+Redirect/Occult Poison/Numbing Poison/Sebacious Poison/Atrophic Poison (Orgrimmar)	轉嫁/玄秘毒藥/麻痺毒藥/解離毒藥/萎縮毒藥（奧格瑞瑪）
+Shadowfiend/Increased Fortitude (Stormwind)	暗影魔/強化堅韌（暴風城）
+Shadowfiend/Increased Fortitude (Orgrimmar)	暗影魔/強化堅韌（奧格瑞瑪）
+Enhanced Restoration/Revive/Deeper Wilds (Stormwind)	強化恢復/起死回生/野性深遠（暴風城）
+Enhanced Restoration/Revive/Deeper Wilds (Orgrimmar)	強化恢復/起死回生/野性深遠（奧格瑞瑪）
+Commanding Shout/Meathook (Stormwind)	命令怒吼/肉鉤 （暴風城）
+Commanding Shout/Meathook (Orgrimmar)	命令怒吼/肉鉤 （奧格瑞瑪）
+Testament of the Exorcist/Enhanced Blessings (Stormwind)	論述：驅魔人/強化祝福 (暴風城)
+Totemic Projection/Shamanistic Rage (Orgrimmar)	圖騰投射/薩滿之怒 (奧格瑞瑪)
+Wyvern Strike - 35 (Azeroth)	翼龍打擊 - 35 (艾澤拉斯)
+Survival Instincts - 35 (Azeroth)	生存本能 - 35 (艾澤拉斯)
+Molten Armor	熔岩護甲
+Gore	淤血
+Improved Hammer of Wrath	強化憤怒之錘
+Void Zone	虛空領域
+Cut to the Chase	窮追猛砍
+Burn	燃燒
+Unstable Affliction	痛苦無常
+Shield Mastery	盾牌精通
+Advanced Warding - 40 (Azeroth)	進階結界 - 40 (艾澤拉斯)
+Lock and Load - 40 (Azeroth)	荷槍實彈 - 40 (艾澤拉斯)
+Improved Sanctuary - 40 (Azeroth)	強化庇護 - 40 (艾澤拉斯)
+Divine Aegis - 40 (Azeroth)	神聖庇護 - 40 (艾澤拉斯)
+Combat Potency - 40 (Azeroth)	作戰潛能 - 40 (艾澤拉斯)
+Riptide - 40 (Azeroth)	激流 - 40 (艾澤拉斯)
+Vengeance - 40 (Azeroth)	復仇 - 40 (艾澤拉斯)
+Sword and Board - 40 (Azeroth)	劍盾猛攻 - 40 (艾澤拉斯)
+Improved Frenzied Regeneration - 40 (Azeroth)	強化狂暴回覆 - 40 (艾澤拉斯)
+Displacement - 45 (Azeroth)	閃回 - 45 (艾澤拉斯)
+Purifying Power - 45 (Azeroth)	淨化之力 - 45 (艾澤拉斯)
+Despair - 45 (Azeroth)	絕望 - 45 (艾澤拉斯)
+Backdraft - 45 (Azeroth)	爆燃 - 45 (艾澤拉斯)
 Crusader Strike - 4 (Elwynn Forest)	十字軍打擊 - 4 (艾爾文森林)
 Crusader Strike - 4 (Dun Morogh)	十字軍打擊 - 4 (丹莫羅)
 Hand of Reckoning - 14 (Loch Modan)	清算之手 - 14 (洛克莫丹)
@@ -767,7 +970,6 @@ RXP Survival Guide 1-20	RXP 生存指南 1-20級
 11-13 Loch Modan (Dwarf/Gnome)	11-13級 洛克莫丹 (矮人/侏儒)
 11-13 Darkshore (Night Elf)	11-13級 黑海岸 (暗夜精靈)
 13-13 Loch Modan (Night Elf)	13-13級 洛克莫丹 (暗夜精靈)
-15-18 Darkshore	15-18級 黑海岸
 18-19 Loch Modan	18-19級 洛克莫丹
 RestedXP Survival Guide (H)	RestedXP 生存指南 (部落)
 1-6 Orc/Troll	1-6級 獸人/巨魔
@@ -789,12 +991,16 @@ RXP MoP 1-80 (A)	RXP 熊貓人之謎1-80級(聯盟)
 6-7 Dun Morogh	6-7級 丹莫羅
 7-9 Dun Morogh	7-9級 丹莫羅
 9-11 Dun Morogh	9-11級 丹莫羅
+9-10 Dun Morogh	9-10級 丹莫羅
 6-10 Teldrassil	6-10級 泰達希爾
 10-18 Darkshore	10-18級 黑海岸
 10-15 Westfall	10-15級 西部荒野
 10-20 Loch Modan	10-20級 洛克莫丹
+10-18 Loch Modan	10-18級 洛克莫丹
 15-20 Redridge	15-20級 赤脊山
+18-21 Redridge	18-21級 赤脊山
 20-25 Duskwood	20-25級 暮色森林
+21-26 Duskwood	21-26級 暮色森林
 RXP Cataclysm 1-80 (H)	RXP 大災變 1-80 (部落)
 RXP MoP 1-80 (H)	RXP 熊貓人之謎 1-80級 (部落)
 1-6 Valley of Trials	1-6級 試煉谷
@@ -805,6 +1011,7 @@ RXP MoP 1-80 (H)	RXP 熊貓人之謎 1-80級 (部落)
 6-11 The Lost Isles	6-11級 失落群島
 6-10 Mulgore	6-10級 莫高雷
 10-22 Azshara	10-22級 艾薩拉
+11-22 Azshara	11-22級 艾薩拉
 22-27 Ashenvale	22-27級 灰谷
 +Mining & Herbalism	採礦與草藥學
 +Outland Farming	外域採集
@@ -949,17 +1156,84 @@ Eternal Water_67a	永恆之水_67a
 Mining18	採礦 18
 Herbalism18	草藥學 18
 Mining & Herbalism18	採礦與草藥學 18
+Mining & Herbalism	採礦與草藥學
+Mining	採礦
+Herbalism	草藥學
+Fel Hide	Fel 隱藏
+Nether Dragonscale	虛空龍鱗
+Fel Armament	邪能裝備
+Wind Scale	風鱗
+Crystal Infused Leather	水晶能量皮革
+Primal Water	源生之水
+Thick Clefthoof Leather	厚裂蹄牛皮
+Talbuk Venison	塔布羊肉
+Cobra Scales	眼鏡蛇鱗片
+Primal Shadow	源生暗影
+Primal Earth	源生之土
+Mark of Kiljaeden	基爾加丹印記
+Firewing Signet	火翼徽記
+Warped Flesh	遷躍獸肉
+Netherweb Spider Silk	靈網蜘蛛絲
+Primal Fire	源生火焰
+Primal Air	源生空氣
+Arcane Tome	奧法寶典
+Primal Mana	源生法力
+Eternal Water (Frozen Elemental)	永恆之水 (冰冷元素)
+Eternal Water (Steam Rager)	永恆之水 (蒸汽狂怒者)
+Eternal Water (Boiling Spirit)	永恆之水(沸騰之魂)
+Eternal Fire (Boiling Spirit)	永恆火焰(沸騰之魂)
+Eternal Air (Enraged Tempest)	永恆空氣 (狂怒的雷暴)
+Rhino Meat & Borean Leather	犀牛肉與北地皮
+Chilled Meat & Sholazar Basin	冰冷的肉與索拉查盆地
+Eternal Earth (Lifeblood Elemental)	永恆之土(源血元素)
+Eternal Earth (Sholazar Guardian)	永恆之土 (索拉查衛士)
+Chunk o' Mammoth & Borean Leather	猛獁肉與北地皮
+Eternal Water & Air (Storm Revenant & Aqueous Spirit)	永恆之水與空氣 (風暴亡魂 & 液態靈)
+Eternal Water (Crystalline Ice Elemental)	永恆之水 (水晶冰雪元素)
+Eternal Shadow (Deathbringer Revenant)	永恆暗影 (亡語者亡魂)
+Eternal Water (Ice Revenant)	永恆之水(冰雪亡魂)
+Eternal Earth (Runic Battle Golem)	永恆之土 (符文作戰魔像)
+Eternal Air (Lightning Sentry)	永恆空氣(閃電斥候)
+Eternal Earth (Iron Rune Sentinel)	永恆之土 (鐵符文哨兵)
+Eternal Earth (Iron Rune Golem)	永恆之土 (鐵符文魔像)
+Eternal Water (Ice Elemental)	永恆之水 (冰元素)
+Eternal Water (Iceshard Elemental)	永恆之水 (碎冰元素)
+Eternal Life (Thornvine Creeper)	永恆生命 (棘藤爬行者)
+Eternal Water (Crazed Water Spirit)	永恆之水(狂亂的水之魂)
+Iceweb Spider Silk & Borean Leather	冰網蛛絲與北地皮
+Eternal Water (Frozen Earth)	永恆之水(凍土元素)
+Eternal Earth (Guardian of Zum'Rhuk)	永恆之土 (希姆魯克守衛者)
+Worm Meat & Borean Leather	蟲肉與北地皮
+Eternal Fire (Seething Revenant)	永恆火焰 (沸騰的怨靈)
+Eternal Earth (Brittle Revenant)	永恆之土(脆弱的亡魂)
+Eternal Fire (Wailing Winds)	永恆火焰 (哀嚎之風)
+Eternal Air (Scion of Storm)	永恆空氣(風暴之子)
+Eternal Water (Icebound Revenant)	永恆之水 (冰縛亡魂)
+Eternal Water (Stormrider)	永恆之水 (風暴騎士)
+Frostweave Cloth (Converted Hero)	霜紋布 (被轉化的英雄)
+Eternal Shadow (Wandering Shadow)	永恆暗影 (遊蕩暗影)
+Eternal Life	永恆生命
+Eternal Fire	永恆火焰
+Eternal Earth	永恆之土
+Eternal Air	永恆空氣
+Eternal Water	永恆之水
 RestedXP Forever Guide (A)	RestedXP無限服指南（聯盟）
 Speedrun Guide 1-20	速通指南 1-20級
 1-5 Coldridge Valley	1-5級 寒脊山谷
 5-11 Dun Morogh	5-11級 丹莫羅
 14-16 Loch Modan	14-16級 洛克莫丹
+11-14 Darkshore	11-14級 黑海岸
 RestedXP Forever Guide (H)	RestedXP 無限指南 (部落)
 Speedrun Guide 1-22	速通指南 1-22級
 10-12 Tirisfal (Orc/Troll)	10-12級 提瑞斯法 （獸人/巨魔）
 6-12 Tirisfal Glades	6-12級 提瑞斯法林地
+6-13 Tirisfal Glades	6-13級 提瑞斯法林地
+15-18 The Barrens	15-18級 貧瘠之地
 1-9 Zephras Isle V2	1-9級 澤風島 v2
 9-13 Zephras Isle V2	9-13級 澤風島 v2
+1-9 Skyborne	1-9級 天裔
+9-13 Skyborne	9-13級 天裔
+9-12 Skyborne	9-12級 天裔
 1-9 Zephras Isle	1-9級 澤風島
 9-13 Zephras Isle	9-13級 澤風島
 RestedXP Forever Dungeon Guide (A)	RestedXP 無限 地下城指南 (聯盟)
@@ -969,13 +1243,17 @@ Dungeon Guide 1-20	地下城指南 1-20級
 17-18 Hall of Thanes	17-18級 領主大廳
 18-19 Ruins of Lordaeron	18-19級 洛丹倫廢墟
 19-20 Deadmines	19-20級 死亡礦井
+16-17 Hall of Thanes	16-17級 領主大廳
+17-18 Ruins of Lordaeron	17-18級 洛丹倫廢墟
+18-20 Deadmines/Redridge	18-20級 死亡礦井/赤脊山
 RestedXP Forever Dungeon Guide (H)	RestedXP 無限 地下城指南 (部落)
 Dungeon Guide 1-22	地下城指南 1-22級
 12-16 The Barrens	12-16級 貧瘠之地
 16-17 Ragefire Chasm	16-17級 怒焰裂谷
-17-18 Ruins of Lordaeron	17-18級 洛丹倫廢墟
 18-21 The Barrens	18-21級 The Barrens
 21-22 Wailing Caverns	21-22級 哀嚎洞穴
+14-16 The Barrens	14-16級 貧瘠之地
+15-16 The Barrens	15-16級 貧瘠之地
 RXP Starting Zone (Pandaren)	RXP 起始區域（熊貓人）
 1-12 The Wandering Isle	1-12級 迷蹤島
 RestedXP TBC Guide (A)	RestedXP 燃燒的遠征 練級指南 (聯盟)
@@ -985,6 +1263,7 @@ RestedXP Alliance 20-32	RestedXP 聯盟 20-32 級
 20-21 Darkshore	20-21 黑海岸
 21-23 Ashenvale	21-23級 灰谷
 20-23 Darkshore/Ashenvale	20-23 黑海岸/灰谷
+10-14 Darkshore	10-14 黑海岸
 23-24 Wetlands	23-24級 溼地
 24-27 Redridge/Duskwood	24-27級 赤脊山/暮色森林
 27-30 Wetlands/Hillsbrad	27-30級 溼地/希爾斯布萊德
@@ -1034,15 +1313,12 @@ RXP TBC Survival Guide (H)	RXP TBC 生存指南 (H)
 24-25 Hillsbrad Foothills	24-25 希爾斯布萊德丘陵
 27-29 Ashenvale	27-29級 灰谷
 29-31 Thousand Needles	29-31級 千針石林
-14-16 The Barrens	14-16級 貧瘠之地
 12-14 Ghostlands	12-14 幽魂之地
 16-18 Ghostlands	16-18 幽魂之地
 18-21 Ghostlands	18-21 幽魂之地
 10-13 Mulgore	10-13 莫高雷
 10-13 Durotar	10-13 杜隆塔爾
 +Profession leveling	專業 leveling
-Herbalism	草藥學
-Mining	挖礦
 Skinning	剝皮
 ]==]
 
@@ -27985,11 +28261,9 @@ Missing pre-requisites	缺少前置條件
 Retrieving quest data	正在檢索任務資料
 Step skipped: This step requires a quest available that is already complete	步驟已跳過：此步驟需要的任務已完成
 Go to	前往
-Set your Hearthstone to 	將你的爐石設為 
 Fly to	飛往
 Die and respawn at the graveyard	死亡並在墓地復活
 Spirit Healer	靈魂醫者
-Grind to level 	刷怪升至等級 
 Step skipped: Reputation condition not met	該步驟已被自動跳過：聲望條件未滿足
 Sell junk/resupply	出售垃圾物品/補給
 Train skills	學習技能
@@ -27997,7 +28271,6 @@ Stable your pet	寄養你的寵物
 Step skipped: Your pet family can't learn this spell	該步驟已被自動跳過：你的寵物家族無法學習此法術
 Step skipped: Quest unavailable today	該步驟已被自動跳過：今日無法接取任務
 Step skipped: missing required spell	該步驟已被自動跳過：缺少所需法術
-Go to 	前往 
 Click to view the link	點擊查看連結
 Press Ctrl+C to copy the URL to your clipboard	ctrl+c複製鏈接到粘貼板
 Vulture Gizzard	禿鷲的砂囊
@@ -28008,9 +28281,7 @@ Snickerfang Jowl	彎牙土狼的顎骨
 Do the Blasted Lands collection quests	完成詛咒之地的收集任務
 Attempting to deposit	正在嘗試存入
 Attempting to withdraw	正在嘗試取出
- or event == 	 或 事件 == 
 This step is meant to be completed as a group, be careful	此步驟需要組隊完成，請小心哦
- and u:find(	 且 u:find(
 Step skipped: Wrong scenario	該步驟已被自動跳過：場景不符
 Step skipped: Quest is not being offered	該步驟已被自動跳過：任務未提供
 Failed to ReadCacheData	讀取緩存資料失敗
@@ -28020,7 +28291,6 @@ Incomplete or invalid encoded string	不完整或無效的編碼字串
 Failed integrity check	完整性檢查失敗
 Loading Guides	正在載入指南
 Guides Loaded Successfully	指南載入成功
-Error parsing 	解析錯誤 
 Guide has no name	指南沒有名稱
 Classic	懷舊服
 Hide tips	隱藏提示
@@ -28062,9 +28332,7 @@ Teamwork	團隊合作
 Extras	額外內容
 Unable to retrieve report for	無法檢索報告
 Reached max level	已達到最高等級
-Started level 	起始等級 
 Missing data	缺少資料
-Reached Level 	達到等級 
 Deaths	死亡
 Experience/hour	經驗/小時
 Level	等級
@@ -28082,11 +28350,8 @@ Level Time	升級時間
 Time to	距離
 Total Time	總時間
 Invalid data	無效數據
-Error Importing: 	導入出錯：
-Step 	步驟 
 Corpse	殘骸
 41-43 Badlands	41-43級 荒蕪之地
- (Group)	 (組隊)
 Quest is being picked up at	正在接取任務於
 Quest is being turned in at	正在交付任務於
 Quest is not part of any guide	該任務不屬於任何指南
@@ -28433,7 +28698,6 @@ Mining & Herbalism	採礦與草藥學
 Herbalism & Skinning	草藥學與剝皮
 Skinning	剝皮
 Herbalism	草藥學
-Mining 	挖礦 
 Terrible	糟糕
 Bad	差
 Good	好
