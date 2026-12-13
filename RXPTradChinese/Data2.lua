@@ -1335,6 +1335,301 @@ Obtain the [Bindings of Elements]. This is a Bind-on-Equip drop in Stratholme	�
 Obtain the [Dreadmist Bracers]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4鬼霧護腕|r]。這是一件在 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
 Obtain the [Bracers of Valor]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4勇氣護腕|r]。這是一件在 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
 Alternatively buy them from the Auction House or from Pix Xizzix in Booty Bay in exchange for [Tarnished Undermine Real]	|cFFFCDC00且可從拍賣行購買，或在藏寶海灣從|cFF00FF25 皮克希·希基克斯|r 處兌換|r [|cFF00FF25褪色的安德麥雷亞爾|r]
+Talk to Deliana	與 |cFF00FF25德莉亞娜|r 對話
+Accept An Earnest Proposition	接受任務 熱心的建議
+Kill all types of Shardtooth Bears and Frostsabers. Loot them for their Winterspring Blood Samples	殺死所有類型的 |cFFFF5722碎齒熊|r 和 |cFFFF5722霜刃豹|r。拾取他們的 |cFF00BCD4冬泉谷血樣|r
+You will need 20 gold and [Wildheart Bracers] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4野性之心護腕|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Beaststalker's Bindings] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4野獸追獵者護腕|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Magister's Bindings] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4博學者腕輪|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Lightforge Bracers] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4光鑄護腕|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Devout Bracers] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4虔誠護腕|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Shadowcraft Bracers] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4迅影護腕|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Dreadmist Bracers] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4鬼霧護腕|r] |cFFFCDC00來交還此任務|r
+You will need 20 gold and [Bracers of Valor] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4勇氣護腕|r] |cFFFCDC00來交還此任務|r
+Turn in An Earnest Proposition	交任務 熱心的建議
+Accept A Supernatural Device	接受任務 超自然的設備
+Travel to Orgrimmar	前往奧格瑞瑪
+Talk to Mokvar	與|cFF00FF25莫克瓦爾|r 對話
+Kill all types of Spiders and Scorpids. Loot them for their Silithus Venom Samples	擊殺所有種類的 |cFFFF5722蜘蛛|r 和 |cFFFF5722蠍子|r。拾取它們的 |cFF00BCD4希利蘇斯毒液樣品|r
+You will need 20 gold and [Bindings of Elements] to turn in this quest	|cFFFCDC00你需要20金幣和|r [|cFF00BCD4元素腕輪|r] |cFFFCDC00來交還此任務|r
+Obtain the [Wildheart Belt]. This is a Bind-on-Equip drop in Scholomance and Blackrock Spire	獲得 [|cFF00BCD4野性之心腰帶|r]。這是一件在 |cFFfa9602通靈學院|r 和 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Beaststalker's Belt]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4野獸追獵者腰帶|r]。這是一件在 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Magister's Belt]. This is a Bind-on-Equip drop in Stratholme and Blackrock Spire	獲得 [|cFF00BCD4博學者腰帶|r]。這是一件在 |cFFfa9602斯坦索姆|r 和 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Lightforge Belt]. This is a Bind-on-Equip drop in Stratholme	獲得 [|cFF00BCD4光鑄腰帶|r]。這是一件在 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Devout Belt]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4虔誠腰帶|r]。這是一件在 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Shadowcraft Belt]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4迅影腰帶|r]。這是一件在 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Cord of Elements]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4元素束腰|r]。這是一件在 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Dreadmist Belt]. This is a Bind-on-Equip drop in Stratholme	獲得 [|cFF00BCD4鬼霧腰帶|r]。這是一件在 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Belt of Valor]. This is a Bind-on-Equip drop in Blackrock Spire and Stratholme	獲得 [|cFF00BCD4勇氣腰帶|r]。這是一件在 |cFFfa9602黑石塔|r 和 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Wildheart Gloves]. This is a Bind-on-Equip drop in Stratholme	獲得 [|cFF00BCD4野性之心手套|r]。這是 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Beaststalker's Gloves]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4野獸追獵者手套|r]。這是 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Magister's Gloves]. This is a Bind-on-Equip drop in Scholomance	獲得 [|cFF00BCD4博學者手套|r]。這是 |cFFfa9602通靈學院|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Lightforge Gauntlets]. This is a Bind-on-Equip drop in Stratholme	獲得 [|cFF00BCD4光鑄護手|r]。這是 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Devout Gloves]. This is a Bind-on-Equip drop in Stratholme	獲得 [|cFF00BCD4虔誠護手|r]。這是 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Shadowcraft Gloves]. This is a Bind-on-Equip drop in Blackrock Spire	獲得 [|cFF00BCD4迅影手套|r]。這是 |cFFfa9602黑石塔|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Gauntlets of Elements]. This is a Bind-on-Equip drop in Upper Blackrock Spire	獲得 [|cFF00BCD4元素護手|r]。這是 |cFFfa9602黑石塔上層|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Dreadmist Wraps]. This is a Bind-on-Equip drop in Scholomance	獲得 [|cFF00BCD4鬼霧手套|r]。這是 |cFFfa9602通靈學院|r 掉落的裝備後綁定（BOE）物品
+Obtain the [Gauntlets of Valor]. This is a Bind-on-Equip drop in Stratholme	獲得 [|cFF00BCD4勇氣護手|r]。這是 |cFFfa9602斯坦索姆|r 掉落的裝備後綁定（BOE）物品
+Collect the following items:	|cFF0E8312收集以下物品|r：
+[Delicate Arcanite Converters] are made by engineers	[精密奧金轉換器] |cFFFCDC00由工程師製造|r
+[Greater Eternal Essences] are obtained by enchanters	[|cFF00FF25強效不滅精華|r] |cFFFCDC00由附魔師獲得|r
+[Stonescale Oil] is made by alchemists	[石鱗魚油] |cFFFCDC00由鍊金術師製造|r
+[Goblin Rocket Fuel] is made by engineers	[地精火箭燃油] |cFFFCDC00由工程師製造|r
+Buy them from the Auction House if possible	|cFFFCDC00如果可能的話從拍賣行購買它們|r
+Travel to Gadgetzan in Tanaris	前往|cFFfa9602塔納利斯|r的加基森
+Talk to Mux Manascrambler	與 |cFF00FF25穆克斯·瑪納斯卡波|r 對話
+Turn in A Supernatural Device	交任務 超自然的設備
+Accept The Ectoplasmic Distiller	接受任務 靈質提純器
+Loot Volcanic Ash on the ground	拾取地上的 |cFF00BCD4火山灰|r
+They look like large piles of grey dirt and can be found in mainly in Northern Burning Steppes among the lava pools and rivers	|cFFFCDC00它們看起來像成堆的灰色泥土，主要分佈在北方燃燒平原的熔岩湖和河流中|r
+You will need 40 gold to turn in this quest	|cFFFCDC00你需要40金幣來完成這個任務|r
+Turn in The Ectoplasmic Distiller	交任務 靈質提純器
+Accept Hunting for Ectoplasm	接受任務 獵取靈質
+Collect at least 3 [Goblin Rocket Fuel]. It is made by engineers	|cFFFCDC00收集至少3個|r [地精火箭燃油]|cFFFCDC00。它由工程師製造|r
+Travel to Southwind Village in Silithus	前往 |cFFfa9602希利蘇斯|r 的南風村
+Place the [Ectoplasmic Distiller] on the ground. It lasts for 5 minutes	|cFFFCDC00將|r [靈質提純器] |cFFFCDC00放在地上。它持續5分鐘|r
+One [Goblin Rocket Fuel] is needed each time you use the [Ectoplasmic Distiller]	|cFFFCDC00每次使用|r [靈質提純器]|cFFFCDC00都需要一個|r [地精火箭燃油]
+Kill Tortured Druids and Tortured Sentinels. Loot them for their Scorched Ectoplasms	擊殺 |cFFFF5722被折磨的德魯伊|r 和 |cFFFF5722被折磨的哨兵|r。拾取它們的 |cFF00BCD4燒焦的靈質|r
+Pull them to the [Ectoplasmic Distiller] as you kill them	|cFFFCDC00在擊殺它們時|r|cFFFCDC00將它們拉向|r [靈質提純器]
+Kill Suffering Highborne and Anguished Highborne. Loot them for their Frozen Ectoplasms	擊殺 |cFFFF5722受難的上層精靈|r 和 |cFFFF5722痛苦的上層精靈|r。拾取它們的 |cFF00BCD4冰凍的靈質|r
+Travel to Darkwhisper Gorge in Winterspring	前往|cFFfa9602冬泉谷|r 的暗語峽谷
+Talk to Vi'el	與 |cFF00FF25維爾|r 對話
+Buy a [Fel Elemental Rod] from him	|cFF0E8312從他那裡|r|cFF00BCD4購買|r [|cFF0E8312惡魔元素之杖|r]
+This will cost 40 gold	|cFFFCDC00這將花費40金幣|r
+Collect at least 2 [Goblin Rocket Fuel]. It is made by engineers	|cFFFCDC00收集至少2個|r [地精火箭燃油]|cFFFCDC00。它由工程師製造|r
+Travel to Corin's Crossing in Eastern Plaguelands	前往|cFFfa9602東瘟疫之地|r的考林路口
+Kill Unseen Servants and Hate Shriekers. Loot them for their Stable Ectoplasms	擊殺 |cFFFF5722無影僕從|r 和 |cFFFF5722憎恨吟唱者|r，拾取它們的 |cFF00BCD4穩定的靈質|r
+Turn in Hunting for Ectoplasm	交任務 獵取靈質
+Accept A Portable Power Source	接受任務 便攜的能量源
+Kill Magma Lord Bokk. Loot him for his Magma Core	擊殺 |cFFFF5722熔岩領主博奧克|r，拾取他的 |cFF00BCD4Magma 巖核|r
+Turn in A Portable Power Source	交任務 便攜的能量源
+Accept A Shifty Merchant	接受任務 小巧的商人
+Turn in A Shifty Merchant	交任務 小巧的商人
+Accept Return to Deliana	接受任務 向德莉亞娜回覆
+Accept Return to Mokvar	接受任務 向莫克瓦爾回覆
+Turn in Return to Deliana	交任務 向德莉亞娜回覆
+Accept Just Compensation	接受任務 小小的補償
+You will need [Wildheart Belt] and [Wildheart Gloves] to turn in this quest	你需要 [|cFF00BCD4野性之心腰帶|r] 和 [|cFF00BCD4野性之心手套|r] 來完成任務
+You will need [Beaststalker's Belt] and [Beaststalker's Gloves] to turn in this quest	你需要 [|cFF00BCD4野獸追獵者腰帶|r] 和 [|cFF00BCD4野獸追獵者手套|r] 來完成任務
+You will need [Magister's Belt] and [Magister's Gloves] to turn in this quest	你需要 [|cFF00BCD4博學者腰帶|r] 和 [|cFF00BCD4博學者手套|r] 來完成任務
+You will need [Lightforge Belt] and [Lightforge Gauntlets] to turn in this quest	你需要 [|cFF00BCD4光鑄腰帶|r] 和 [|cFF00BCD4光鑄護手|r] 來完成任務
+You will need [Devout Belt] and [Devout Gloves] to turn in this quest	你需要 [|cFF00BCD4虔誠腰帶|r] 和 [|cFF00BCD4虔誠護手|r] 來完成任務
+You will need [Shadowcraft Belt] and [Shadowcraft Gloves] to turn in this quest	你需要 [|cFF00BCD4迅影腰帶|r] 和 [|cFF00BCD4迅影手套|r] 來完成任務
+You will need [Dreadmist Belt] and [Dreadmist Wraps] to turn in this quest	你需要 [|cFF00BCD4鬼霧腰帶|r] 和 [|cFF00BCD4鬼霧手套|r] 來完成任務
+You will need [Belt of Valor] and [Gauntlets of Valor]r to turn in this quest	你需要 [|cFF00BCD4勇氣腰帶|r] 和 [|cFF00BCD4勇氣護手|r]r 來完成任務
+Turn in Just Compensation	交任務 小小的補償
+Accept In Search of Anthion	接受任務 尋找安泰恩
+Turn in Return to Mokvar	交任務 向莫克瓦爾回覆
+You will need [Cord of Elements] and [Gauntlets of Elements] to turn in this quest	你需要 [|cFF00BCD4元素束腰|r] 和 [|cFF00BCD4元素護手|r] 來完成任務
+Obtain the [Wildheart Boots]. This gets dropped by Mother Smolderweb in Lower Blackrock Spire	獲得 [|cFF00BCD4野性之心長靴|r]。在 |cFFFF5722下層黑石塔|r 由 |cFFfa9602煙網蛛後|r 掉落
+Obtain the [Beaststalker's Boots]. This gets dropped by Nerub'enkan in Stratholme	獲得 [|cFF00BCD4野獸追獵者長靴|r]。在 |cFFFF5722斯坦索姆|r 由 |cFFfa9602奈魯布恩坎|r 掉落
+Obtain the [Magister's Boots]. This gets dropped by Hearthsinger Forresten (rare) in Stratholme	獲得 [|cFF00BCD4博學者長靴|r]。由 |cFFFF5722弗雷斯特恩|r (稀有精英) 在 |cFFfa9602斯坦索姆|r 掉落
+Note that before the AQ patch, this item is supposed to drop from Postmaster Malown	|cFFFCDC00註釋 在 AQ 補丁之前，這個物品應該由|r |cFFFF5722郵差馬龍|r 掉落
+Obtain the [Lightforge Boots]. This gets dropped by Grand Crusader Dathrohan and Balnazzar in Stratholme	獲得 [|cFF00BCD4光鑄戰靴|r]。由 |cFFFF5722大十字軍戰士達索漢|r 和 |cFFFF5722巴納扎爾|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Shadowcraft Boots]. This gets dropped by Rattlegore in Scholomance	獲得 [|cFF00BCD4迅影長靴|r]。由 |cFFFF5722血骨傀儡|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Boots of Elements]. This gets dropped by Highlord Omokk in Lower Blackrock Spire	獲得 [|cFF00BCD4元素長靴|r]。由 |cFFFF5722歐莫克大王|r 在 |cFFfa9602下層黑石塔|r 掉落
+Obtain the [Dreadmist Sandals]. This gets dropped by Baroness Anastari in Stratholme	獲得 [|cFF00BCD4鬼霧便鞋|r]。由 |cFFFF5722安娜絲塔麗男爵夫人|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Boots of Valor]. This gets dropped by Kirtonos the Herald in Scholomance	獲得 [|cFF00BCD4勇氣戰靴|r]。由 |cFFFF5722傳令官基爾圖諾斯|r 在 |cFFfa9602通靈學院|r 掉落
+Alternatively buy them from Pix Xizzix in Booty Bay in exchange for [Tarnished Undermine Real]	|cFFFCDC00且可在藏寶海灣從|cFF00FF25 皮克希·希基克斯|r 處兌換|r [|cFF00FF25褪色的安德麥雷亞爾|r]
+Obtain the [Wildheart Kilt]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4野性之心褶裙|r]。由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Beaststalker's Pants]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4野獸追獵者短褲|r]。由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Magister's Leggings]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4博學者護腿|r]。由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Lightforge Legplates]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4光鑄腿鎧|r]。由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Devout Skirt]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4虔誠長裙|r]。此物品由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Shadowcraft Pants]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4迅影短褲|r]。此物品由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Kilt of Elements]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4元素護腿|r]。此物品由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Dreadmist Leggings]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4鬼霧護腿|r]。此物品由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Legplates of Valor]. This gets dropped by Baron Rivendare in Stratholme	獲得 [|cFF00BCD4勇氣腿鎧|r]。此物品由 |cFFFF5722瑞文戴爾男爵|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Wildheart Spaulders]. This gets dropped by Gizrul the Slavener in Lower Blackrock Spire	獲得 [|cFF00BCD4野性之心肩甲|r]。此物品由 |cFFFF5722奴役者基茲魯爾|r 在 |cFFfa9602下層黑石塔|r 掉落
+Obtain the [Beaststalker's Mantle]. This gets dropped by Overlord Wyrmthalak in Lower Blackrock Spire	獲得 [|cFF00BCD4野獸追獵者襯肩|r]。此物品由 |cFFFF5722維姆薩拉克|r 在 |cFFfa9602下層黑石塔|r 掉落
+Obtain the [Magister's Mantle]. This gets dropped by Ras Frostwhisper in Scholomance	獲得 [|cFF00BCD4博學者襯肩|r]。此物品由 |cFFFF5722萊斯·霜語|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Lightforge Spaulders]. This gets dropped by The Beast in Upper Blackrock Spire	獲得 [|cFF00BCD4光鑄肩鎧|r]。此物品由 |cFFFF5722比斯巨獸|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Devout Mantle]. This gets dropped by Solakar Flamewreath in Upper Blackrock Spire	獲得 [|cFF00BCD4虔誠襯肩|r]。此物品由 |cFFFF5722索拉卡·火冠|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Shadowcraft Spaulders]. This gets dropped by Cannon Master Willey in Stratholme	獲得 [|cFF00BCD4迅影肩甲|r]。此物品由 |cFFFF5722炮手威利|r 在 |cFFfa9602斯坦索姆|r 掉落
+Obtain the [Pauldrons of Elements]. This gets dropped by Gyth in Upper Blackrock Spire	獲得 [|cFF00BCD4元素護肩|r]。這由 |cFFFF5722蓋斯|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Dreadmist Mantle]. This gets dropped by Jandice Barov in Scholomance	獲得 [|cFF00BCD4鬼霧襯肩|r]。這由 |cFFFF5722詹迪斯·巴羅夫|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Spaulders of Valor]. This gets dropped by Warchief Rend Blackhand in Upper Blackrock Spire	獲得 [|cFF00BCD4勇氣肩甲|r]。這由 |cFFFF5722大酋長雷德·黑手|r 在 |cFFfa9602黑石塔上層|r 掉落
+[Dark Iron Bars] are created by miners	[黑鐵錠] |cFFFCDC00由礦工製造|r
+[Enchanted Leather] and [Large Brilliant Shards] are created by enchanters	[魔化皮] |cFFFCDC00和|r [大塊魔光碎片] |cFFFCDC00由附魔師製造|r
+[Mooncloth] is created by tailors	[月布] |cFFFCDC00由裁縫製造|r
+[Cured Rugged Hides] are created by leatherworkers	[熟化毛皮] |cFFFCDC00由皮甲匠製造|r
+[Dark Runes] are random drops in Scholomance	[|cFF00FF25黑暗符文|r] |cFFFCDC00隨機掉落在|r |cFFfa9602通靈學院|r
+Talk to Anthion	與 |cFF00FF25安泰恩·哈爾蒙|r 對話
+Use the [Extra-Dimensional Ghost Revealer] to reveal Anthion	|cFFFCDC00使用|r [超維度幽靈顯形器] |cFFFCDC00來顯露|r |cFF00FF25安泰恩·哈爾蒙|r
+Turn in In Search of Anthion	交任務 尋找安泰恩
+Accept Dead Man's Plea	接受任務 死人的請求
+Enter Stratholme	進入斯坦索姆
+Make sure you have a group ready	|cFFFCDC00確保你已組好隊伍|r
+Kill Baron Rivendare within 45 minutes to save Ysida Harmon	在45分鐘內殺死 |cFFFF5722瑞文戴爾男爵|r 並可拯救 |cFF00FF25伊思達·哈爾蒙|r
+The timer starts as you get the [The Baron's Ultimatum] debuff upon entering the undead side	|cFFFCDC00當你進入亡靈陣營並獲得|r [男爵的通牒] |cFFFCDC00減益效果時，計時器便開始計時|r
+Talk to Ysida Harmon	與 |cFF00FF25伊思達·哈爾蒙|r 對話
+Turn in Dead Man's Plea	交任務 死人的請求
+Accept Proof of Life	接受任務 生命的證據
+Talk to Anthion outside Stratholme	在斯坦索姆外與 |cFF00FF25安泰恩·哈爾蒙|r 對話
+Turn in Proof of Life	交任務 生命的證據
+Accept Anthion's Strange Request	接受任務 安泰恩的奇怪請求
+[Enchanted Leather] is created by enchanters	[魔化皮] |cFFFCDC00由附魔師製造|r
+Turn in Anthion's Strange Request	交任務 安泰恩的奇怪請求
+Accept Anthion's Old Friend	接受任務 安泰恩的老朋友
+This next section takes place in Dire Maul. It is possible to solo but grouping up is strongly recommended	|cFFFCDC00接下來的部分將在厄運之槌進行。單人可以完成，但強烈建議組隊|r
+This next section takes place in Dire Maul. Make sure you have a group ready of at least 3 players	|cFFFCDC00接下來的部分將在厄運之槌進行。請確保你有一個至少3人的小隊|r
+Enter the Northern entrance of Dire Maul--c:Kalimdor,43.39,66.52	進入厄運之槌的北入口
+You must have the [Crescent Key] to be able to open the door into Dire Maul North and into the library	|cFFFCDC00你必須擁有|r [月牙鑰匙] |cFFFCDC00才能打開通往厄運之槌北區和圖書館的大門|r
+You must have the [Crescent Key] or have 300 skill in lockpicking to be able to open the door into Dire Maul North and into the library	|cFFFCDC00你必須擁有|r [月牙鑰匙] |cFFFCDC00或者擁有300點開鎖技能才能打開通往厄運之槌北區和圖書館的大門|r
+Alternatively ask another player to open the doors for you	|cFFFCDC00或者請另一名玩家為你打開大門|r
+Talk to Falrin Treeshaper in the Dire Maul library	在厄運之槌的圖書館與 |cFF00FF25法爾林·樹影|r 對話
+Turn in Anthion's Old Friend	交任務 安泰恩的老朋友
+Accept Falrin's Vendetta	接受任務 法爾林的復仇
+Kill Gordok Ogres in Dire Maul North. Loot them for their Warbeads	在 |cFFFF5722厄運之槌北區|r 擊殺 |cFFfa9602戈多克食人|r，拾取他們的 |cFF00BCD4食人魔珠串|r
+Alternatively you can kill Spirestone Ogres in Lower Blackrock Spire	|cFFFCDC00或者可以|r |cFFFF5722擊殺|r |cFFFCDC00黑石塔下層的|r|cFFfa9602尖石食人|r
+Turn in Falrin's Vendetta	交任務 法爾林的復仇
+Accept The Instigator's Enchantment	接受任務 旗幟上的附魔
+Enter the Western instance of Dire Maul--c:Kalimdor,42.98,67.73	進入厄運之槌西副本
+You must have the [Crescent Key] to be able to open the door into Dire Maul West	|cFFFCDC00你必須擁有|r [月牙鑰匙] |cFFFCDC00才能打開通往厄運之槌西區的大門|r
+You must have the [Crescent Key] or have 300 skill in lockpicking to be able to open the door into Dire Maul West	|cFFFCDC00你必須擁有|r [月牙鑰匙] |cFFFCDC00或者擁有300點開鎖技能才能打開通往厄運之槌西區的大門|r
+Alternatively ask another player to open the door for you	|cFFFCDC00或者請另一名玩家為你打開大門|r
+Enter the Western entrance of Dire Maul--c:Kalimdor,42.98,67.73	進入厄運之槌的西入口
+Kill Eldreth Ghosts in Dire Maul West. Loot them for Jeering Spectre's Essence	在 |cFFFF5722厄運之槌西區裡|r 擊殺 |cFFfa9602埃德里斯幽靈|r。拾取他們的 |cFF00BCD4遊蕩鬼靈的精華|r
+[Large Brilliant Shards] are created by enchanters	[大塊魔光碎片] |cFFFCDC00由附魔師製造|r
+Turn in The Instigator's Enchantment	交任務 旗幟上的附魔
+Accept The Challenge	接受任務 挑戰
+Travel to Blackrock Mountain	前往 |cFFfa9602黑石山|r
+Enter Blackrock Depths	進入黑石深淵
+Enter the Ring of Law arena and use the [Banner of Provocation]	進入競技場並使用 [挑釁之旗]
+This will summon Theldren. Kill him and loot him for the Top Piece of Lord Valthalak's Amulet	這將召喚 |cFFFF5722塞爾德林|r。擊殺他並拾取 |cFF00BCD4瓦塔拉克飾品的上瓣|r
+This fight is hard. Theldren will spawn with multiple level 60 elite adds. Make sure your group has enough crowd control for them	|cFFFCDC00這場戰鬥很艱難。|cFFFF5722塞爾德林|r 會與多個60級精英小怪一起出現。確保你的團隊有足夠的控制技能來對付它們|r
+Turn in The Challenge	交任務 挑戰
+Accept Anthion's Parting Words	接受任務 告別安泰恩
+You will need [Wildheart Boots], [Wildheart Kilt] and [Wildheart Spaulders] to turn in this quest	你需要 [|cFF00BCD4野性之心長靴|r]、[|cFF00BCD4野性之心褶裙|r] 和 [|cFF00BCD4野性之心肩甲|r] 來完成這個任務
+You will need [Beaststalker's Boots], [Beaststalker's Pants] and [Beaststalker's Mantle] to turn in this quest	你需要 [|cFF00BCD4野獸追獵者長靴|r]、[|cFF00BCD4野獸追獵者短褲|r] 和 [|cFF00BCD4野獸追獵者襯肩|r] 來完成這個任務
+You will need [Magister's Boots], [Magister's Leggings] and [Magister's Mantle] to turn in this quest	你需要 [|cFF00BCD4博學者長靴|r], [|cFF00BCD4博學者護腿|r] 和 [|cFF00BCD4博學者襯肩|r] 來完成此任務
+You will need [Lightforge Boots], [Lightforge Legplates] and [Lightforge Spaulders] to turn in this quest	你需要 [|cFF00BCD4光鑄戰靴|r], [|cFF00BCD4光鑄腿鎧|r] 和 [|cFF00BCD4光鑄肩鎧|r] 來完成該任務
+You will need [Devout Sandals], [Devout Skirt] and [Devout Mantle] to turn in this quest	你需要 [|cFF00BCD4虔誠軟鞋|r]、[|cFF00BCD4虔誠長裙|r] 和 [|cFF00BCD4虔誠襯肩|r] 來完成這個任務
+You will need [Shadowcraft Boots], [Shadowcraft Pants] and [Shadowcraft Spaulders] to turn in this quest	你需要 [|cFF00BCD4迅影長靴|r], [|cFF00BCD4迅影短褲|r] 和 [|cFF00BCD4迅影肩甲|r] 來完成此任務
+You will need [Dreadmist Sandals], [Dreadmist Leggings] and [Dreadmist Mantle] to turn in this quest	你需要 [|cFF00BCD4鬼霧便鞋|r]、[|cFF00BCD4鬼霧護腿|r] 和 [|cFF00BCD4鬼霧襯肩|r] 來完成這個任務
+You will need [Boots of Valor], [Legplates of Valor] and [Spaulders of Valor] to turn in this quest	你需要 [|cFF00BCD4勇氣戰靴|r]、[|cFF00BCD4勇氣腿鎧|r] 和 [|cFF00BCD4勇氣肩甲|r] 來完成這個任務
+Turn in Anthion's Parting Words	交任務 告別安泰恩
+Accept Bodley's Unfortunate Fate	接受任務 伯德雷的不幸
+You will need [Boots of Elements], [Kilt of Elements] and [Pauldrons of Elements] to turn in this quest	你需要[|cFF00BCD4元素長靴|r]、[|cFF00BCD4元素護腿|r] 和 [|cFF00BCD4元素護肩|r] 來完成此任務
+Obtain the [Wildheart Cowl]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4野性之心兜帽|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Beaststalker's Cap]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4野獸追獵者之帽|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Lightforge Helm]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4光鑄頭盔|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Devout Crown]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4虔誠頭冠|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Shadowcraft Cap]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4迅影罩帽|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Coif of Elements]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4元素罩帽|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Dreadmist Mask]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4鬼霧面具|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Helm of Valor]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4勇氣頭盔|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Magister's Crown]. This gets dropped by Darkmaster Gandling in Scholomance	獲取 [|cFF00BCD4博學者頭冠|r]。此物由 |cFFFF5722黑暗院長加丁|r 在 |cFFfa9602通靈學院|r 掉落
+Obtain the [Wildheart Vest]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4野性之心外衣|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Beaststalker's Tunic]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4野獸追獵者外套|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Lightforge Breastplate]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4光鑄胸甲|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Devout Robe]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4虔誠長袍|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Shadowcraft Tunic]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4迅影外套|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Vest of Elements]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4元素外衣|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Dreadmist Robe]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4鬼霧長袍|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Breastplate of Valor]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4勇氣胸甲|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+Obtain the [Magister's Robes]. This gets dropped by General Drakkisath in Upper Blackrock Spire	獲取 [|cFF00BCD4博學者長袍|r]。此物由 |cFFFF5722達基薩斯將軍|r 在 |cFFfa9602黑石塔上層|r 掉落
+At least one [Large Brilliant Shard]	|cFFFCDC00至少一個|r [大塊魔光碎片]
+A [Flask of Supreme Power]	|cFFFCDC00一瓶|r [超級能量合劑]
+Buy it from the auction house if possible	|cFFFCDC00如果可能的話從拍賣行購買它|r
+Travel to Chillwind Camp in Western Plaguelands	前往|cFFfa9602西瘟疫之地|r的冰風崗
+Talk to Argent Quartermaster Lightspark	與 |cFF00FF25銀色黎明軍需官萊斯巴克|r 對話
+Buy a [Hallowed Brazier] from him	|cFF0E8312從他那裡|r|cFF0E8312購買一個|r [空火盆]
+This costs 120 gold	|cFFFCDC00這將花費120金幣|r
+Travel to Light's Hope Chapel in Eastern Plaguelands	前往|cFFfa9602東瘟疫之地|r的聖光之願禮拜堂
+Talk to Quartermaster Miranda Breechlock	與 |cFF00FF25軍需官米蘭達·布利洛克|r 對話
+Buy a [Hallowed Brazier] from her	|cFF0E8312從她那裡|r|cFF0E8312購買一個|r [空火盆]
+Talk to Bodley	與|cFF00FF25伯德雷|r 對話
+Use the [Extra-Dimensional Ghost Revealer] to reveal Bodley	|cFFFCDC00使用|r [超維度幽靈顯形器] |cFFFCDC00來顯露|r |cFF00FF25伯德雷|r
+Turn in Bodley's Unfortunate Fate	交任務 伯德雷的不幸
+Accept Three Kings of Flame	接受任務 烈焰之王
+Enter Upper Blackrock Spire	進入黑石塔上層
+This is a 10-man dungeon. You or somebody in your party must have the [Seal of Ascension] to be able to enter Upper Blackrock Spire	|cFFFCDC00這是一個10人副本。你或者你的隊伍中的某人必須擁有|r [|cFF00BCD4晉升印章|r] |cFFFCDC00才能進入黑石塔上層|r
+Kill Pyroguard Emberseer. Loot him for the Ember of Emberseer	擊殺 |cFFFF5722烈焰衛士艾博希爾|r。從他身上拾取 |cFF00BCD4艾博希爾灰燼|r
+This is the first boss in Upper Blackrock Spire	|cFFFCDC00這是|r 黑石塔上層|cFFfa9602 的第一個首領|r
+Kill Lord Incendius. Loot him for the Incendicite of Incendius	擊殺 |cFFFF5722伊森迪奧斯|r。從他那裡拾取 |cFF00BCD4伊森迪奧斯的餘炭|r
+Kill Twilight mobs in Silithus. Loot them for their [Twilight Cultist] gear	擊殺 |cFFFF5722希利蘇斯|r 的 |cFFfa9602[暮光異教徒]|r 怪物。從中收集他們的 [|cFF00FF25暮光異教徒|r]套裝
+You are going to need multiple [Twilight Cultist] sets. It is recommended for your group to have at least 5 sets	|cFFFCDC00你需要多套|r [|cFF00FF25暮光異教徒|r] |cFFFCDC00套裝。建議你的小隊至少有5套|r
+Alternatively buy them from the auction house	|cFFFCDC00或者可從拍賣行購買|r
+Get a friendly reputation with the Cenarion Circle	獲取塞納里奧議會的友善聲望
+Grind Twilight mobs or complete Cenarion Circle quests in Silithus to obtain reputation	|cFFFCDC00在希利蘇斯刷 |cFFFF5722暮光|r 小怪或完成塞納里奧議會的任務來獲取聲望|r
+Talk to Huum Wildmane	與 |cFF00FF25霍姆·蠻鬃|r 對話
+Accept Aurel Goldleaf	接受任務 奧蕾爾·金葉
+Talk to Aurel Goldleaf	與 |cFF00FF25奧蕾爾·金葉|r 對話
+Turn in Aurel Goldleaf	交任務 奧蕾爾·金葉
+Accept Dukes of the Council	接受任務 議會的公爵
+Travel to a Lesser Wind Stone in one of the three Twilight camps. They are marked on your map	前往三個 |cFFDB2EEF暮光|r 營地中的任意一個，找到 |cFFFF5722次級風石|r。它們都已在地圖上標出
+Summon Templars and kill them. Loot them for their [Abyssal Crests]	召喚 |cFFFF5722聖殿騎士|r 並擊殺他們。拾取他們的 [|cFF00BCD4深淵紋章|r]
+You or somebody in your group must equip a [Twilight Cultist] set every time to summon a Templar	|cFFFCDC00你或隊伍中的某人每次召喚|r聖殿騎士|cFF00FF25時，都必須穿戴一整套|r [|cFFFCDC00暮光信徒|r] |cFFFF5722套裝|r
+Turn in Dukes of the Council	交任務 議會的公爵
+Turn in Medallion of Station	交任務 身份勳章
+Travel to a Wind Stone in one of the three Twilight camps. They are marked on your map	前往三個 |cFFDB2EEF暮光|r 營地中的任意一個，找到 |cFFFF5722風石|r。它們都已在地圖上標出
+Summon Dukes until the The Duke of Cynders spawns (25% spawn chance). Kill him and loot him for the Cinder of Cynders	召喚 |cFFFF5722公爵|r 直到 |cFFFF5722灰燼公爵|r 出現 |cFFFCDC00(25% 幾率)|r。擊殺他並拾取 |cFF00BCD4灰燼公爵的殘渣|r
+You or somebody in your group must have a [Twilight Cultist Medallion of Station] and must equip a [Twilight Cultist] set every time to summon a new Duke	|cFFFCDC00你或隊伍中的某人必須擁有一個|r [|cFF00BCD4暮光信徒身份勳章|r] |cFFFCDC00，並且每次召喚新的|r公爵|cFF00FF25時，都需要穿戴一整套|r [|cFFFCDC00暮光信徒|r] |cFFFF5722套裝|r
+You may need to collect more [Twilight Cultist Medallion of Stations] and [Twilight Cultist] sets if unlucky	|cFFFCDC00如果運氣不好，你可能需要收集更多的|r [|cFF00BCD4暮光信徒身份勳章|r] |cFFFCDC00和|r [|cFF00FF25暮光信徒|r] |cFFFCDC00套裝|r
+Turn in Three Kings of Flame	交任務 烈焰之王
+Accept Components of Importance	接受任務 重要的材料
+Travel to Hive'Regal in Silithus	前往 |cFFfa9602希利蘇斯|r的雷戈蟲巢
+Kill Hive'Regal mobs (elite). Loot them for the Druidical Remains	擊殺 |cFFFF5722雷戈蟲巢|r 小怪（精英）。拾取它們的 |cFF00BCD4德魯伊的遺骸|r
+This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group	|cFFFCDC00這個掉落物的掉率很低，可能會耗費不少時間。建議組一個5人小隊來刷|r
+Travel to Frostwhisper Gorge in Winterspring	前往 |cFFfa9602冬泉谷|r的霜語峽谷
+Kill Frostmaul Giants and Frostmaul Preservers (elite). Loot them for the Starbreeze Village Relic	擊殺 |cFFFF5722霜槌巨人|r 和 |cFFFF5722霜槌保衛者|r（精英）。拾取它們的 |cFF00BCD4星風村遺物|r
+Travel to Tyr's Hand in Eastern Plaguelands	前往 |cFFfa9602東瘟疫之地|r的提爾之手號
+Kill Scarlet Praetorians (elite). Loot them for the Brilliant Sword of Zealotry	擊殺 |cFFFF5722血色禁衛隊|r (精英)。拾取|cFFFF5722狂熱光芒之劍|r
+Travel to Purgation Isle in Hillsbrad Foothills	前往 |cFFfa9602希爾斯布萊德丘陵|r 的贖罪島
+Kill Undead Ghosts (elite) on the island. Loot them for Soul Ashes of the Banished	擊殺島上的|cFFFF5722亡靈|r（精英），拾取|cFF00BCD4放逐者的靈魂灰燼|r
+Turn in Components of Importance	交任務 重要的材料
+Accept The Left Piece of Lord Valthalak's Amulet	接受任務 瓦塔拉克飾品的左瓣
+Enter Blackrock Spire	進入黑石塔
+Kill Mor Grayhoof. Loot him for the [Left Piece of Lord Valthalak's Amulet]	擊殺|cFFFF5722莫爾·灰蹄|r。從他身上拾取|cFF00BCD4瓦塔拉克飾品的左瓣|r
+Use the [Brazier of Beckoning] in War Master Voone's room to summon Mor Grayhoof	|cFFFCDC00使用|r [召喚火盆] |cFFFCDC00在|r |cFFFF5722指揮官沃恩的|r |cFFFCDC00房間內召喚|r |cFFFF5722莫爾·灰蹄|r
+Enter the Eastern entrance of Dire Maul--c:Kalimdor,43.84,67.41	進入厄運之槌的東入口
+Kill Isalien. Loot her for the [Left Piece of Lord Valthalak's Amulet]	擊殺|cFFFF5722依薩利恩|r。從她身上拾取[|cFF00BCD4瓦塔拉克飾品的左瓣|r]
+Use the [Brazier of Beckoning] in Alzzin the Wildshaper's room to summon Isalien	|cFFFCDC00在|r |cFFFCDC00奧茲恩的|r|cFFFF5722房間中使用|r|cFFFCDC00召喚火盆|r|cFFFF5722來召喚依薩利恩|r
+Kill Jarien and Sothos. Loot them for the [Left Piece of Lord Valthalak's Amulet]	擊殺|cFFFF5722亞雷恩|r和|cFFFF5722索托斯|r，從他們身上拾取|cFF00BCD4瓦塔拉克飾品的左瓣|r
+Use the [Brazier of Beckoning] in Balnazzar's room to summon Jarien and Sothos	|cFFFCDC00使用|r 召喚火盆|cFFFCDC00在|r|cFFFF5722巴納札爾的|r|cFFFCDC00房間中召喚|r|cFFFF5722亞雷恩|r|cFFFCDC00和|r|cFFFF5722索托斯|r
+Enter Scholomance	進入通靈學院
+Kill Kormok. Loot him for the [Left Piece of Lord Valthalak's Amulet]	擊殺 |cFFFF5722庫爾莫克|r。從他身上拾取 [|cFF00BCD4瓦塔拉克飾品的左瓣|r]
+Use the [Brazier of Beckoning] in Ras Frostwhisper's room to summon Kormok	|cFFFCDC00在|r |cFFFCDC00萊斯·霜語|r |cFFFF5722的房間內使用|r[召喚火盆] |cFFFCDC00來召喚|r |cFFFF5722庫爾莫克|r
+Turn in The Left Piece of Lord Valthalak's Amulet	交任務 塔拉克飾品的左瓣
+Accept I See Alcaz Island In Your Future...	接受任務 奧卡茲島在你前方……
+Travel to Alcaz Island in Dustwallow Marsh	前往 |cFFfa9602塵泥沼澤|r的奧卡茲島
+Kill Strashaz Naga (elite). Loot them for their Bloodkelp	擊殺 |cFFFF5722斯塔莎茲海妖|r (精英)。收集他們的 |cFF00BCD4血藻|r
+Turn in I See Alcaz Island In Your Future...	交任務 奧卡茲島在你前方……
+Accept More Components of Importance	接受任務 更多重要的材料
+Turn in More Components of Importance	交任務 更多重要的材料
+Accept The Right Piece of Lord Valthalak's Amulet	接受任務 瓦塔拉克飾品的右瓣
+Kill Mor Grayhoof. Loot him for the [Right Piece of Lord Valthalak's Amulet]	擊殺 |cFFFF5722莫爾·灰蹄|r。拾取他的 [|cFF00BCD4瓦塔拉克飾品的右瓣|r]
+Use the [Left Piece of Lord Valthalak's Amulet], [Right Piece of Lord Valthalak's Amulet] and [Top Piece of Lord Valthalak's Amulet] to create [Lord Valthalak's Amulet]	|cFFFCDC00使用|r [|cFF00BCD4瓦塔拉克飾品的左瓣|r]|cFFFCDC00、|r[|cFF00BCD4瓦塔拉克飾品的右瓣|r] |cFFFCDC00和|r [|cFF00BCD4瓦塔拉克飾品的上瓣|r] |cFFFCDC00來合成|r [|cFF00BCD4瓦塔拉克飾品|r]
+If you lost the [Top Piece of Lord Valthalak's Amulet], talk to Bodley to obtain it again	|cFFFCDC00如果你丟失了|r [|cFF00BCD4瓦塔拉克飾品的上瓣|r]|cFFFCDC00，去找|r |cFF00FF25佈德利|r |cFFFCDC00重新獲取|r
+Kill Isalien. Loot her for the [Right Piece of Lord Valthalak's Amulet]	殺死 |cFFFF5722伊薩利恩|r。拾取她的 [|cFF00BCD4瓦塔拉克飾品的右瓣|r]
+Kill Jarien and Sothos. Loot them for the [Right Piece of Lord Valthalak's Amulet]	擊殺|cFFFF5722亞雷恩|r和|cFFFF5722索托斯|r。從他們身上拾取[|cFF00BCD4瓦塔拉克飾品的右瓣|r]
+Kill Kormok. Loot him for the [Right Piece of Lord Valthalak's Amulet]	擊殺|cFFFF5722庫爾莫克|r。從他身上拾取[|cFF00BCD4瓦塔拉克飾品的右瓣|r]
+Turn in The Right Piece of Lord Valthalak's Amulet	交任務 瓦塔拉克飾品的右瓣
+Accept Final Preparations	接受任務 最後的準備
+Kill Orcs in Blackrock Spire. Loot them for their Blackrock Bracers	擊殺黑石塔中的|cFFFF5722獸人|r，拾取它們掉落的|cFF00BCD4黑石護腕|r
+Collect a [Flask of Supreme Power]	|cFF0E8312收集一瓶|r [超級能量合劑]
+Turn in Final Preparations	交任務 最後的準備
+Accept Mea Culpa, Lord Valthalak	接受任務 瓦塔拉克公爵
+Kill Lord Valthalak. Then use [Lord Valthalak's Amulet] on his corpse	|cFFFF5722擊殺|r |cFFFCDC00瓦塔拉克公爵|r。|cFFFCDC00然後對他的屍體使用|r [瓦塔拉克飾品]
+Use the [Brazier of Beckoning] in The Beast's room to summon Lord Valthalak	|cFFFCDC00在|r |cFFFCDC00比斯巨獸|r |cFFFF5722的房間內使用|r [召喚火盆] |cFFFCDC00來召喚|r |cFFFF5722瓦塔拉克公爵|r
+Talk to the Spirit of Lord Valthalak that appears	與出現的 |cFF00FF25瓦塔拉克公爵之魂|r 對話
+Turn in Mea Culpa, Lord Valthalak	交任務 瓦塔拉克公爵
+Accept Return to Bodley	接受任務 向伯德雷回覆
+Turn in Accept Return to Bodley	交任務 向伯德雷回覆
+Accept Back to the Beginning	接受任務 回到起點
+Turn in Back to the Beginning	交任務 回到起點
+Accept Saving the Best for Last	接受任務 最後的獎賞
+You will need [Wildheart Cowl] and [Wildheart Vest] to turn in this quest	你需要 [|cFF00BCD4野性之心兜帽|r] 和 [|cFF00BCD4野性之心外衣|r] 來完成任務
+You will need [Beaststalker's Cap] and [Beaststalker's Tunic] to turn in this quest	你需要 [|cFF00BCD4野獸追獵者之帽|r] 和 [|cFF00BCD4野獸追獵者外套|r] 來完成任務
+You will need [Magister's Crown] and [Magister's Robes] to turn in this quest	你需要 [|cFF00BCD4博學者頭冠|r] 和 [|cFF00BCD4博學者長袍|r] 來完成任務
+You will need [Lightforge Helm] and [Lightforge Breastplate] to turn in this quest	你需要 [|cFF00BCD4光鑄頭盔|r] 和 [|cFF00BCD4光鑄胸甲|r] 來完成任務
+You will need [Devout Crown] and [Devout Robe] to turn in this quest	你需要 [|cFF00BCD4虔誠頭冠|r] 和 [|cFF00BCD4虔誠長袍|r] 來完成任務
+You will need [Shadowcraft Cap] and [Shadowcraft Tunic] to turn in this quest	你需要 [|cFF00BCD4迅影罩帽|r] 和 [|cFF00BCD4迅影外套|r] 來完成任務
+You will need [Dreadmist Mask] and [Dreadmist Robe] to turn in this quest	你需要 [|cFF00BCD4鬼霧面具|r] 和 [|cFF00BCD4鬼霧長袍|r] 來完成任務
+You will need [Helm of Valor] and [Breastplate of Valor] to turn in this quest	你需要 [|cFF00BCD4勇氣頭盔|r] 和 [|cFF00BCD4勇氣胸甲|r] 來完成任務
+Turn in Saving the Best for Last	交任務 最後的獎賞
+You will need [Coif of Elements] and [Vest of Elements] to turn in this quest	你需要攜帶 [|cFF00BCD4元素罩帽|r] 和 [|cFF00BCD4元素外衣|r] 來交這個任務
 Talk to Conservator Ilthalaine	與 |cFF00FF25管理員伊爾薩萊恩|r 對話
 Accept The Balance of Nature	接受任務 自然的平衡
 Kill Young Nightsabers and Young Thistle Boars	擊殺 |cFFFF5722夜刃豹幼崽|r 和 |cFFFF5722草刺野豬幼崽|r
@@ -2920,6 +3215,7 @@ Talk to Dewin Shimmerdawn	與 |cFF00FF25德溫·晨光|r對話
 This is a limited supply item. Skip this step if Dewin Shimmerdawn doesn't have any	|cFFFCDC00這是限量供應物品。如果 |cFF00FF25德溫·晨光|r 沒有庫存，請跳過此步驟|r
 Travel to Saldean's Farm	前往薩丁農場
 Turn in Return to Lewis	交任務 返回西部荒野
+Buy food/water if needed	|cFF0E8312如有需要，購買食物/水|r
 [Longjaw Mud Snapper] is very cheap	[長嘴泥鰍] |cFFFCDC00非常便宜|r
 Open the Sacks of Oats on the ground. Loot them for the Handful of Oats	打開地上的 |cFFDB2EEF一袋燕麥|r。拾取他們的 |cFF00BCD4一捧燕麥|r
 You can usually find them near Farm Fences or Buildings	|cFFFCDC00你通常可以在農場的圍欄或建築物附近找到它們|r
@@ -3118,7 +3414,6 @@ Kill Foreststrider Fledglings and Foreststriders. Loot them for their Strider Me
 Be careful Foreststrider Fledglings [Flee] at <30% health	|cFFFCDC00注意|r|cFFFF5722森林陸行鳥雛鳥|r [逃跑]|cFFFCDC00會在生命值低於 30% 時觸發|r
 Kill Reef Crawlers. Loot them for their Fine Crab Chunks	擊殺 |cFFFF5722暗礁蟹|r。拾取他們的 |cFF00BCD4優質蟹肉|r
 Consider skipping some of the level 17 Reef Crawlers if you get decent drops. You don't have to complete this quest now	|cFFFCDC00如果獲得不錯的掉落|r，|cFFFF5722可以考慮跳過一些17級的|r |cFFFCDC00暗礁蟹|r |cFFFCDC00。你不必現在完成這個任務|r
-Be careful as they can cast [Muscle Tear] an instant attack dealing 30-55 damage	小心，他們會施放[撕裂肌肉]，這是一個順發攻擊，可以造成30-55傷害
 Use the [Empty Sampling Tube] at the base of the Cliffspring River	|cFFFCDC00使用|r [空的水樣試管] |cFFFCDC00在峭壁之泉河的河底使用|r
 Travel up the ramp toward the Buzzbox 323	沿著斜坡向上前往|cFFDB2EEF傳聲盒323號|r
 Click the Buzzbox 323 on the ground	點擊地上的 |cFFDB2EEF傳聲盒323號|r
@@ -4436,7 +4731,6 @@ Turn in Return to Kristoff	交任務 克里斯托弗的書
 [Supplies for Sven]	[斯溫的貨物]
 [Crate of Horseshoes]	[一箱馬掌]
 Talk to Milstaff	與 |cFF00FF25貝爾斯塔弗|r 對話
-Travel to Wetlands	前往溼地
 Delete your Hearthstone	刪除你的爐石
 Kill wolves until you have 50c worth of vendor trash. Vendor, then buy x10 water from Brother Danil.	擊殺狼群直到獲得價值50銅的垃圾物品。賣給商人，然後從丹尼爾修士處購買x10瓶水。
 Grind to 2	刷怪到2級
@@ -4776,9 +5070,6 @@ Talk to Marshal Maxwell	與 |cFF00FF25麥克斯韋爾元帥|r 對話
 Travel to Flame Crest	前往火焰峰
 Talk to Ragged John	與 |cFF00FF25狼狽不堪的約翰|r 對話
 Accept Marshal Windsor	接受任務 溫德索爾元帥
-Travel to Blackrock Mountain	前往 |cFFfa9602黑石山|r
-Enter Blackrock Depths	進入黑石深淵
-Make sure you have a group ready	|cFFFCDC00確保你已組好隊伍|r
 Talk to Marshal Windsor	與|cFF00FF25溫德索爾元帥|r 對話
 If your group does not have a Rogue you may need to kill High Interrogator Gerstahn for the Prison Cell Key to open the doors	|cFFFCDC00如果你的隊伍中沒有盜賊，你可能需要擊殺|r |cFFFF5722審訊官格斯塔恩|r |cFFFCDC00來獲取|r |cFF00BCD4監獄牢房鑰匙|r |cFFFCDC00以打開牢門|r
 Turn in Marshal Windsor	交任務 溫德索爾元帥
@@ -4810,6 +5101,199 @@ Escort Reginald Windsor into Stormwind Keep	護送 |cFF00FF25雷吉納德·溫�
 Do not assist Reginald Windsor in combat while inside the Keep. If you do so there is a high chance you may die. Stay back at the arrow location and let the event finish on its own. It will take a few minutes	在要塞內千萬不要幫|cFF00FF25雷吉納德·溫德索爾|r 打怪。如果你插手，極有可能會白送命。老實呆在箭頭標記的位置，等劇情自己放完就行。這會持續幾分鐘
 Turn in The Great Masquerade	交任務 潛藏者
 Accept The Dragon's Eye	接受任務 巨龍之眼
+Perform the mountain skip to reach Haleh--c:Winterspring,54.54,51.21	利用山地跳躍到達 |cFF00FF25哈爾琳|r
+The starting location is marked on your map. Follow the waypoint arrow carefully	開始位置已在你的地圖上標記。請仔細跟隨路點箭頭
+If you have [Noggenfogger Elixirs], you can use them to gain [Slow Fall] to make the jump easier	|cFFFCDC00如果你有|r [諾格弗格藥劑]|cFFFCDC00，你可以使用它們來獲得|r [緩落術] |cFFFCDC00效果，使跳躍變得更容易|r
+If you have [Noggenfogger Elixirs] or [Light Feathers], you can use them to gain [Slow Fall] to make the jump easier	|cFFFCDC00如果你有|r [諾格弗格藥劑]|cFFFCDC00或者|r [輕羽毛]|cFFFCDC00，你可以使用它們來獲得|r [緩落術] |cFFFCDC00效果，使跳躍變得更容易|r
+If you have [Noggenfogger Elixirs] or [Light Feathers], you can use them to gain [Slow Fall] or [Levitate] to make the jump easier	|cFFFCDC00如果你有|r [諾格弗格藥劑]|cFFFCDC00或者|r [輕羽毛]|cFFFCDC00，你可以使用它們來獲得|r [緩落術] |cFFFCDC00或者|r [漂浮]|cFFFCDC00效果，使跳躍變得更容易|r
+Talk to Haleh	與 |cFF00FF25哈爾琳|r 對話
+Turn in The Dragon's Eye	交任務 巨龍之眼
+Accept Drakefire Amulet	接受任務 龍火護符
+Kill General Drakkisath. Loot him for Blood of the Black Dragon Champion	擊殺 |cFFFF5722達基薩斯將軍|r。拾取他的 |cFF00BCD4黑龍勇士之血|r
+Be careful of the blue circle in front of Haleh. Stepping on it will teleport you into the cave	|cFFFCDC00小心|cFF00FF25 哈爾琳|r 面前的藍色圓圈。踩上去會將你傳送回洞穴裡|r
+Turn in Drakefire Amulet	交任務 龍火護符
+Be careful! DO NOT step on the blue circle in front of Haleh. This will teleport you into the cave with an elite dragon and you could DIE	|cFFFCDC00小心！千萬不要踩到 |cFF00FF25哈爾琳|r 前面的藍色圓圈。這會將你傳送到洞穴，裡面有精英龍，你可能會死|r
+Travel to Kargath in Badlands	前往 |cFFfa9602荒蕪之地|r 的卡加斯
+Talk to Warlord Goretooth to receive [Warlord Goretooth's Command]. Use it to accept the quest	與 |cFF00FF25軍官高圖斯|r 對話來接收 [|cFF00BCD4高圖斯的命令|r]。使用它來接受任務
+Accept Warlord's Command	接受任務 高圖斯的命令
+This is a 5-10 man dungeon	|cFFFCDC00這是一個5-10人副本|r
+Loot the Important Blackrock Documents	拾取 |cFF00BCD4重要的黑石文件|r
+This has 4 different possible spawn points in the dungeon:	它在副本裡有4個不同的隨機刷新位置：
+At the feet of Overlord Wyrmthalak	|cFFFCDC00在|r 維姆薩拉克|cFFFF5722的腳下|r
+In an empty corner next to War Master Voone	|cFFFCDC00在|r 指揮官沃恩|cFFFF5722 旁邊的一個空角落裡|r
+Near Highlord Omokk	|cFFFCDC00在|r 歐莫克大王|cFFFF5722 附近|r
+Next to Urok Doomhowl's Tribute Pile	|cFFFCDC00在 |cFFFF5722烏洛克|r 的貢品堆旁邊|r
+Kill Highlord Omokk, War Master Voone and Overlord Wyrmthalak	擊殺 |cFFFF5722歐莫克大王|r、|cFFFF5722指揮官沃恩|r 和 |cFFFF5722維姆薩拉克|r
+Talk to Warlord Goretooth	與|cFF00FF25軍官高圖斯|r 對話
+Turn in Warlord's Command	交任務 高圖斯的命令
+Accept Eitrigg's Wisdom	接受任務 伊崔格的智慧
+Talk to Eitrigg and go through the dialogue, then talk to Thrall	與 |cFF00FF25伊崔格|r 對話並完成對話，然後與 |cFF00FF25薩爾|r 對話
+Turn in Eitrigg's Wisdom	交任務 伊崔格的智慧
+Accept For The Horde!	接受任務 為部落而戰！
+Kill Rend Blackhand. Loot him for his Head	擊殺 |cFFFF5722雷德·黑手|r。拾取他的 |cFF00BCD4頭顱|r
+Talk to Thrall	與 |cFF00FF25薩爾|r 對話
+Turn in For The Horde!	交任務 為部落而戰！
+Accept What the Wind Carries	接受任務 風吹來的消息
+Listen to Thrall's tale	聆聽 |cFF00FF25薩爾|r 的故事
+Turn in What the Wind Carries	交任務 風吹來的消息
+Accept The Champion of the Horde	接受任務 部落的勇士
+Fly to Sun Rock Retreat	飛往烈日石居
+Talk to Rexxar	與 |cFF00FF25雷克薩|r 對話
+Rexxar patrols North to South through Desolace. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path	|cFF00FF25雷克薩|r會由北向南巡邏穿過|cFFFCDC00淒涼之地|cFFfa9602|r。他的巡邏路線已在地圖上標出。跟隨路徑點箭頭，以確保你覆蓋了他的整條巡邏路線|r
+Turn in The Champion of the Horde	交任務 部落的勇士
+Accept The Testament of Rexxar	接受任務 雷克薩的遺言
+Talk to Myranda the Hag	與 |cFF00FF25巫女麥蘭達|r 對話
+Turn in The Testament of Rexxar	交任務 雷克薩的遺言
+Accept Oculus Illusions	接受任務 黑龍幻象
+Kill any type of Dragonkin. Loot them for their Black Dragonspawn Eyes	擊殺任何類型的 |cFFFF5722龍類|r。拾取它們的 |cFF00BCD4黑色龍人的眼球|r
+Turn in Oculus Illusions	交任務 黑龍幻象
+Accept Emberstrife	接受任務 埃博斯塔夫
+Enter Emberstrife's Den	進入埃博斯塔夫的洞穴
+Be careful! Make sure you use the [Amulet of Draconic Subversion] BEFORE you approach Emberstrife or he might KILL you	|cFFFCDC00當心！確保你使用|r [龍形護符] |cFFFCDC00在接近|cFFFF5722埃博斯塔夫|r之前，否則他可能會把你殺掉|r
+Talk to Emberstrife	與 |cFF00FF25埃博斯塔夫|r 對話
+Use the [Amulet of Draconic Subversion] to disguise yourself	|cFFFCDC00使用|r [龍形護符] |cFFFCDC00來偽裝自己|r
+Turn in Emberstrife	交任務 埃博斯塔夫
+Accept The Test of Skulls, Scryer	接受任務 龍骨試煉，斯克利爾
+Accept The Test of Skulls, Somnus	接受任務 龍骨試煉，索姆努斯
+Accept The Test of Skulls, Chronalis	接受任務 龍骨試煉，克魯納里斯
+Kill Scryer in Winterspring	在 |cFFFF5722冬泉谷|r 擊殺 |cFFfa9602斯克利爾|r
+Kill Somnus in Swamp of Sorrows	在 |cFFFF5722悲傷沼澤|r 擊殺 |cFFfa9602索姆努斯|r
+Kill Chronalis in Tanaris	在 |cFFFF5722塔納利斯|r 擊殺 |cFFfa9602克魯納里斯|r
+Loot them for their Skulls	從他們身上獲取 |cFF00BCD4頭骨|r
+Their locations are marked on the map. It is recommended to do this with at least 5 players	|cFFFCDC00他們的位置標記在地圖上。建議至少與5名玩家一起進行此任務|r
+Enter the Mazthoril cave	進入索瑞爾洞穴
+Kill Scryer in the back of the cave. Loot him for his Skull	在洞窟深處擊殺 |cFFFF5722斯克利爾|r。拾取他的 |cFF00BCD4顱骨|r
+Be careful of his [Frost Breath] ability (AOE spray in front of him)	|cFFFCDC00小心他的|r [冰息術] |cFFFCDC00技能（它面前的AOE噴吐）|r
+Kill Somnus. Loot him for his Skull	擊殺 |cFFFF5722索姆努斯|r。拾取它的 |cFF00BCD4顱骨|r
+Be careful of his [Corrosive Acid Breath] ability (AOE spray in front of him)	|cFFFCDC00小心他的|r [腐蝕酸液吐息] |cFFFCDC00技能（它面前的AOE噴吐）|r
+He patrols in a small circle south/east of the lake	|cFFFCDC00他在湖的東南面繞著小圈巡邏|r
+Travel to the Caverns of Time	前往時光之穴
+Kill Chronalis. Loot him for his Skull	擊殺 |cFFFF5722克魯納里斯|r。拾取它的 |cFF00BCD4顱骨|r
+Be careful of his [Sand Breath] ability (AOE spray in front of him)	|cFFFCDC00小心他的|r [沙塵之息] |cFFFCDC00技能（它面前的AOE噴吐）|r
+Turn in The Test of Skulls, Scryer	交任務 龍骨試煉，斯克利爾
+Turn in The Test of Skulls, Somnus	交任務 龍骨試煉，索姆努斯
+Turn in The Test of Skulls, Chronalis	交任務 龍骨試煉，克魯納里斯
+Accept The Test of Skulls, Axtroz	接受任務 龍骨試煉，埃克托茲
+Travel to the Dragonmaw Gates	前往龍喉大門
+Kill Axtroz. Loot him for his Skull	殺死 |cFFFF5722埃克托茲|r。拾取他的 |cFF00BCD4顱骨|r
+Be careful of his [Flame Breath] ability (AOE spray in front of him)	|cFFFCDC00小心他的|r [火息術] |cFFFCDC00技能（它面前的AOE噴吐）|r
+Turn in The Test of Skulls, Axtroz	交任務 龍骨試煉，埃克托茲
+Accept Ascension...	接受任務 晉升……
+Turn in Ascension...	交任務 晉升……
+Accept Blood of the Black Dragon Champion	接受任務 黑龍勇士之血
+Turn in Blood of the Black Dragon Champion	交任務 黑龍勇士之血
+Talk to Lothos Riftwaker	與|cFF00FF25洛索斯·天痕|r 對話
+Accept Attunement to the Core	接受任務 熔火之心的傳送門
+Take a right before entering the The Lyceum and loot the Core Fragment on the ground outside the Molten Core instance portal	在進入講學廳之前向右轉，並在|cFF00BCD4熔火之心|r副本傳送門外的地面上拾取|cFFfa9602熔火碎片|r
+The fastest way to get here is by doing the 'Lava skip'. This starts from the platform of Lord Incendius	|cFFFCDC00最快到達這裡的方法是從岩漿裡游過去。這需要從|r伊森迪烏斯勳爵|cFFFF5722的平臺開始|r
+Turn in Attunement to the Core	交任務 熔火之心的傳送門
+Kill the Scarshield Quartermaster. Loot him for [Blackhand's Command]. Use it to accept the quest	擊殺 |cFFFF5722裂盾軍需官|r。拾取他的 [|cFF00BCD4黑手的命令|r]。用它來接受任務
+This is a strong level 55 elite. Do this with a group for safety	|cFFFCDC00這是一個強大的55級精英。為了安全起見，找個隊伍一起做|r
+He is located in the hallway to the right of the Blackrock Spire instance portal	|cFFFCDC00他位於黑石塔副本傳送門右邊的走廊中|r
+Accept Blackhand's Command	接受任務 黑手的命令
+Click Drakkisath's Brand in the final room of Upper Blackrock Spire behind General Drakkisath	點擊位於|cFFDB2EEF達基薩斯將軍|r 身後，黑石塔上層最終房間內的|cFFFF5722達基薩斯的烙印|r
+Turn in Blackhand's Command	交任務 黑手的命令
+Kill all types of mobs in Blackrock Spire until you loot an [Unadorned Seal of Ascension]	擊殺黑石塔中的各種小怪，直到你拾取一個 [|cFF00BCD4原始晉升印章|r]
+Talk to Scarshield Infiltrator	與 |cFF00FF25裂盾滲透者|r 對話
+As you enter Hordemar City at the start of the dungeon, he will be located on a platform to your left	|cFFFCDC00在你剛進入副本的霍德瑪爾城時，他會位於你左側的一個平臺上|r
+Accept Seal of Ascension	接受任務 晉升印章
+Kill Highlord Omokk. Loot him for Gemstone of Spirestone	擊殺 |cFFFF5722歐莫克大王|r。拾取他的 |cFF00BCD4尖石寶鑽|r
+Kill War Master Voone. Loot him for Gemstone of Smolderthorn	擊殺 |cFFFF5722指揮官沃恩|r。拾取他的 |cFF00BCD4燃棘寶鑽|r
+Kill Overlord Wyrmthalak. Loot him for Gemstone of Bloodaxe	擊殺 |cFFFF5722維姆薩拉克|r。拾取他的 |cFF00BCD4血斧寶鑽|r
+The Gemstones have a ~30% drop chance. You will most likely have to complete multiple LBRS runs	|cFFFCDC00這些|r|cFF00BCD4寶鑽|r|cFFFCDC00的掉落幾率約為30%。你很可能需要打多次黑石塔下層|r
+Turn in Seal of Ascension	交任務 晉升印章
+Open [Vaelan's Gift] to loot [Unforged Seal of Ascension] and [Orb of Draconic Energy]	|cFFFCDC00打開|r [維埃蘭的禮物] |cFFFCDC00來拾取|r [|cFF00BCD4未鑄造的晉升印章|r] |cFFFCDC00和|r [|cFF00BCD4龍力寶珠|r]
+You will need a group of at least 3 players to complete this next section	|cFFFCDC00你需要一個至少有3名玩家的隊伍才能完成接下來的部分|r
+You will need a group of at least 3 players to complete this next section, including a tank and healer for safety!	|cFFFCDC00你需要至少3個玩家的隊伍來完成下一階段，包括一個坦克和一個治療者以確保安全！|r
+Place the [Unforged Seal of Ascension] on the ground before pulling Emberstrife	|cFFFCDC00在開怪|r 埃博斯塔夫|cFF00BCD4 之前，先將|r [|cFFFCDC00未淬火的晉升印章|r] |cFFFF5722放在地上|r
+Attack Emberstrife. Once he is below 10% health, use the [Orb of Draconic Energy] to gain control of Emberstrife	|cFFFCDC00攻擊|r |cFFFF5722埃博斯塔夫|r。|cFFFCDC00當他的血量低於10%時，使用|r [|cFF00BCD4龍力寶珠|r] |cFFFCDC00來控制|r |cFFFF5722埃博斯塔夫|r
+Cast [Flames of the Black Flight] to forge the [Unforged Seal of Ascension] that you placed on the ground	|cFFFCDC00施放|r [黑龍之焰] |cFFFCDC00來鍛造你放在地上的|r [|cFF00BCD4未鑄造的晉升印章|r] |cFFFCDC00|r
+Once complete, loot the Forged Seal of Ascension on the ground	完成後，拾取地上的 |cFFDB2EEF鍛造的晉升印章|r
+Go to the Auction House in any Major city and buy 2 [Thorium Bars]	|cFFFCDC00前往任何主城的拍賣行併購買2個|r [瑟銀錠]
+Talk to Courier Hammerfall	與 |cFF00FF25信使考雷·落錘|r 對話
+Courier Hammerfall patrols through all of Ironforge	|cFF00FF25信使考雷·落錘|r |cFFFCDC00在整個鐵爐堡巡邏|r
+This quest can also be accepted in Stormwind City or Darnassus	|cFFFCDC00此任務也可在|r |cFFfa9602暴風城|r |cFFFCDC00或者|r |cFFfa9602達納蘇斯|r 接取
+Accept A Call to Arms: The Plaguelands!	接受任務 戰鬥的號角：瘟疫之地！
+Talk to Commander Ashlam Valorfist	與 |cFF00FF25指揮官阿什拉姆·瓦羅菲斯特|r 對話
+Turn in A Call to Arms: The Plaguelands!	交任務戰鬥的號角：瘟疫之地！
+Accept Clear the Way	接任務 掃清道路
+Kill Skeletal Flayers and Slavering Ghouls	擊殺 |cFFFF5722骷髏剝皮者|r 和 |cFFFF5722被奴役的食屍鬼|r
+Accept All Along the Watchtowers	接受任務 標記哨塔
+Use the [Beacon Torch] next to the Tower entrance. You can do this without aggroing the Elite Skeletal Warlord inside	|cFFFCDC00在哨塔入口旁使用|r [信號火炬] |cFFFCDC00。你可以在不引到裡面精英|cFFFF5722 骷髏軍官|r 的情況下完成此操作|r
+Turn in All Along the Watchtowers	交任務 標記哨塔
+Accept Scholomance	接受任務 通靈學院
+Delete the [Beacon Torch]	摧毀 [信號火炬]
+Talk to Alchemist Arbington	與 |cFF00FF25化學家阿爾比頓|r 對話
+Turn in Scholomance	交任務 通靈學院
+Accept Skeletal Fragments	接受任務 骸骨碎片
+Kill Skeletal Executioners and Skeletal Acolytes. Loot them for their Skeletal Fragments	擊殺 |cFFFF5722骷髏劊子手|r 和 |cFFFF5722骷髏侍僧|r。拾取他們的 |cFF00BCD4骸骨碎片|r
+Turn in Skeletal Fragments	交任務 骸骨碎片
+Accept Mold Rhymes With...	接受任務 昂貴的模具
+Talk to Krinkle Goodsteel	與 |cFF00FF25克林科·古德斯迪爾|r 對話
+Turning in this quest requires you to pay 15 Gold	|cFFFCDC00交任務需要支付15金錢|r
+Turn in Mold Rhymes With...	交任務 昂貴的模具
+Accept Fire Plume Forged	接受任務 火羽山
+If you did not buy them earlier, go to the Auction House in any Major city and buy 2 [Thorium Bars]	|cFFFCDC00如果你之前沒有購買它們，前往任何主城的拍賣行併購買2個|r [瑟銀錠]
+Talk to Bera Stonehammer	與 |cFF00FF25博拉·石錘|r 對話
+Fly to Un'Goro Crater	飛往安戈洛環形山
+Travel to the top of the mountain at Fire Plume Ridge	前往火羽山的山頂
+Use the [Skeleton Key Mold] at the pool of lava to create the Unfinished Skeleton Key	|cFFFCDC00在岩漿池中使用|r [骷髏鑰匙模具] |cFFFCDC00來製造|r |cFF00BCD4未完工的骷髏鑰匙|r
+Turn in Fire Plume Forged	交任務 火羽山
+Accept Araj's Scarab	接受任務 阿拉基的聖甲蟲
+Travel to the center of the Ruins of Andorhal	前往安多哈爾廢墟的中心
+Kill Araj the Summoner. Loot Araj's Phylactery on the ground for Araj's Scarab	擊殺 |cFFFF5722召喚者阿拉基|r。拾取地上 |cFFDB2EEF阿拉基的護符匣|r 以獲得 |cFF00BCD4阿拉基的聖甲蟲|r
+Araj is a strong elite. It is recommended to kill him in a group of at least 3 players	|cFFFF5722阿拉基|r |cFFFCDC00是一個強大的精英怪。建議至少3名玩家組隊擊殺他|r
+Use an [Attuned Dampener] on him if you have one	|cFFFCDC00如果你有的話，對他使用|r [疫病中和器] |cFFFCDC00|r
+Araj is a strong elite and is surrunded by many mobs, clear them carefully. It is recommended to kill him in a group of at least 4 players	|cFFFF5722阿拉基|r |cFFFCDC00是一個強力的精英，並且周圍有許多怪物，請小心清理它們。建議組成一個至少有4名玩家的隊伍來擊殺他|r
+Turn in Araj's Scarab	交任務 阿拉基的聖甲蟲
+Turn in The Key to Scholomance	交任務 通靈學院的鑰匙
+Talk to Harbinger Balthazad	與|cFF00FF25預言者巴薩扎德|r 對話
+This quest can be also be accepted in Orgrimmar or Thunder Bluff	|cFFFCDC00此任務也可在|r |cFFfa9602奧格瑞瑪|r |cFFFCDC00或者|r |cFFfa9602雷霆崖|r 接取
+Travel toward The Bulwark in Tirisfal Glades	前往|cFFfa9602提瑞斯法林地|r 的亡靈壁壘
+Talk to Derrington	與 |cFF00FF25德靈頓|r 對話
+Accept Scarlet Diversions	接受任務 誤導血色十字軍
+Click the Box of Incendiaries by the fire	點擊火堆邊的 |cFFDB2EEF火巖箱|r
+Click the Command Tent, then use your [Scourge Banner]	點擊 |cFFDB2EEF指揮官帳篷|r，然後使用你的 [天災戰旗]
+These mobs are relatively difficult and can chain-pull each other, so be careful	|cFFFCDC00這些怪物比較難打，而且容易引到周圍的怪，小心點|r
+Turn in Scarlet Diversions	交任務 誤導血色十字軍
+Talk to Dithers	與 |cFF00FF25迪瑟斯|r 對話
+Talk to Runk	與 |cFF00FF25魯克|r 對話
+Travel toward the Bulwark in Tirisfal Glades	前往|cFFfa9602提瑞斯法林地|r 的亡靈壁壘
+Talk to Franclorn Forgewright	與|cFF00FF25弗蘭克羅恩·鑄鐵|r 對話
+You must be a [Ghost] to be able to talk to Franclorn Forgewright	|cFFFCDC00你必須處於|r [靈魂狀態] |cFFFCDC00才能與|r |cFF00FF25弗蘭克羅恩·鑄鐵|r 對話
+Die intentionally in the lava in Blackrock Mountain, ideally near the Molten Core entrance location	|cFFFCDC00跳進黑石山的岩漿中送死，最好是在熔火之心傳送門入口附近|r
+Accept Dark Iron Legacy	接受任務 黑鐵的遺產
+Turn in Dark Iron Legacy	交任務 黑鐵的遺產
+Click the Brazier of Embersight to gain the [Emberglow Vision] debuff	|cFFFCDC00點擊|r |cFFDB2EEF燼視火盆|r |cFFFCDC00來獲得|r [燼輝視界] |cFFFCDC00debuff|r
+You must have the [Emberglow Vision] debuff to see him	|cFFFCDC00你必須擁有|r [燼輝視界] |cFFFCDC00debuff才能看到他|r
+Ressurect at your corpse and enter Blackrock Depths	在你的屍體處復活並進入黑石深淵
+Kill Fineous Darkvire. Loot him for the Ironfel	擊殺|cFFFF5722弗諾斯·達克維爾|r。拾取 |cFF00BCD4鐵膽之錘|r
+He patrols the quarry outside of Lord Incendius' chamber	|cFFFCDC00他在伊森迪奧斯房間外的採石場巡邏|r
+Run back near the location above the Ring of Law	跑回到秩序競技場上方的區域附近
+Click the Monument of Franclorn Forgewright	點擊 |cFFDB2EEF弗蘭克羅恩·鑄鐵的雕像|r
+This is a green Imp at the start of the instance. He will run away after talking to him. You'll have to chase and talk to him multiple times until he becomes hostile in The Hidden Reach chamber	|cFFFCDC00這是副本入口處的一隻綠名|cFF00FF25小鬼|r。和他對話後他會逃跑。你需要一路追趕並多次和他對話，直到他在隱秘林地的大廳裡變成敵對狀態|r
+Kill Pusillin once he becomes hostile. Loot him for the [Crescent Key]	擊殺變成敵對狀態的 |cFFFF5722普希林|r。搜刮他的屍體以拾取 [|cFF00BCD4月牙鑰匙|r]
+Five [Arcane Crystals]	五個[|cFF00FF25奧術水晶|r]
+Two [Nexus Crystals]	兩個 [|cFFDB2EEF連結水晶|r]
+One [Righteous Orb]	一個 [|cFF00FF25正義寶珠|r]
+Buy them from the auction house if possible	|cFFFCDC00如果可能的話，從拍賣行購買它們|r
+You will need them to turn in the quest that attunes you to Naxxramas. Reaching higher reputation thresholds with the Argent Dawn makes it cost less materials and gold!	|cFFFCDC00你需要它們來完成使你認證納克薩瑪斯的任務。提高與銀色黎明的聲望等級會減少所需的材料和金幣數量！|r
+Two [Arcane Crystals]	2個[|cFF00FF25奧術水晶|r]
+One [Nexus Crystal]	1個 [|cFFDB2EEF連結水晶|r]
+Grind Undead mobs in EPL/WPL or do dungeons with your [Argent Dawn Commission] equipped for to collect and turn in [Scourgestones]	|cFFFCDC00在瘟疫之地刷|cFFFF5722 亡靈|r 小怪或下副本，裝備|r [銀色黎明委任徽章] |cFFFCDC00來收集並上交|r [天災石]
+Talk to Archmage Angela Dosantos	與 |cFF00FF25大法師安吉拉·杜薩圖斯|r 對話
+Your reputation must be Honored to accept this quest	|cFFFCDC00你的聲望必須達到尊敬等級才能接受該任務|r
+You will also need to pay 60 gold to turn in the quest	|cFFFCDC00你還需要支付|r |cFFFCDC0060金幣|r |cFFFCDC00來交任務|r
+Accept The Dread Citadel - Naxxramas	接受任務 恐怖之城，納克薩瑪斯
+Turn in The Dread Citadel - Naxxramas	交任務 恐怖之城，納克薩瑪斯
+Your reputation must be Revered to accept this quest	|cFFFCDC00你的聲望必須達到崇敬等級才能接受該任務|r
+You will also need to pay 30 gold to turn in the quest	|cFFFCDC00你還需要支付|r |cFFFCDC0030金幣|r |cFFFCDC00來交任務|r
+Your reputation must be Exalted to accept this quest	|cFFFCDC00你的聲望必須達到崇拜等級才能接受該任務|r
+Travel to Emerald Sanctuary in Felwood	前往位於 |cFFfa9602費伍德森林|r 的翡翠聖地
+Talk to the Shadowtooth Emissary	與 |cFF00FF25影齒大使|r對話
+Accept Demonic Deceptions	接受任務 惡魔騙術
+Kill Berserk Owlbeasts. Loot them for their [Owlbeast Pineal Glands]	擊殺 |cFFFF5722狂暴梟獸|r。拾取他它們的 [|cFF00BCD4梟獸的松果腺|r]
+Turn in Demonic Deceptions	交任務 惡魔騙術
 Talk to Kaltunk	與 |cFF00FF25卡爾圖克|r 對話
 Accept Your Place In The World	接受任務 你的位置
 Talk to Ruzan	與 |cFF00FF25魯贊|r 對話
@@ -5146,7 +5630,6 @@ Accept Need for a Cure	接受任務 救命如救火
 Grind to 2930+/6500 into level 9	刷到9級經驗值2930+/6500
 Enter Orgrimmar	進入奧格瑞瑪
 Talk to Nazgrel	與 |cFF00FF25納茲格雷爾|r 對話
-Talk to Thrall	與 |cFF00FF25薩爾|r 對話
 Accept Hidden Enemies	接受任務 隱藏的敵人
 Travel to the Valley of Honor	前往榮耀谷
 Talk to Ormak	與 |cFF00FF25奧瑪克|r 對話
@@ -5982,7 +6465,6 @@ Now you should be looking for a group to Ragefire Chasm	現在你應該找個隊
 Take the Zeppelin to Durotar	乘坐飛艇前往杜隆塔爾
 Make Sharpening Stones/Bandages while you wait	在等待時製作磨刀石/繃帶
 Conjure Food/water while you wait	在等待時施放造食術/造水術
-Travel to Orgrimmar	前往奧格瑞瑪
 Don't fly anywhere!	|cFFFCDC00不要乘坐飛行路線前往任何地方！|r
 Get the Orgrimmar flight path	獲取奧格瑞瑪飛行點
 Kill Burning Blade mobs in Skull Rock until Lieutenant's Insignia drops	在骷髏石擊殺|cFFFF5722火刃氏族|r 小怪，直到掉落|cFF00BCD4軍官的徽章|r
@@ -6436,7 +6918,7 @@ Talk to Rekkul. Buy a [Thieves' Tools] from him	|cFF0E8312與|r |cFF00FF25雷庫
 Use [Pick Lock] to open [Tazan's Satchel]	|cFFFCDC00使用|r [開鎖] |cFFFCDC00打開|r [塔讚的揹包]
 Use [Pick Pocket] on Gamon in the Inn. Use his key to open [Tazan's Satchel]	|cFFFCDC00在旅館對|r |cFFFCDC00加摩爾|r |cFFFF5722使用|r [搜索]|cFFFCDC00，使用他的鑰匙打開|r [塔讚的揹包]
 Talk to Kurgul and buy [Grimoire of Sacrifice]	與 |cFF00FF25庫古爾|r 對話併購買 [犧牲魔典]
-Talk to Kurgul and buy [Grimoire of Firebolt (Rank 3)]	與 庫古爾|cFF00FF25 對話，購買 [火焰箭典籍(等級 3)]|r
+Talk to Kurgul and buy [Grimoire of Firebolt (Rank 3)]	與 庫古爾|cFF00FF25 對話，併購買 [火焰箭典籍(等級 3)]|r
 Train Two-Handed Axes	訓練 雙手斧
 Talk to Zendo'jian. Buy a [Reinforced Bow] from him	|cFF0E8312與|r |cFF00FF25森度吉安|r|cFF0E8312對話. |r從他那裡購買1把|cFF0E8312 [強化弓] |r
 Talk to Zendo'jian. Buy a [Battle Axe] from him	|cFF0E8312與|r |cFF00FF25森度吉安|r|cFF0E8312對話.|r從他那裡 購買1把|cFF0E8312 [大型戰斧] |r
@@ -9463,6 +9945,7 @@ Turn in The Dragon at the Door	交任務 看門龍
 Accept The Fire Within	接受任務 內心之火
 Accept Arcane Intrusion	接受任務 奧術侵擾
 Use [Fire Breath] and hold it until Empowerment 1-3.	使用 [火焰吐息]，|cFFFCDC00按住技能蓄力|r 至 |cFFFCDC00強化1-3級|r。
+Click on the Stone to reset it's cooldown.	點擊 |cFFDB2EEF石頭|r 以重置其冷卻時間。
 Click on the Beacon.	點擊|cFFDB2EEF信標|r。
 Turn in The Fire Within	交任務 內心之火
 Turn in Arcane Intrusion	交任務 奧術侵擾
@@ -9935,6 +10418,7 @@ Use your interrupt on the interruptable cast.	對可打斷施法使用你的打�
 Talk to Cindy Springstock	與 |cFF00FF25辛迪·簧庫|r 對話
 Turn in Pardon the Interruption	交任務 打斷攻擊
 Kill Ogres, Kobolds and Gnolls.	擊殺 |cFFFF5722食人魔|r，|cFFFF5722狗頭人|r和|cFFFF5722豺狼人|r。
+Click on Objects	點擊|cFFDB2EEF物體|r
 Click on the Catapult	點擊|cFFDB2EEF投石車|r
 Kill Ogres, Kobolds and Gnolls	擊殺 |cFFFF5722食人魔|r，|cFFFF5722狗頭人|r和|cFFFF5722豺狼人|r
 Turn in Catapult Bombardment	交任務 投石車轟炸
@@ -13684,7 +14168,6 @@ You must have [Cure Poison] trained in order to acquire the [Efflorescence] rune
 You must have [Hurricane] trained in order to acquire the [Efflorescence] rune	|cFFFCDC00你必須先學會|r [颶風] |cFFFCDC00才能獲得|r [百花齊放] |cFFFCDC00符文|r
 You must have [Tranquility] trained in order to acquire the [Efflorescence] rune	|cFFFCDC00你必須先學會|r [寧靜] |cFFFCDC00才能獲得|r [百花齊放] |cFFFCDC00符文|r
 You must have [Cat Form] trained in order to acquire the [Efflorescence] rune	|cFFFCDC00你必須先學會|r [獵豹形態] |cFFFCDC00才能獲得|r [百花齊放] |cFFFCDC00符文|r
-Travel to Feralas	前往菲拉斯
 Talk to Tyrisius inside the tower	與塔內的 |cFF00FF25提裡修斯|r |cFFFCDC00對話|r
 Accept Wisdom of the Guardians	接受任務 守護者的智慧
 Click on the Shrine of the Warden to get the [Duty of the Warden] buff	點擊 |cFFDB2EEF守護神龕|r 來獲得 [守望者的義務] buff
@@ -13822,7 +14305,6 @@ You also received an Infernal Lasso trinket which can be used to tame Corehounds
 Look for an Escaped Core Hound he can spawn in multiple spots in the zone, check your map for waypoints for possible spawn locations. Loot him for the rune	尋找一隻|cFFFF5722逃脫的熔火惡犬|r，他可能會在區域內的多個地點刷新，|cFFFCDC00請檢查你的地圖路徑點以獲取可能的刷新位置|r。拾取他以獲得符文
 TIP: Instead of running around you can use [Eagle Eye] to scout for his position	提示：與其四處奔跑，你可以使用 [|cFF00FF25鷹眼術|r] 來偵察它的位置
 Use [Rune of the Guerrilla] to train [Hit and Run]	使用 [|cFF00FF25遊擊符文|r] |cFFFCDC00訓練|r [一擊脫離]
-Travel to Eastern Plaguelands	前往東瘟疫之地
 Kill and loot any Rotting Sludges and Living Decay until you loot a [Bubbling Green Ichor]	擊殺並拾取任何|cFFFF5722腐爛淤泥怪|r 和 |cFFFF5722腐朽軟泥怪|r，直到你拾取到[|cFF00BCD4冒泡的綠色粘液|r]
 The ichor is a gray item, be careful not to vendor it!	|cFFFCDC00粘液是一個灰色物品，注意不要把它賣給商人！|r
 Head to Terrordale and kill Plagued Swines until you loot a [Tainted Boar Meat]	前往恐懼谷，擊殺|cFFFF5722瘟疫野豬|r直到拾取到[|cFF00BCD4被汙染的野豬肉|r]
@@ -13830,7 +14312,6 @@ Use the [Tainted Boar Meat] to combine it with the [Bubbling Green Ichor] and cr
 Look for a Carrion Grub or a Carrion Devourer. The closest possible spawns to Terrordale are just north and south of it	尋找一隻 |cFFFF5722腐肉蟲|r 或 |cFFFF5722腐肉吞噬者|r。距離恐怖谷最近的刷新點就在它的北邊和南邊
 Use the [Rancid Hunk of Flesh] on it to feed it. The grub will spawn a skeleton after a short animation, loot it for [Rune of the Resourceful]	對其使用[腐臭肉塊]進行餵食。|cFFFCDC00在一段簡短的動畫後，該蠕蟲會吐出一具骸骨，拾取它以獲得|r [|cFF00FF25遊刃有餘符文|r]
 Use [Rune of the Resourceful] to train [Resourcefulness]	使用[|cFF00FF25遊刃有餘符文|r] |cFFFCDC00來訓練|r [遊刃有餘]
-Travel to Silithus	前往希利蘇斯
 Kill ANY mobs in silithus until you loot a [Busted Gizmo]. The droprate is relatively low but it can drop from all mobs in the zone	擊殺希利蘇斯境內的|cFFFCDC00任何小怪|r，直到你拾取到[|cFF00BCD4損壞的裝置|r]。它的掉落率相對較低，但該地區的所有怪物都有概率掉落
 Talk to Edwi Copperbolt at the Bronzebeard Encampment. Go through his dialogue to receive a [Desert Sonar]	與 |cFF00FF25艾德威·銅栓|r 在銅須營地對話。通過他的對話獲得 [沙漠聲吶]
 Run around the spot marked on your map until you see the ground moving. When you do, use the [Desert Sonar] to summon a Sandworm. Kill it and loot for the rune	|cFFFCDC00在地圖上標記的地點附近跑動，直到你看到地面開始震動。此時，使用|r [沙漠聲吶] |cFFFCDC00來召喚一隻|cFFFF5722沙蟲|r。擊殺它並拾取符文|r
@@ -14345,7 +14826,6 @@ Buy a [Scroll of Spatial Mending] from the Auction House. Alternatively an encha
 Use Scroll of Spatial Mending on the Portal to summon a Fel Interloper.	在 |cFF00FF25傳送門|r 使用 |cFFDB2EEF空間修復卷軸|r 來召喚一個 |cFFFF5722邪能入侵者|r
 Kill Fel Interloper. Loot him for Spell Notes: Balefire Bolt.	擊殺|cFFFF5722邪能入侵者|r並拾取|cFF00BCD4[法術筆記：IULAOYIHTEN]|r
 Use the [Spell Notes: Balefire Bolt] to train [Balefire Bolt.]	|cFFFCDC00使用|r [|cFF00FF25法術筆記：怨火之箭|r]|cFFFCDC00來學習|r [怨火之箭]
-Travel to Western Plaguelands	前往 西瘟疫之地
 Using Fire spells, unfreeze the Novice Frost Mages. DO NOT KILL THEM!	|cFFFCDC00使用火焰系法術解凍|r|cFF00FF25冰霜法師學徒|r|cFFFCDC00。千萬別殺它們！|r
 Afterwards cast [Remove Lesser Curse] on them and talk to them to receive their [Torn Spell Notes]	|cFFFCDC00隨後對他們施放|r[解除次級詛咒]|cFFFCDC00，然後與他們對話即可獲得|r[|cFF00BCD4撕碎的法術筆記|r]
 Repeat this for each Novice Frost Mage in each of the Western Plaguelands Fields	|cFFFCDC00對西瘟疫之地的各個農場中的為每一位 |cFF00FF25冰霜法師學徒|r 重複此操作|r
@@ -15119,10 +15599,7 @@ Turn in The Prize Within	交任務 匣中珍寶
 Use the [Jubilant Epiphany] to train [Binding Heal]	使用[|cFF00FF25欣悅頓悟|r]訓練[|cFF00FF25聯結治療|r]
 The rune of [Vampiric Touch] drops from the last boss of Demon Fall Canyon the new dungeon added in SoD	[|cFF00FF25吸血鬼之觸符文|r] 由探索賽季新增地下城惡魔之隕峽谷的最終首領掉落
 In order to enter the dungeon you first need a trinket rewarded from a short quest, head to Felwood to begin it	|cFFFCDC00要進入此地下城，你需要先完成一個短任務來獲得飾品，前往費伍德森林來開始該任務|r
-Talk to the Shadowtooth Emissary	與 |cFF00FF25影齒大使|r對話
-Accept Demonic Deceptions	接受任務 惡魔騙術
 Look for Berserk Owlbeasts north of Everlook. Kill them and loot them for the [Owlbeast Pineal Glands]	在永望鎮以北尋找|cFFFF5722狂暴的梟獸|r。擊殺它們並拾取[|cFF00BCD4梟獸松果腺|r]
-Turn in Demonic Deceptions	交任務 惡魔騙術
 The rune of [Vampiric Touch] drops from the last boss of Demon Fall Canyon the new dungeon added in SoD. Start looking for a group for it as you head to Ashenvale	|cFFFCDC00[|r吸血鬼之觸|cFF00FF25] |r符文|cFFFCDC00 由探索賽季新增地下城惡魔之隕峽谷的最終首領掉落。在你前往灰谷時，就可以開始尋找該副本的隊伍了|r
 If you're flying, fly to Talendris Point in Azshara instead of Astranaar. It's closer to the dungeon entrance	如果你在飛行，請直接飛往艾薩拉的塔倫迪斯據點，而不是阿斯特蘭納。那裡離副本入口更近
 Head to the entrance of the Demon Fall Canyon dungeon	前往屠魔峽谷地下城的入口
@@ -15164,7 +15641,6 @@ Talk to Maethra Slagheart at a shrine next to Karazhan	與 |cFF00FF25麥絲拉·
 Turn in The Convocation Assembles	交任務 議會集結
 In order to complete this rune you will need to complete a couple tasks within the Stratholme Dungeon (both living and dead sides). Start looking for a group for it	|cFFFCDC00為了完成這個符文，你需要在斯坦索姆地下城內完成幾個任務（包括生存和死亡的方面）。開始尋找一個隊伍|r
 Travel to the Eastern Plaguelands	前往東瘟疫之地
-Enter Stratholme	進入斯坦索姆
 READ THIS SECTION CAREFULLY AS THIS RUNE QUEST IS A BIT UNCONVENTIONAL	|cFFFCDC00請仔細閱讀本章節，因為這個符文任務有點不尋常|r
 In order to get the rune you will need to gather 3 essences from bosses in Stratholme. The bosses who have the essnces are RANDOM AND DIFFERENT EVERY DUNGEON ID. In order to know which bosses have the essence in your run you need to find clues located on pillars within the Scarlet Building in the live side of the dungeon	要獲得該符文，你需要從斯坦索姆的BOSS身上收集3個精華。攜帶精華的BOSS是|cFFFCDC00每次副本ID隨機且不同|r。要了解本次副本中哪些BOSS攜帶精華，你需要尋找位於副本活人側血色建築內柱子上的線索
 To gather the essences you will need 3 [Stratholme Shadow Jars] which drop from the [Postbox Parcels] within the dungeon, to open the [Postboxes] in the first place you need to kill the Stratholme Courier to get the [Postbox Keys] from him	要收集精華，你需要3個[|cFF00BCD4斯坦索姆暗影罐|r]，它們由副本內的[|cFFDB2EEF郵箱包裹|r]掉落。要打開[|cFFDB2EEF郵箱|r]，首先需要擊殺|cFFFF5722斯坦索姆信使|r，從他身上獲取[|cFF00BCD4郵箱鑰匙|r]
@@ -16384,7 +16860,6 @@ Be careful if Krethis Shadowspinner is up, SHE WILL KILL YOU! She has a 130 dama
 Buy [Wise Man's Belt] from her if they're up	購買 [|cFF00FF25智者腰帶|r]，如果她有貨的話
 Talk to Nadia	與 |cFF00FF25納迪亞|r 對話
 Buy a [Fine Longbow] from her if it's up	如果有貨就從她那裡購買 [|cFF00FF25精良的長弓|r]
-Buy [Agile Boots] from her if they're up	從她那裡購買 [|cFF00FF25輕便靴|r]（如果有貨）
 Buy [Agile Boots] or [Stable Boots] from her if one of them is up	從她那裡購買 [|cFF00FF25輕便靴|r] 或 [|cFF00FF25馬靴|r]（如果其中一個有貨）
 Travel down the hill	下山
 Be careful! Hands of Ravenclaw are up to level 16 and have a 5 second melee range stun ability	|cFFFCDC00小心！|r |cFFFF5722鴉爪之手|r |cFFFCDC00等級高達16級，擁有5秒冷卻的近戰範圍眩暈能力|r
@@ -17231,7 +17706,7 @@ Turn in The Vengeance of Elune	交任務 艾露恩的復仇
 Accept The Waters of Teldrassil	接受任務 泰達希爾之水
 Turn in The Waters of Teldrassil	交任務 泰達希爾之水
 Accept Home of the Kaldorei	接受任務 卡多雷的家
-Fly to Darnassus	飛往達納蘇斯
+Fly to Darnassus	飛往達納蘇斯，泰達希爾
 Talk to Sentinel Cordressa Briarbow up stairs	與樓上的 |cFF00FF25哨兵柯德蕾莎·楠弓|r 對話
 Talk to Tyrande Whisperwind	與|cFF00FF25泰蘭德·語風|r 對話
 Turn in Home of the Kaldorei	交任務 卡多雷的家
@@ -19967,6 +20442,17 @@ Click the green Kobold Tracks on the ground as you travel toward Goldshire	前�
 Use the [Kobold Tracking Kit] to track them on your minimap	|cFFFCDC00使用|r [狗頭人追蹤工具包] |cFFFCDC00在你的小地圖上追蹤他們|r
 Talk to Sam Sarsaparilla	與 |cFF00FF25薩姆·薩斯帕里拉|r 對話
 Type "/sit" in chat and wait for one minute around the campfire	|cFFFCDC00在聊天框中輸入 "/坐下"，並在營火旁等待一分鐘|r
+Buy a [Tomahawk] or [Stiletto] from her if you can afford it	|cFF0E8312購買一把|r [步兵劍]|cFF0E8312從她那裡，如果錢夠|r
+Talk to Tomas	與 |cFF00FF25威廉·匹斯特|r 對話
+Talk to Nordun Steadysight	與 |cFF00FF25威爾海姆修士|r 對話
+Buy a [Tomahawk] from her if you can afford it	|cFF0E8312購買一把|r [步兵劍]|cFF0E8312從她那裡，如果錢夠|r
+Loot the Junk Piles on the ground for Shiny Junk	擊殺 |cFFFF5722魚人|r 和 |cFFFF5722魚人士兵|r. 拾取 |cFF00BCD4水晶藻葉|r
+If you are unable to loot these due to too many Murlocs, skip this step	在地上拾取 |cFFDB2EEF垃圾堆|r 以獲得 |cFF00BCD4閃亮的垃圾|r。|cFFFCDC00如果你因為 |cFFFF5722魚人|r 太多而無法拾取，跳過此目標|r
+Talk to Josephine Carson::251507	與 |cFF00FF25約瑟芬·卡森::251507|r 對話
+Enter the Timberline Arms building--c:1455,61.356,88.398	前往 |cFF00FF25比爾班·飛鉗|r
+Talk to Innkeeper Firebrew	與 |cFF00FF25旅店老闆洛雷·火酒|r 對話
+While waiting for the Boat on the dock:	|cFFFCDC00在碼頭等待船隻期間：|r
+Create a [Basic Campfire] (in your Profession Book)	|cFFFCDC00創建|r [基礎營火] |cFFFCDC00（在你的專業技能書中）|r
 Enter Anvilmar--c:1426,28.939,68.387	進入安威瑪爾--c:1426,28.939,68.387
 Talk to Teo Hammerstorm inside	與 |cFF00FF25提歐·暴風之錘|r 對話
 Accept Hallowed Memorandum	接受任務 神聖備忘錄
@@ -20077,7 +20563,6 @@ Talk to High Priest Rohan	與 |cFF00FF25高階牧師洛漢|r 對話
 Buy the following if you can afford it:	|cFFFCDC00如果你錢夠的話，購買以下物品：|r
 [Minor Wizard Oil] and [Smoked Sagefish]	[初級巫師之油] |cFFFCDC00和|r [烤鼠尾魚]
 These will provide a high DPS increase in early levels. If you don't want to or can't do this, skip this step	|cFFFCDC00這些物品能在前期帶來大幅DPS提升。如果你不想做或不能做，就跳過這一步|r
-Talk to Innkeeper Firebrew	與 |cFF00FF25旅店老闆洛雷·火酒|r 對話
 Make sure you save 10s for training later	|cFFFCDC00確保為之後的訓練保留10銀幣|r
 Talk to Ormin Pelford	與 |cFF00FF25奧敏·佩爾福德|r 對話
 Accept Downstream	接受任務 下游
@@ -20136,8 +20621,6 @@ Buy one [Shiny Bauble] and three [Nightcrawlers] from her. This is for a 900xp q
 Talk to Gilbert Gray::267118	與 |cFF00FF25吉爾伯特·格雷::267118|r 對話
 Accept Fishin' Time	接受任務 釣魚時間
 Turn in Fishin' Time	交任務 釣魚時間
-While waiting for the Boat on the dock:	|cFFFCDC00在碼頭等待船隻期間：|r
-Create a [Basic Campfire] (in your Profession Book)	|cFFFCDC00創建|r [基礎營火] |cFFFCDC00（在你的專業技能書中）|r
 Buy the following items for faster turn ins at Westfall shortly:	|cFF0E8312購買以下物品以便在西部荒野快速交任務：|r
 [Golem Isospring]	[魔像同位彈簧]
 Get the Stormwind Flight Path	開啟暴風城的飛行點
@@ -20147,9 +20630,72 @@ Accept Testing the Wells	接受任務 測試水井
 Accept Murloc Gills	接受任務 魚人的鰓
 Travel to the Alexston's Farmstead	前往阿歷克斯頓農場
 Work on completing the other quest objectives as you move there	|cFFFCDC00跑圖前往該位置的途中，順便做完其他任務的目標|r
-Talk to Ozwin Ironsprocket::253395 in the barn	與 |cFF00FF25奧茲溫·鐵鏈::253395|r 在穀倉對話
-Accept Harvesting the Harvesters	接受任務 收割傀儡被收割
-Loot them for their Okra, Flasks of Oil, Golem Isosprings and Harvester Gyrostabilizers	拾取它們以獲得|cFF00BCD4秋葵|r、|cFF00BCD4油瓶|r、|cFF00BCD4魔像等滲彈簧|r和|cFF00BCD4收割機陀螺穩定器|r
+Talk to Theridran	與 |cFF00FF25艾爾莎林|r 對話
+Talk to Manifest Clerk Philmor::268511	與 |cFF00FF25顯化書記員菲爾莫爾::268511|r 對話
+Accept Philmor's Favor	接受任務 菲利莫爾的恩惠
+Travel up the ramps toward Wizbang Cranktoggle--c:1439,36.688,43.952	沿斜坡向上前去找 |cFF00FF25維茲班恩·曲針|r--c:1439,36.688,43.952
+Travel up the ramp toward Wizbang Cranktoggle	沿斜坡向上前去找 |cFF00FF25維茲班恩·曲針|r
+Accept WANTED: Jai'vhanel	接受任務 通緝：賈伊瓦內爾
+Even if some of these are gray, still complete the quest as it is part of a chain	|cFFFCDC00即使其中某些是灰色任務，還是要完成它，因為這是任務鏈的一部分|r
+Use [Tharnariun's Hope] on a Rabid Thistle Bear --. It can be used from any range as long as you're targeting the Bear	|cFFFCDC00對|r |cFFFCDC00狂暴薊熊|r |cFFFF5722使用|r [薩納瑞恩的希望] --|cFFFCDC00. It can be used from any range as long as you're targeting the|r |cFFFF5722Bear|r
+Use [Tharnariun's Hope] on a Rabid Thistle Bear --. It can be used from any range as long as you're targeting the bear	|cFFFCDC00對|r |cFFFCDC00狂暴薊熊|r |cFFFF5722使用|r [薩納瑞恩的希望] --|cFFFCDC00. It can be used from any range as long as you're targeting the bear|r
+Grind to 6300+/8800xp	刷怪升級到6300+/8800經驗值
+Travel toward Cerellean Whiteclaw on the dock--c:1439,35.743,43.710	前往碼頭上的 |cFF00FF25塞瑞利恩·白爪|r--c:1439,35.743,43.710
+Grind to level 12	刷怪升級到12級
+Enter the Moonkin Stone cave--c:1439,43.126,45.593	進入 |cFFDB2EEF月夜梟獸之石|r 洞穴--c:1439,43.126,45.593
+Travel toward Asterion--c:1439,44.168,36.289	前往 |cFF00FF25阿斯特利安|r--c:1439,44.168,36.289
+Don't go out of your way to farm this now. Just remember to hold onto the eggs and start thinking how many skillups you still need to reach 50 cooking	|cFFFCDC00現在不要特意去刷這個。只需記住把雞蛋留好，並計算一下還需要多少點才能把烹飪升到50級|r
+Kill Jai'vhanel. Loot it for the Feather of Jai'vhanel	擊殺 |cFFFF5722賈伊瓦內爾|r 並拾取其 |cFF00BCD4賈伊瓦內爾之羽|r
+Return to Cerellean Whiteclaw on the dock--c:1439,35.743,43.710	回去找碼頭上的 |cFF00FF25塞瑞利恩·白爪|r--c:1439,35.743,43.710
+Talk to Sentinel Glynda Nal'Shea::2930	與 |cFF00FF25哨兵戈琳達·納希恩::2930|r 對話
+Turn in WANTED: Jai'vhanel	交任務 通緝：賈伊瓦內爾
+Go upstairs--c:1439,39.162,43.194	上樓--c:1439,39.162,43.194
+Buy a [Shiny Bauble] and three [Nightcrawlers] from him. You will need them for a quest in Stormwind soon	|cFF0E8312從他那裡購買一個|r [閃光的小珠] |cFF0E8312和三個|r [夜色蟲] |cFF0E8312。你很快就會在暴風城的一個任務中用到它們|r
+Skip this step once you've made all [Herb Baked Eggs]	一旦你製作了所有 [草藥烘蛋] |cFFFCDC00就跳過這一步|r
+Accept Expanding Horizons	接受任務 拓寬視野
+You will be guided through Loch Modan quests to do so. Alternatively you could run the Hall of Thanes dungeon and skip the Loch section	本指南會帶你做洛克莫丹的任務來補經驗。 |cFFFCDC00你也可以打領主大廳地下城，跳過洛克莫丹這一段|r
+Level your [First Aid] while waiting for the boat	|cFFFCDC00趁等船時升級|r [急救] |cFFFCDC00技能|r
+Take the boat to Stormwind City	乘船前往暴風城
+Talk to Gilbert Gray	與 |cFF00FF25吉爾伯特·格雷|r 對話
+Exit the Stormwind Harbor	離開暴風城港口
+Turn in Expanding Horizons	交任務 拓寬視野
+Accept Making Do	接受任務 勉強度日
+Talk to Elaine Trias::483	與 |cFF00FF25伊萊恩·提亞斯::483|r 對話
+Turn in Philmor's Favor	交任務 菲利莫爾的恩惠
+Accept Gatehouse Goods	接受任務 門樓貨物
+Go UPSTAIRS and use the [Shipment] in front of the Gatehouse Door	前往 |cFFFCDC00樓上|r 並使用|cFF00BCD4門樓大門|r 前的 [|cFFDB2EEF貨物|r]
+Turn in Gatehouse Goods	交任務 門樓貨物
+Talk to Karrina Mekenda	與 |cFF00FF25卡瑞娜·麥肯達|r 對話
+Take the tram to Ironforge	乘坐地鐵前往鐵爐堡
+Talk to Monty on the middle platform in the Deeprun Tram on the Ironforge side!	與在礦道地鐵的中間平臺上的 |cFF00FF25蒙提|r 對話， |cFFFCDC00注意是在鐵爐堡這一側！|r
+/targetexact Deeprun Rat\n/use item:17117	捕鼠者之笛
+Leave the tram and enter Ironforge	離開地鐵，進入鐵爐堡
+Talk to Gnoarn	與 |cFF00FF25諾恩|r 對話
+Accept Find Bingles	接受任務 尋找賓格斯
+Run up the ramp to Vagash	衝上斜坡到 |cFFFF5722瓦加什|r處
+Try to avoid getting close to him or he will cast [Glacial Roar] which stuns you for 3 seconds	|cFFFCDC00儘量避免靠近他，否則他會施放|r [寒冰咆哮] |cFFFCDC00這會眩暈你3秒|r
+Kite Vagash into the Dun Morogh Mountaineer	風箏 |cFFFF5722瓦加什|r 到 |cFF00FF25丹莫羅巡山人|r處
+Make sure you deal at least 50% damage to him	|cFFFCDC00確保你至少對他造成50%的傷害|r
+Talk to Kat	與 |cFF00FF25凱特|r 對話
+Accept Twisting the Knife	接受任務 扭轉局勢
+Kill Daggerfang, he might be patrolling along the shore. Loot him for [Marek's Croc-Hunting Knife]	擊殺 |cFFFF5722刀齒鱷|r，他 |cFFFCDC00可能沿著海岸巡邏|r。拾取他的 [|cFF00BCD4馬雷克的獵鱷小刀|r]
+Turn in Find Bingles	交任務 尋找賓格斯
+Turn in Twisting the Knife	交任務 扭轉局勢
+Grind untill you're 2360 xp away from level 16 (12.040/14.400)	刷怪升級直到還差2360點經驗升到16級（12040/14400）
+Jump out of the lodge and die to the mobs below	從旅店跳下去，死在下面的怪物手裡
+Die and respawn at the Thelsamar graveyard	死亡後在塞爾薩瑪墓地復活
+Hearthstone to Auberdine	爐石回到奧伯丁
+Travel up the ramp toward the Buzzbox 323--c:1439,51.288,24.554	沿著斜坡向上前往|cFFDB2EEF傳聲盒323號|r--c:1439,51.288,24.554
+Travel toward Balthule Shadowstrike--c:1439,54.973,24.885	前去找 |cFF00FF25巴蘇爾·影擊|r--c:1439,54.973,24.885
+Travel to the Cliffspring River Cave--c:1439,55.108,33.600	前往壁泉河洞穴--c:1439,55.108,33.600
+Jump on top of the rock on the top floor inside the cave. Position your character until it looks like they're floating, then perform a Logout Skip by logging out and back in--c:1439,41.705,36.507	|cFFFCDC00跳到洞穴頂層最高的岩石上，調整角色位置直到看起來像是漂浮狀態，然後通過登出重新登入執行返回角色選擇跳過|r--c:1439,41.705,36.507
+Talk to Dendrite Starblaze::11802	與 |cFF00FF25巨豹之靈|r 對話
+Go deep into the cave, travel across the bridge, look for a cat statue inside an alcove and click on the small orb next to the statue	點擊貓雕像旁的小球
+Loot Relic of the Claw	拾取戰利品 |cFF00BCD4靜影聖物|r
+Click on the small orb next to the cat statue	點擊貓雕像旁的小球
+Loot Relic of the Silent Shadow	拾取戰利品 |cFF00BCD4尖牙聖物|r
+Talk to Great Cat Spirit	與 |cFF00FF25巨豹之靈|r 對話
+Talk to Avatar of Saeyleenan::272054	與 |cFF00FF25塞利楠的化身::272054|r 對話
 Enter Anvilmar--c:1426,28.642,68.375	進入安威瑪爾--c:1426,28.642,68.375
 Exit Anvilmar--c:1426,28.792,68.804	離開安威瑪爾--c:1426,28.792,68.804
 Loot Abandoned Training Weapons on the ground	在地上拾取 |cFFDB2EEF被遺棄的訓練武器|r
@@ -20561,18 +21107,11 @@ Talk to Tigor outside	與 |cFF00FF25提戈爾|r |cFFFCDC00在外面|r 對話
 Accept The Great Cat Spirit	接受任務 巨豹之靈
 Turn in The Great Cat Spirit	交任務 巨豹之靈
 Accept The Great Windborne Cat Spirit	接受任務 馭風巨豹之靈
-Talk to Great Cat Spirit	與 |cFF00FF25巨豹之靈|r 對話
-Talk to Avatar of Saeyleenan::272054	與 |cFF00FF25塞利楠的化身::272054|r 對話
 Turn in The Great Windborne Cat Spirit	交任務 馭風巨豹之靈
 Head to the Stormrage Barrow Dens	前往怒風獸穴
-Go deep into the cave, travel across the bridge, look for a cat statue inside an alcove and click on the small orb next to the statue	深入洞窟，穿過橋樑，尋找凹陷處的貓雕像，點擊雕像旁的小球
-Loot Relic of the Claw	拾取|cFF00BCD4利爪聖物|r
-Click on the small orb next to the cat statue	點擊貓雕像旁的小球
-Loot Relic of the Silent Shadow	拾取 |cFF00BCD4靜影聖物|r
 Loot Relic of the Fang	拾取 |cFF00BCD4尖牙聖物|r
 Accept Blessings of the Great Cat Spirit	接受任務 巨豹之靈的祝福
 Accept Blessings of the Great Windborne Cat Spirit	接受任務 馭風巨豹之靈的祝福
-Talk to Dendrite Starblaze::11802	與 |cFF00FF25德迪利特·星焰::11802|r 對話
 Turn in Blessings of the Great Windborne Cat Spirit	交任務 御風巨豹之靈的祝福
 Turn in Blessings of the Great Cat Spirit	交任務 巨豹之靈的祝福
 Accept To Thunder Bluff	接受任務 前往雷霆崖
@@ -20620,8 +21159,6 @@ Turn in The Anchors of Zephras	交任務 澤風島的錨點
 Talk to Myriaal Mistwake::263113.	與 |cFF00FF25米莉亞爾·喚霧::263113|r 對話。
 Accept Falling With Style	接受任務 優雅墜落
 Turn in Harmony in Balance	交任務 平衡中的和諧
-While falling from the tower, use [Walk on Air] and aim for the quest giver.	從塔上墜落時，使用 [踏空而行] 並朝任務NPC飛過去。
-/use Walk on Air	踏空而行
 Accept Elemental Unrest	接受任務 元素動盪
 Accept A Student of the Arcane	接受任務 奧術學徒
 Accept At Home in the Shadows	接受任務 隱於暗影
@@ -20679,6 +21216,31 @@ Use [Pelt Collecting for Beginners] while walking towards the questgiver.	|cFFFC
 Talk to Tai'ree Farsight::251376	與 |cFF00FF25泰麗·遠見::251376|r 對話
 Train [Aspect of the Monkey]	學習 [靈猴守護]
 Turn in Return to Rorian	交任務 向羅裡安覆命
+Talk to Coriella Calmbreeze::254089.	與 |cFF00FF25科裡埃拉·平風::254089|r 對話。
+Talk to Illaya Amberwind::251902.	與 |cFF00FF25伊拉婭·琥珀風::251902|r 對話。
+Talk to Aarnor Galestrike::254082	與 |cFF00FF25阿諾爾·風暴打擊::254082|r 對話
+Talk to Corsan Earthrazer::254088	與 |cFF00FF25科爾桑·裂地者::254088|r 對話
+Kill Prideclaws::251245 along the way. Loot them for the [Prideclaw Pelts].	擊殺 |cFFFF5722高地強盜::251918|r。拾取 [|cFF00BCD4被偷走的風石|r]。
+Kill Galestriders::251661. Loot them for [Strider Meat] and [Small Eggs].	擊殺 |cFFFF5722疾風陸行鳥::251661|r。拾取它們的 [|cFF00BCD4陸行鳥肉|r] 和 [|cFF00BCD4小蛋|r]。
+Talk to Tephri Thriceforged::257421	與 |cFF00FF25泰弗瑞·三鑄::257421|r 對話
+Kill Prideclaws::251245. Loot them for the [Prideclaw Pelts].	擊殺 |cFFFF5722傲爪::251245|r。拾取 [|cFF00BCD4傲爪的毛皮|r]。
+Kill Living Lightning::251662.	擊殺 |cFFFF5722活體閃電::251662|r。
+Talk to Elayaa Easewind::254084.	與 |cFF00FF25伊拉雅·柔風::254084|r 對話。
+Kill Ornery Galestriders::251707. Loot them for [Lowlands Galestrider Tenderloins].	擊殺 |cFFFF5722暴躁的疾風陸行鳥::251707|r。拾取 [|cFF00BCD4低地疾風陸行鳥裡脊肉|r]。
+Talk to Quel'ana Quickgale::252389.	與 |cFF00FF25奎爾阿娜·疾風::252389|r 對話。
+Talk to Fendaal Windstone::273017.	與|cFF00FF25芬達爾·風石::273017|r 對話。
+Kill Wind Hollows::251676.	擊殺 |cFFFF5722空洞風靈::251676|r。
+Click on the Seeds especially around trees.	|cFFDB2EEF特別是在樹周圍|r點擊 |cFFFCDC00種子|r。
+Talk to Valennia Stormfist::252383.	與 |cFF00FF25瓦倫妮亞·風暴之拳::252383|r 對話。
+Talk to Kor'geld::3348	與 |cFF00FF25考吉爾德::3348|r 對話
+Talk to Xao'tsu::10088	與 |cFF00FF25耶爾瑪克::3347|r 對話
+Talk to Migi::268682	與 |cFF00FF25薩爾::4949|r 對話。
+Talk to Thra::268684	與 |cFF00FF25斯拉::268684|r 對話
+Talk to Kardris Dreamseeker::3344	與 皮菲瑞多::5882|cFF00FF25 對話|r
+While falling from the tower, use [Walk on Air] and aim for the quest giver.	從塔上墜落時，使用 [踏空而行] 並朝任務NPC飛過去。
+/use Walk on Air	踏空而行
+Use [Skysight] near the Elemental Convergence.	在 |cFFDB2EEF元素交匯|r 附近使用 [天穹視界]。
+Use [Read Ley Line] near the Blue Rift on the ground	在 |cFFFCDC00藍色裂隙|r 附近的地上使用 [閱讀魔網]
 Accept Aetheen of the Gales -- Unlocks at 4	接受任務 烈風之埃瑟恩 -- Unlocks at 4
 Talk to Aetheen of the Gales::251366.	與 |cFF00FF25烈風之埃瑟恩::251366|r 對話。
 Turn in Aetheen of the Gales	交任務 烈風之埃瑟恩
@@ -20698,7 +21260,7 @@ Cast [Find Herbs] to track nearby herbs	施放 [尋找草藥] 來尋找附近的
 Cast [Find Minerals] to track nearby ore deposits	施放 [尋找礦物] 來尋找附近的礦石
 Kill Bears::250926. Loot them for [Scrawny Ursera Claw].	擊殺 |cFFFF5722熊::250926|r。拾取 [|cFF00BCD4瘦弱的烏薩拉之爪|r]。
 Kill Ursera Scavengers::250937.	擊殺 |cFFFF5722烏薩拉食腐者::250937|r。
-Kill Urs'anah::251115. Loot him for [Head of Urs'anah].	擊殺 |cFFFF5722烏薩娜::251115|r。拾取他的 [|cFF00BCD4烏薩娜的頭顱|r]。
+Kill Urs'anah::251115. Loot him for [Head of Urs'anah].	擊殺 |cFFFF5722烏薩娜|r。拾取他的 [|cFF00BCD4烏薩娜的頭顱|r]。
 Turn in Foul Matriarch	交任務 邪惡的族母
 Accept The Next Step	接受任務 下一步
 Turn in Aggressive Encroachment	交任務 步步緊逼
@@ -20708,16 +21270,16 @@ Kill mobs along the way if you can do so without losing time.	在不浪費時間
 Kill Al'Aketh Brutes::251145 and Al'Aketh Neophytes::251448.	擊殺 |cFFFF5722奧拉凱斯蠻兵::251145|r 和 |cFFFF5722奧拉凱斯新教徒::251448|r。
 Kill Malduko Cloudcrush::256935.	擊殺 |cFFFF5722馬爾杜科·碎雲::256935|r。
 Head to the upper level of the temple	前往寺廟的上層
-Use [Skysight] near an Elemental Convergence to gain [Charged].	|cFFFCDC00在一個元素交匯附近|r 使用 [天穹視界] 來獲得 [充能]。
-Use [Read Ley Line] near a ley line to gain [Attuned].	|cFFFCDC00在魔網附近|r 使用 [閱讀魔網] 以獲得 [調和]。
+Kill Malduko Cloudcrush::256935 atop the temple.	擊殺神殿頂部的 |cFFFF5722馬爾杜科·碎雲::256935|r。
+Use [Skysight] for the 10% movement speed buff.	使用 [天穹視界] 以獲得 10% 移動速度加成。
+Use [Read Ley Line] for 100% increased passive Mana and Health regeneration.	使用 [閱讀魔網] 以獲得 100% 的被動法力與生命回覆提升。
 Grind to level 5 1740+/2800xp to reach level 6 after turn-ins in the next village to be able to train new spells.	刷怪升級至5級（1740+/2800經驗值），以便在下一村莊交完任務後達到6級，從而學習新技能。
 Turn in Al'Aketh Thugs	交任務 奧拉凱斯暴徒
 Talk to Constable Aonda::251523.	與 |cFF00FF25治安官阿翁達::251523|r 對話。
 Turn in The Next Step	交任務 下一步
-Kill Galestriders::251661 along the way. Loot them for [Strider Meat] and [Small Eggs]	沿途擊殺 |cFFFF5722疾風陸行鳥::251661|r。拾取它們的 [|cFF00BCD4陸行鳥肉|r] 和 [|cFF00BCD4小蛋|r]
+Kill Galestriders::251661 along the way. Loot them for [Strider Meat] and [Small Eggs]	沿途擊殺 |cFFFF5722疾風陸行鳥::251661|r，拾取 [|cFF00BCD4陸行鳥肉|r] 和 [|cFF00BCD4小蛋|r]
 Talk to Veena Vericloud::254358.	與 |cFF00FF25維娜·真雲::254358|r 對話。
-Vendor trash.	|cFFFCDC00垃圾賣店|r。
-Talk to Belandiel Farflight::254360.	與 |cFF00FF25貝蘭迪爾·遠航::254360|r 對話。
+Vendor trash.	|cFFFCDC00出售垃圾物品|r。
 Accept Welcome to Shen'dar Village	接受任務 歡迎來到申達爾村
 Train [Fireball (Rank 2)]	學習 [火球術（等級 2）]
 Talk to Rathiril Sunlance::251903.	與 |cFF00FF25拉西里爾·日矛::251903|r 對話。
@@ -20726,20 +21288,17 @@ Turn in The High Order	交任務 高階會
 Accept A Magical Affront	接受任務 魔法挑釁
 Talk to Miriaan Mistblade::254087	與 |cFF00FF25米莉安·霧刃::254087|r 對話
 Train [Sinister Strike (Rank 2)]	學習 [影襲（等級 2）]
-Talk to Coriella Calmbreeze::254089.	與 |cFF00FF25科裡埃拉·平風::254089|r 對話。
 Set your Hearthstone to Shen'dar Village	將你的爐石設置為申達爾村
-Talk to Illaya Amberwind::251902.	與 |cFF00FF25伊拉婭·琥珀風::251902|r 對話。
 Accept The Windshapers	接受任務 塑風者
 Turn in The Windshapers	交任務 塑風者
 Accept Meddlesome Mages	接受任務 多管閒事的法師
-Talk to Aarnor Galestrike::254082	與 |cFF00FF25阿諾爾·風暴打擊::254082|r 對話
-Talk to Corsan Earthrazer::254088	與 |cFF00FF25科爾桑·裂地者::254088|r 對話
+Talk to Naeluna Swiftmend::254081 inside the house.	在房子裡與 |cFF00FF25奈露娜·迅愈::254081|r 對話。
 Train [Wrath (Rank 2)]	學習 [憤怒 (等級 2)]
+Talk to Elayaa Easewind::254084 inside the house.	在房子裡與 |cFF00FF25伊拉雅·柔風::254084|r 對話。
 Turn in Welcome to Shen'dar Village	交任務 歡迎來到申達爾村
 Accept The Criminal Element	接受任務 法外之徒
-Talk to Elayaa Easewind::254084.	與 |cFF00FF25伊拉雅·柔風::254084|r 對話。
 Talk to Naeluna Swiftmend::254081	與 |cFF00FF25奈露娜·迅愈::254081|r 對話
-Buy 5 [Ice Cold Milk], or 10 if you can afford them	|cFF0E8312購買5個|r [冰鎮牛奶]，|cFF0E8312或如果你能負擔的起，就購買10個|r
+Buy enough [Ice Cold Milk] to have at least 5.	|cFF0E8312購買足夠的|r [冰鎮牛奶]|cFF0E8312，使包內至少擁有 5 個|r。
 Talk to Teeri Wellwind::251906.	與 |cFF00FF25泰麗·泉風::251906|r 對話。
 Accept Pilfered Windstones	接受任務 被偷走的風之石
 Accept Hippogryph Harassment	接受任務 角鷹獸的襲擾
@@ -20747,7 +21306,6 @@ Talk to Indari Sunseam::251993.	與 |cFF00FF25因達裡·日縫::251993|r 對話
 Accept The Problem With Prideclaws	接受任務 傲爪的麻煩
 Talk to Taleen Shimmerthread::251991.	與 |cFF00FF25塔琳·閃線::251991|r 對話。
 Accept A Little Beauty	接受任務 一點小小的美麗
-Talk to Tephri Thriceforged::257421	與 |cFF00FF25泰弗瑞·三鑄::257421|r 對話
 Talk to Tephri Thriceforged::257421 and buy and equip a [Wooden Mallet].	與 |cFF00FF25泰弗瑞·三鑄::257421|r 對話，購買並裝備 [木槌棒]。
 Talk to Tephri Thriceforged::257421 and buy and equip a [Gladius].	與 |cFF00FF25泰弗瑞·三鑄::257421|r 對話，購買並裝備 [步兵劍]。
 Talk to Zerril Softbreeze::251905	與 |cFF00FF25澤瑞爾·柔風::251905|r 對話
@@ -20757,69 +21315,27 @@ Train [Apprentice Cook]	學習 [初級烹飪]
 /cast Cooking\n/run local count=C_Item.GetItemCount(6889);if count and count > 0 then C_TradeSkillUI.CraftRecipe(8604,count) end	草藥烘蛋
 /cast Cooking\n/run C_TradeSkillUI.CraftRecipe(8604,1)	草藥烘蛋
 /cast Cooking\n/run local count=C_Item.GetItemCount(6889);if count and count > 3 then C_TradeSkillUI.CraftRecipe(8604, min(5, count - 3)) end	草藥烘蛋
-Kill Prideclaws::251245 along the way. Loot them for the [Prideclaw Pelts].	|cFFFF5722沿途|r 擊殺 |cFFFCDC00傲爪::251245|r。拾取它們的 [|cFF00BCD4傲爪的毛皮|r]。
 Kill Galestriders::251661 along the way. Loot them for [Strider Meat] and [Small Eggs].	|cFFFF5722沿途|r 擊殺 |cFFFCDC00疾風陸行鳥::251661|r。拾取它們的 [|cFF00BCD4陸行鳥肉|r] 和 [|cFF00BCD4小蛋|r]。
 Kill High Order Apprentices::257521.	擊殺 |cFFFF5722高階會學徒::257521|r。
 Kill Highlands Bandits::251918. Loot them for the [Pilfered Windstone].	擊殺 |cFFFF5722高地強盜::251918|r。拾取 [|cFF00BCD4被偷走的風石|r]。
 Kill "Badwind" Bennic::255534.	擊殺 |cFFFF5722“惡風”本尼克::255534|r。
 Kill Highlands Bandits::251918. Loot them for [Pilfered Windstone].	擊殺 |cFFFF5722高地強盜::251918|r。拾取它們的戰利品 [|cFF00BCD4被偷走的風石|r]。
-Kill Galestriders::251661. Loot them for [Strider Meat] and [Small Eggs].	擊殺 |cFFFF5722疾風陸行鳥::251661|r。拾取它們的 [|cFF00BCD4陸行鳥肉|r] 和 [|cFF00BCD4小蛋|r]。
-Kill Prideclaws::251245. Loot them for the [Prideclaw Pelts].	擊殺 |cFFFF5722傲爪::251245|r。拾取 [|cFF00BCD4傲爪的毛皮|r]。
 Kill Galestriders::251661 along the way.	擊殺|cFFFF5722沿途的|r |cFFFCDC00疾風陸行鳥::251661|r。
 Kill Prideclaws::251245 along the way.	擊殺|cFFFF5722沿途的|r |cFFFCDC00傲爪::251245|r。
-Talk to the Zerril Softbreeze::251905 and buy 5 [Mild Spices].	與 |cFF00FF25澤瑞爾·柔風::251905|r 對話併購買5個 [甜香料]。
-Talk to Aarnor Galestrike::254082.	與 |cFF00FF25阿諾爾·風暴打擊::254082|r 對話。
+Talk to Zerril Softbreeze::251905.	與 |cFF00FF25澤瑞爾·柔風::251905|r 對話。
+Buy enough [Mild Spices] to have at least 5.	|cFF0E8312購買足夠的|r [甜香料]|cFF0E8312，使包內至少擁有 5 個|r。
 Talk to Aedi Thriceforged::251913.	與 |cFF00FF25艾迪·三鑄::251913|r 對話。
 Talk to Teeri Wellwind::251906	與 |cFF00FF25泰麗·泉風::251906|r 對話
 Turn in Pilfered Windstones	交任務 被偷走的風之石
-Train [Comprehend Scroll]	學習 [理解卷軸]
-Talk to Constable Aonda::251523	與 |cFF00FF25治安官阿翁達::251523|r 對話
-Turn in The Criminal Element	交任務 法外之徒
-Accept Infiltrating the Cult	接受任務 潛入密教
-Talk to Sania Silverstream::251904	與 |cFF00FF25薩妮亞·銀流::251904|r 對話
-Turn in Infiltrating the Cult	交任務 潛入密教
-Accept Falaath Village	接受任務 法拉斯村
 Talk to Veena Vericloud::254358	與 |cFF00FF25維娜·真雲::254358|r 對話
 Buy a [Small Brown Pouch] if you can.	|cFF0E8312如果你錢夠|r |cFFFCDC00購買一個|r [棕色小包]。
 Buy a [Balanced Throwing Dagger].	|cFF0E8312購買1把|r [平衡飛刀]。
-Jump off the mountain and use [Walk on Air] to fly towards the questgiver.	從山上跳下，使用 [踏空而行] 飛向任務NPC。
-Talk to Missionary Jasaan::257065	與 |cFF00FF25傳教士賈薩安::257065|r 對話
-Turn in Falaath Village	交任務 法拉斯村
-Accept Among the Faithful	接受任務 信徒之中
-If another player just used the Wardrobe, their dialogue must finish before yours can start. If there is no dialogue when you click, wait a moment and try again.	如果另一玩家剛使用了 |cFFDB2EEFWardrobe|r，他們的對話 |cFFFCDC00必須結束後你的對話才能開始|r。如果點擊後沒有觸發對話彈出，請等待片刻後再重試。
-Click on the Wardrobe on the second floor.	點擊 |cFFDB2EEF二樓|r 的 |cFFFCDC00衣櫃|r。
-Wait for quest credit before the deathskip.	|cFFFCDC00請先等待獲得任務進度之後再進行死亡跳怪|r。
-Right-click [Mark of Akir] or use the macro(In the Active Items Frame) to remove it.	|cFFFCDC00右鍵點擊|r [阿基爾印記] |cFFFCDC00或使用宏（在可用物品框架）來移除它|r。
-/cancelaura Mark of Akir	移除阿基爾印記
-Turn in Among the Faithful	交任務 信徒之中
-Accept Havoc in the Highlands	接受任務 高地之劫
-Accept The Western Watch	接受任務 西部瞭望塔
-Talk to Danarii Bellowveil::252172.	與 |cFF00FF25達納瑞·怒面::252172|r 對話。
-Accept Stolen Supplies	接受任務 被偷走的補給品
+Train [Comprehend Scroll]	學習 [理解卷軸]
 Turn in Meddlesome Mages	交任務 多管閒事的法師
 Click on the Bounty Available: Vulgara the Insatiable!	點擊 |cFFDB2EEF懸賞：貪得無厭的烏爾加拉！|r
 Accept WANTED: Vulgara the Insatiable	接受任務 懸賞：貪得無厭的烏爾加拉
 Talk to Naleeia Tattermend::257018.	與 |cFF00FF25娜麗婭·碎補::257018|r 對話。
 Train First Aid	學習急救
-Kill Vulgara::254589 (level 8 elite) on the mountain. Loot it for [Vulgara's Head].	上山擊殺 |cFFFF5722貪得無厭的烏爾加拉::254589|r |cFFFCDC00(8級精英)|r。拾取 [|cFF00BCD4烏爾加拉的頭顱|r]。
-Jump and use [Walk on Air] to glide down to Falaath Village.	跳起並使用 [踏空而行] 滑翔至到法拉斯村。
-Kill Living Lightning::251662.	擊殺 |cFFFF5722活體閃電::251662|r。
-Kill Al'Aketh Stormcallers::252068. Loot them for the [Stolen Shen'dar Supplies].	擊殺 |cFFFF5722奧拉凱斯喚暴者::252068|r。拾取它們的 [|cFF00BCD4失竊的申達爾補給品|r]。
-Click on the Supply Caches.	點擊|cFFDB2EEF補給箱|r。
-Kill Commander Cyclas::251966. Loot him for [Commander Cyclas's Head].	擊殺 |cFFFF5722指揮官塞克拉斯::251966|r。拾取 [|cFF00BCD4指揮官塞克拉斯的頭顱|r]。
-Die at the exact location indicated by the arrow, then respawn at the graveyard.	在箭頭指示的準確位置死亡，然後在墓地復活。
-Talk to Peacekeeper Vaaniel::252155.	與 |cFF00FF25維和者瓦尼爾::252155|r 對話。
-Click on Peacekeeper Vaaniel::252155	點擊 |cFFDB2EEF維和者瓦尼爾::252155|r
-Turn in The Western Watch	交任務 西部瞭望塔
-Accept A Last Request	接受任務 最後的請求
-Click on the Bloody Note.	點擊 |cFFDB2EEF沾血的便箋|r。
-Click on Arvensus Shadowsong\n from afar.	點擊 |cFFDB2EEF阿文蘇斯·影歌|r\n|cFFFCDC00從遠處|r。
-Click on Raani Windgazer\n from afar.	點擊 |cFFDB2EEF凝風者拉尼|r\n|cFFFCDC00從遠處|r。
-Do not use [Walk on Air] while walking or jumping off the tower. Save it until you reach the mountain.	|cFFFCDC00走路或從塔上跳下時不要使用|r [踏空而行]。|cFFFCDC00留到你到達山那裡再用|r。
-Click on the Hippogryph Downs.	點擊 |cFFDB2EEF角鷹獸絨毛|r。
-Kill Hippogryph Youths::251291.	擊殺 |cFFFF5722幼年角鷹獸::251291|r。
-Kill Hippogryph Protectors::251284 and the Hippogryph Matriarch::251261.	擊殺 |cFFFF5722角鷹獸保衛者::251284|r 和 |cFFFF5722角鷹獸雌獸::251261|r。
-Kill Windshaper Novice Seers::257532.	擊殺 |cFFFF5722塑風者見習先知::257532|r。
 Talk to Raan Wildwind::263664.	與 |cFF00FF25拉安·狂風::263664|r 對話。
 Click the macro in the Active Items frame to sit.	點擊快捷物品欄裡的宏以坐下。
 Do not move or jump until the quest is complete.	|cFFFCDC00在任務完成前，不要移動或跳躍|r。
@@ -20837,28 +21353,26 @@ Accept Camping 101: Blacksmithing	接受任務 露營基礎：鍛造
 Accept Camping 101: Tailoring	接受任務 露營基礎：裁縫
 Accept Camping 101: Enchanting	接受任務 露營基礎：附魔
 Accept Camping 101: Leatherworking	接受任務 露營基礎：制皮
+Kill Windshaper Novice Seers::257532.	擊殺 |cFFFF5722塑風者見習先知::257532|r。
+Jump off the mountain and use [Walk on Air] to fly towards the waypoint.	從山上跳下，使用 [踏空而行] 飛向路徑點。
+Kill Hippogryph Youths::251291, Hippogryph Protectors::251284 and the Hippogryph Matriarch::251261.	擊殺 |cFFFF5722幼年角鷹獸::251291|r、|cFFFF5722角鷹獸保衛者::251284|r 和 |cFFFF5722角鷹獸雌獸::251261|r。
+Click on the Hippogryph Downs.	點擊 |cFFDB2EEF角鷹獸絨毛|r。
+Kill Vulgara::254589 (level 8 elite) on the mountain. Loot it for [Vulgara's Head].	上山擊殺 |cFFFF5722貪得無厭的烏爾加拉::254589|r |cFFFCDC00(8級精英)|r。拾取 [|cFF00BCD4烏爾加拉的頭顱|r]。
 Press the Macro in the "Active Items Frame" to craft [Linen Bandages].	按下“可用物品框”中的宏來製作 [亞麻繃帶]。
 Complete Camping 101: First Aid	接受任務 露營基礎：急救
-Talk to Naleeia Tattermend::257018 inside the tower.	與 |cFF00FF25娜麗婭·碎補::257018|r 對話，|cFFFCDC00她在塔內|r。
+Talk to Naleeia Tattermend::257018 inside the tower	在塔內與 |cFF00FF25娜麗婭·碎補::257018|r 對話
 Turn in Camping 101: First Aid	交任務 露營基礎：急救
-Talk to Fenn Fairweather::251992	與 |cFF00FF25芬恩·晴風::251992|r 對話
-Turn in Camping 101: Fishing	交任務 露營基礎：釣魚
 Talk to Halassa Fernbreeze::257021.	與 |cFF00FF25哈拉薩·蕨風::257021|r 對話。
 Turn in Camping 101: Herbalism	交任務 露營基礎：草藥學
-Train [Evasion]	學習 [閃避]
-Train [Eviscerate (Rank 2)]	學習 [刺骨 (等級 2)]
 Talk to Nasalanna Windsinger::257020	與 |cFF00FF25娜薩蘭娜·風歌::257020|r 對話
 Turn in Camping 101: Enchanting	交任務 露營基礎：附魔
 Talk to Mendalass Tattermend::257024	與 |cFF00FF25門達拉斯·碎補::257024|r 對話
 Turn in Camping 101: Skinning	交任務 露營基礎：剝皮
-Talk to Zerril Softbreeze::251905 and buy 5 [Mild Spices]	與 |cFF00FF25澤瑞爾·柔風::251905|r 對話併購買5個 [甜香料]
 Talk to Nyassa Swiftdraught::257019	與 |cFF00FF25妮雅薩·迅飲::257019|r 對話
 Turn in Camping 101: Alchemy	交任務 露營基礎：鍊金術
 Talk to Taleen Shimmerthread::251991	與 |cFF00FF25塔琳·閃線::251991|r 對話
 Turn in A Little Beauty	交任務 一點小小的美麗
 Turn in Camping 101: Tailoring	交任務 露營基礎：裁縫
-Talk to Tephri Thriceforged::257421.	與 |cFF00FF25泰弗瑞·三鑄::257421|r 對話。
-Repair your equipment.	修理裝備。
 Talk to Aedi Thriceforged::251913	與 |cFF00FF25艾迪·三鑄::251913|r 對話
 Turn in Camping 101: Blacksmithing	交任務 露營基礎：鍛造
 Talk to Messana Crestwind::257022	與 |cFF00FF25梅薩娜·冠風::257022|r 對話
@@ -20867,7 +21381,6 @@ Talk to Indari Sunseam::251993	與 |cFF00FF25因達裡·日縫::251993|r 對話
 Turn in The Problem With Prideclaws	交任務 傲爪的麻煩
 Turn in Camping 101: Leatherworking	交任務 露營基礎：制皮
 Turn in Hippogryph Harassment	交任務 角鷹獸的襲擾
-Vendor Trash. Buy up to three [Small Brown Pouches] as needed.	出售垃圾物品，|cFF0E8312如有需要，|r|cFF0E8312購買最多三個|r [棕色小包]。
 Train [Heroic Strike (Rank 2)]	學習 [英勇打擊 (等級 2)]
 Train [Hamstring]	學習 [斷筋]
 Talk to Danarii Bellowveil::252172	與 |cFF00FF25達納瑞·怒面::252172|r 對話
@@ -20876,17 +21389,59 @@ Talk to Naeluna Swiftmend::254081.	與 |cFF00FF25奈露娜·迅愈::254081|r 對
 Train [Entangling Roots]	學習 [糾纏根鬚]
 Train [Healing Touch (Rank 2)]	學習 [治療之觸 (等級 2)]
 Train [Raptor Strike (Rank 2)]	學習 [猛禽一擊 (等級 2)]
+Talk to Constable Aonda::251523	與 |cFF00FF25治安官阿翁達::251523|r 對話
+Turn in The Criminal Element	交任務 法外之徒
+Accept Infiltrating the Cult	接受任務 潛入密教
+Talk to Sania Silverstream::251904	與 |cFF00FF25薩妮亞·銀流::251904|r 對話
+Turn in Infiltrating the Cult	交任務 潛入密教
+Accept Falaath Village	接受任務 法拉斯村
+Buy up to three [Small Brown Pouches] as needed.	|cFF0E8312如有需要，|r|cFF0E8312購買最多三個|r [棕色小包]。
+Buy up to 10 [Ice Cold Milk] from him	|cFF0E8312購買最多10個|r [冰鎮牛奶] |cFF0E8312從他那裡|r
+Talk to Shenaan Spellwind::254086	與 |cFF00FF25申安·咒風::254086|r 對話
+Train [Frostbolt (Rank 2)]	學習 [寒冰箭 (等級 2)]
+Turn in A Magical Affront	交任務 魔法挑釁
+Talk to Fenn Fairweather::251992	與 |cFF00FF25芬恩·晴風::251992|r 對話
+Turn in Camping 101: Fishing	交任務 露營基礎：釣魚
+Jump off the mountain and use [Walk on Air] to fly towards the questgiver.	從山上跳下，使用 [踏空而行] 飛向任務NPC。
+Talk to Missionary Jasaan::257065	與 |cFF00FF25傳教士賈薩安::257065|r 對話
+Turn in Falaath Village	交任務 法拉斯村
+Accept Among the Faithful	接受任務 信徒之中
+After clicking on the Wardrobe, return to the city.	點擊衣櫃後，返回城中。
+Click on the Wardrobe on the second floor.	點擊 |cFFDB2EEF二樓|r 的 |cFFFCDC00衣櫃|r。
+Return to the city and wait for the roleplay.	返回城中並等待劇情演出。
+Train [Evasion]	學習 [閃避]
+Train [Eviscerate (Rank 2)]	學習 [刺骨 (等級 2)]
+Turn in Among the Faithful	交任務 信徒之中
+Accept Havoc in the Highlands	接受任務 高地之劫
+Accept The Western Watch	接受任務 西部瞭望塔
+Talk to Danarii Bellowveil::252172.	與 |cFF00FF25達納瑞·怒面::252172|r 對話。
+Accept Stolen Supplies	接受任務 被偷走的補給品
+Jump off the mountain and use [Walk on Air] to fly towards the waypoint location.	從山上跳下，使用 [踏空而行] 飛向路徑點位置。
+Die southwest of Shen'dar Village and respawn at the Spirit Healer::6491	在申達爾村西南方死亡，然後在 |cFF00FF25靈魂醫者::6491|r 處復活
+Talk to Peacekeeper Vaaniel::252155.	與 |cFF00FF25維和者瓦尼爾::252155|r 對話。
+Click on Peacekeeper Vaaniel::252155	點擊 |cFFDB2EEF維和者瓦尼爾::252155|r
+Turn in The Western Watch	交任務 西部瞭望塔
+Accept A Last Request	接受任務 最後的請求
+Click on the Bloody Note.	點擊 |cFFDB2EEF沾血的便箋|r。
+Click on Arvensus Shadowsong\n from afar.	點擊 |cFFDB2EEF阿文蘇斯·影歌|r\n|cFFFCDC00從遠處|r。
+Click on Raani Windgazer\n from afar.	點擊 |cFFDB2EEF凝風者拉尼|r\n|cFFFCDC00從遠處|r。
+Ascend the spiral staircase, then kill Skypriest Aanders::256966 atop the tower.	沿螺旋樓梯上行，然後在塔頂擊殺 |cFFFF5722天空祭司安德斯::256966|r。
+Jump off the tower and use [Walk on Air] to fly towards the waypoint location.	從塔上跳下，使用 [踏空而行] 飛向路徑點位置。
+Kill Al'Aketh Stormcallers::252068. Loot them for the [Stolen Shen'dar Supplies].	擊殺 |cFFFF5722奧拉凱斯喚暴者::252068|r。拾取它們的 [|cFF00BCD4失竊的申達爾補給品|r]。
+Click on the Supply Caches (small bags).	點擊 |cFFDB2EEF補給箱|r （小包）。
+Click on the Supply Caches.	點擊|cFFDB2EEF補給箱|r。
+Kill Commander Cyclas::251966. Loot him for [Commander Cyclas's Head].	擊殺 |cFFFF5722指揮官塞克拉斯::251966|r。拾取 [|cFF00BCD4指揮官塞克拉斯的頭顱|r]。
+Grind to 4400+/5400 to reach level 10 later at the correct moment	刷怪刷到4400+/5400點經驗，以便在正確的時機升到10級
+Talk to Naleeia Tattermend::257018	與 |cFF00FF25娜麗婭·碎補::257018|r 對話
+Vendor Trash. Buy up to three [Small Brown Pouches] as needed.	出售垃圾物品，|cFF0E8312如有需要，|r|cFF0E8312購買最多三個|r [棕色小包]。
 Turn in Stolen Supplies	交任務 被偷走的補給品
 Turn in Havoc in the Highlands	交任務 高地之劫
 Turn in A Last Request	交任務 最後的請求
 Accept To Valanaar	接受任務 前往瓦拉納爾
 Accept Deliver the Signet	接受任務 送還圖章
-Talk to Shenaan Spellwind::254086	與 |cFF00FF25申安·咒風::254086|r 對話
-Train [Frostbolt (Rank 2)]	學習 [寒冰箭 (等級 2)]
-Turn in A Magical Affront	交任務 魔法挑釁
 CLICK HERE FOR THE 1-9 SKYBORNE GUIDE	點擊此處查看 1-9級天裔指南
-Jump off the mountain and use [Walk on Air] to fly towards the waypoint location.	從山上跳下，使用 [踏空而行] 飛向路徑點位置。
 Die at the exact waypoint location	在精確的路徑點位置死亡
+Talk to Falfaan Halfwind::271465 inside the house.	在房子裡與 |cFF00FF25法爾凡·半風::271465|r 對話。
 Buy and equip a [Zephrali Bow]	|cFF0E8312購買並裝備一把|r [澤風弓]
 Vendor trash and repair if needed	出售垃圾，需要時修理
 Equip the [Zephrali Bow].	|cFFFCDC00裝備|r [澤風弓]。
@@ -20895,7 +21450,7 @@ Vendor trash and repair if needed.	出售垃圾，需要時修理。
 Equip the [Zephrali Smasher].	|cFFFCDC00裝備|r [澤風粉碎者]。
 Buy and equip a [Zephrali Greatstaff].	|cFF0E8312購買並裝備|r [澤風巨杖]。
 Equip the [Zephrali Greatstaff].	|cFFFCDC00裝備|r [澤風巨杖]。
-Buy and equip [Zephrali Bludgeon].	|cFF0E8312購買並裝備|r [澤風大頭棒]。
+Buy and equip a [Zephrali Bludgeon].	|cFF0E8312購買並裝備|r [澤風大頭棒]。
 Equip the [Zephrali Bludgeon].	|cFFFCDC00裝備|r [澤風大頭棒]。
 Talk to Nyalah Brightfire::257006.	與 |cFF00FF25妮雅拉·明火::257006|r 對話。
 Accept Crab Season	接受任務 捕蟹季節
@@ -20903,8 +21458,7 @@ Talk to Donaal Downbreeze::255940.	與 |cFF00FF25多納爾·微風::255940|r 對
 Set your Hearthstone to Valanaar	將你的爐石設置為瓦拉納爾
 Talk to Alvarion Windfield::252448 on the second floor.	與 |cFF00FF25阿爾瓦里昂·風野::252448|r 對話，|cFFFCDC00他在二樓|r。
 Accept Blood Tithe	接受任務 血之什一稅
-Go over the hill.	翻過山丘。
-Use [Read Ley Line] near the ley line to gain [Attuned].	|cFFFCDC00在魔網附近|r 使用 [閱讀魔網] 以獲得 [調和]。
+Go over the hill	翻過山丘
 Talk to Lotheluum Starbreeze::252359.	與 |cFF00FF25洛瑟魯姆·星風::252359|r 對話。
 Accept Unnerving Silence	接受任務 令人不安的沉默
 Talk to Ealaane Nimbuswalker::259012.	與 |cFF00FF25埃拉內·漫雲::259012|r 對話。
@@ -20913,7 +21467,6 @@ Accept The Fate of a Loved One	接受任務 愛人的命運
 Talk to Talaanis Shadowsong::252476.	與 |cFF00FF25塔拉尼斯·影歌::252476|r 對話。
 Turn in Deliver the Signet	交任務 送還圖章
 Climb the tower	登上塔
-Talk to Valennia Stormfist::252383.	與 |cFF00FF25瓦倫妮亞·風暴之拳::252383|r 對話。
 Turn in To Valanaar	交任務 前往瓦拉納爾
 Accept The Supreme Magister	接受任務 至高法師
 Accept The Grand Skyseer	接受任務 大星靈
@@ -20927,9 +21480,10 @@ Talk to Dondallion Whisperwind::253204.	與 |cFF00FF25唐達裡安·語風::2532
 Accept The Missing Scholar	接受任務 失蹤的學者
 Talk to Iaadaria Bitterwind::253004.	與 |cFF00FF25伊阿達瑞亞·苦風::253004|r 對話。
 Accept Unwelcome Visitors	接受任務 不速之客
-Jump off the cliff and respawn at the Spirit Healer::6491.	跳下懸崖並在 |cFF00FF25靈魂醫者::6491|r 重生。
+Jump off the cliff	跳下懸崖
 Click on the Bloodstained Satchel::581822	點擊 |cFFDB2EEF染血的揹包::581822|r
 Turn in The Missing Scholar	交任務 失蹤的學者
+Click on Fillion Flamebreeze::253002 inside the cave.	在洞穴內點擊 |cFF00FF25菲里昂·炎風::253002|r。
 Carry Fillion Flamebreeze::253281 to safety.	護送 |cFF00FF25菲里昂·炎風::253281|r 到安全地方。
 Talk to Fillion Flamebreeze::253284.	與 |cFF00FF25菲里昂·炎風::253284|r 對話。
 Turn in The Missing Scholar 1	交任務 失蹤的學者 1
@@ -20937,8 +21491,6 @@ Accept The Missing Scholar 2	接受任務 失蹤的學者 2
 Kill Shriekling Matriarch::253283. Loot it for [Shriekling Matriarch's Head].	擊殺 |cFFFF5722尖嘯幼獸主母::253283|r。拾取 [|cFF00BCD4尖嘯幼獸主母的頭顱|r]。
 Kill Windsong Crawlers::254588. Loot them for [Windsong Crawler Meat].	擊殺 |cFFFF5722風歌爬行者::254588|r。拾取 [|cFF00BCD4風歌爬行者肉|r]。
 Jump off the tower and use [Walk on Air] to fly towards the waypoint locations.	從塔上跳下，使用 [踏空而行] 飛向路徑點位置。
-Talk to Antelariaa Cloudgaze::252390.	與 |cFF00FF25安特拉瑞婭·凝雲::252390|r 對話。
-Buy 400 [Rough Arrows] and 1000 [Sharp Arrows]	|cFF0E8312購買|r 400支 [劣質箭] 和 1000 支 [鋒利的箭]
 Talk to Ayessa Dawnsinger::251968.	與 |cFF00FF25阿耶莎·晨歌::251968|r 對話。
 Turn in The Grand Skyseer	交任務 大星靈
 Accept A Grand Adventure	接受任務 大冒險
@@ -20954,7 +21506,6 @@ Accept Ornery Ornery Galestriders	接受任務 暴躁的疾風陸行鳥
 Accept Flutterfly Dust	接受任務 撲翼蝶鱗粉
 Click on the Ripe Stormapples.	點擊 |cFFDB2EEF成熟的風暴蘋果|r。
 Kill Hungry Bandits::252802 (stealthed).	擊殺 |cFFFF5722飢餓的強盜::252802|r|cFFFCDC00（潛行狀態）|r。
-Kill Ornery Galestriders::251707. Loot them for [Lowlands Galestrider Tenderloins].	擊殺 |cFFFF5722暴躁的疾風陸行鳥::251707|r。拾取 [|cFF00BCD4低地疾風陸行鳥裡脊肉|r]。
 Repeatedly use the [Flutterfly Swatter] on the Flutterflies::251622	對 |cFFFF5722撲翼蝶::251622|r 反覆使用 [撲翼蝶拍]
 Click on the Flutterfly Dust.	點擊 |cFFDB2EEF撲翼蝶鱗粉|r。
 Talk to Malfunctioning Cyclone Construct::250929.	與 |cFF00FF25發生故障的旋風構造體::250929|r 對話。
@@ -20986,9 +21537,9 @@ You have roughly 5 minutes to run back.	你大約有5分鐘時間跑回去。
 Talk to Railee Thriceforged::257422.	與 |cFF00FF25蕾莉·三鑄::257422|r 對話。
 Vendor and repair if needed.	|cFFFCDC00如果需要，出售物品並修理裝備|r。
 Turn in Deliver the News	交任務 傳遞消息
-Equip the [Planting Shovel].	|cFFFCDC00裝備|r [種植鏟]。
-Equip the [Roofing Hammer].	|cFFFCDC00裝備|r [屋面錘]。
-Equip the [Trusty Wrench].	|cFFFCDC00裝備|r [可靠的扳手]。
+Equip the [Planting Shovel]	|cFFFCDC00裝備|r [種植鏟]
+Equip the [Roofing Hammer]	|cFFFCDC00裝備|r [屋面錘]
+Equip the [Trusty Wrench]	|cFFFCDC00裝備|r [可靠的扳手]
 Talk to Belann Windwood::256507.	與 |cFF00FF25貝蘭·風木::256507|r 對話。
 Accept Speak with Belann	接受任務 與貝蘭交談
 Turn in Speak with Belann	交任務 與貝蘭交談
@@ -20998,8 +21549,6 @@ Accept The Skybreaker Bulwark	接受任務 破天者壁壘
 Train [Rend (Rank 2)]	學習 [撕裂(等級2)]
 Train [Bloodrage]	學習 [血性狂暴]
 Talk to Eltheen Nightbreeze::252379.	與 |cFF00FF25埃爾森·夜風::252379|r 對話。
-Buy and equip a [Zephrali Bludgeon].	|cFF0E8312購買並裝備|r [澤風大頭棒]。
-Talk to Quel'ana Quickgale::252389.	與 |cFF00FF25奎爾阿娜·疾風::252389|r 對話。
 Train [Aspect of the Hawk]	學習 [雄鷹守護]
 Train [Serpent Sting (Rank 2)]	學習 [毒蛇釘刺 (等級 2)]
 Go over the mountain	越過山
@@ -21026,17 +21575,16 @@ Train [Natural Armor]	訓練 [自然護甲]
 Cast [Tame Beast] on a Windsong Crawler::254588 to tame it -- .tame 1997	|cFFFCDC00對|r 風歌爬行者::254588|cFFFCDC00 施放|cFFFF5722 [馴服野獸] |r來馴服它|r -- .tame 1997
 Go around the Mountain.	繞過這座山。
 Click on the Branch.	點擊|cFFDB2EEF樹枝|r。
-Die and respawn at the Spirit Healer::6491.	死亡並在 |cFF00FF25靈魂醫者::6491|r處復活。
 Enter Gustberry Lowlands	進入陣風漿果低地
 Turn in Boughs in the Wind	交任務 風中樹枝
 Follow the way out of Valanaar	跟隨路線離開瓦拉納爾
 Talk to Urs'endris::255853.	與 |cFF00FF25烏爾森德里斯::255853|r 對話。
 Turn in The Great Ursera Spirit	交任務 大烏瑟拉之魂
 Accept Strength and Mercy	接受任務 力量與憐憫
-Talk to Fendaal Windstone::273017.	與|cFF00FF25芬達爾·風石::273017|r 對話。
 Accept Al'Aketh Assassins	接受任務 奧拉凱斯刺客
 Kill Al'Aketh Assassins::254626.	擊殺 |cFFFF5722奧拉凱斯刺客::254626|r。
 Turn in Al'Aketh Assassins	交任務 奧拉凱斯刺客
+Kill Ur'endra::258443 inside the cave.	在洞穴中擊殺 |cFFFF5722烏爾恩德拉::258443|r。
 Jump off the lower (not the one you're on) mountain and use [Walk on Air] to fly towards the questgiver.	從|cFFFCDC00較低的那座山（不是你所在的這座）|r跳下，使用 [踏空而行] 飛向任務NPC。
 Turn in Strength and Mercy	交任務 力量與憐憫
 Talk to Daeann Steelwind::252479.	與 |cFF00FF25戴安·鋼風::252479|r 對話。
@@ -21065,6 +21613,7 @@ Accept The High Elder's Request	接受任務 大長者的請求
 Go around the mountain then climb the tower	繞過山，然後爬上塔
 Turn in The High Elder's Request	交任務 大長老的請求
 Accept The Turncoat	接受任務 叛徒
+Talk to Belann Windwood::256507 inside the house.	在房屋裡與 |cFF00FF25貝蘭·風木::256507|r 對話。
 Click on the Dead Cultist.	點擊 |cFFDB2EEF死亡教徒|r。
 Talk to Dead Cultist::253372.	與 |cFF00FF25死寂教徒::253372|r 對話。
 Turn in The Turncoat	交任務 叛徒
@@ -21077,7 +21626,7 @@ Go past the waterfall and around the mountain.	越過瀑布並繞過山脈。
 Kill Zaal Stormshield::257196. Loot him for the [Skybreaker Bulwark].	擊殺 |cFFFF5722扎爾風暴盾::257196|r。拾取他的 [|cFF00BCD4破天者壁壘|r]。
 Kill Shadowgale Shrieklings::256092.	擊殺 |cFFFF5722影風尖嘯幼獸::256092|r。
 Cross the bridge.	穿過大橋。
-Go around the mountain.	繞過這座山。
+Go around the mountain.	繞過群山。
 Talk to Strange Hermit::251684.	與 |cFF00FF25奇怪的隱士::251684|r 對話。
 Accept The Strange Hermit	接受任務 奇怪的隱士
 Turn in The Strange Hermit	交任務 奇怪的隱士
@@ -21085,9 +21634,7 @@ Accept The Forest's Bounty	接受任務 森林的饋贈
 Accept Free the Hollows	接受任務 解放空洞風靈
 Accept Camping 101: Engineering	接受任務 露營基礎：工程學
 Click on the Seeds	點擊 |cFFDB2EEF種子|r
-Kill Wind Hollows::251676.	擊殺 |cFFFF5722空洞風靈::251676|r。
 Click on the Resaan Nimbuswalker	點擊 |cFFDB2EEF雷薩安|r
-Click on the Seeds especially around trees.	|cFFDB2EEF特別是在樹周圍|r點擊 |cFFFCDC00種子|r。
 Talk to Elegael Thornpaw::257944.	與 |cFF00FF25艾蕾蓋爾·棘爪::257944|r 對話。
 Turn in Unnerving Silence	交任務 令人不安的沉默
 Accept Tears of the Lady	接受任務 貴婦之淚
@@ -21112,9 +21659,11 @@ Accept The Wounds of Betrayal	接受任務 背叛的傷痕
 Kill Commander Haalien::253622. Loot him for [Severed Head] and [Ripped Missive].	擊殺 |cFFFF5722指揮官哈利恩::253622|r。拾取他的 [|cFF00BCD4頭顱|r] 和 [|cFF00BCD4撕破的信件|r]。
 Use the [Ripped Missive] in your bags to begin the quest.	使用你揹包中的 [撕破的信件] 來開始任務。
 Accept Ripped Missive	接受任務 撕破的信件
+Talk to Vayn Moongaze::254151 at the entrance of the cave.	在洞穴的入口處與 |cFF00FF25瓦恩·月眼::254151|r 對話。
 Turn in Mercy Falls on Deaf Ears	交任務 充耳不聞的憐憫
 Click on the Druids	點擊 |cFFDB2EEF德魯伊|r
 Click on the Druids.	點擊 |cFFDB2EEF德魯伊|r。
+Click on Jorel Windsinger inside the cave.	點擊洞穴內的 |cFFDB2EEF喬雷爾·風歌|r。
 Turn in The Wounds of Betrayal	交任務 背叛的傷痕
 Turn in Ripped Missive	交任務 撕破的信件
 Turn in The Ties That Bind	交任務 血脈的羈絆
@@ -21124,8 +21673,9 @@ Turn in The Skybreaker Bulwark	交任務 破天者壁壘
 Train [Arcane Shot (Rank 2)]	學習 [奧術射擊 (等級 2）]
 Train [Battle Shout (Rank 2)]	學習 [戰鬥怒吼 (等級 2)]
 Train [Shield Bash]	學習 [盾擊]
+Talk to Nyalah Brightfire::257006 inside the house.	在房屋裡與 |cFF00FF25妮雅拉·明火::257006|r 對話。
 Turn in Crab Season	交任務 捕蟹季節
-Turn in The Fate of the Den	交任務 獸穴的命運
+Turn in The Fate of the Den	交任務 巢穴的命運
 Train [Enrage]	學習 [激怒]
 Train [Regrowth]	學習 [癒合]
 Turn in Aid For The Refugees	交任務 援助難民
@@ -21140,39 +21690,14 @@ Turn in Unwelcome Visitors	交任務 不速之客
 Turn in Avenged Tenfold	交任務 十倍奉還
 Turn in A Grand Adventure	交任務 大冒險
 Talk to Anathamaas Aetherwind::252373.	與 |cFF00FF25阿納薩瑪斯·以太之風::252373|r 對話。
-Train [Fireball (Rank 3)]	學習 [火球術（等級 3）]
+Train [Fireball (Rank 3)]	學習 [火球術 (等級 3）]
 Train [Dampen Magic]	學習 [魔法抑制]
 Train [Slow Fall]	學習 [緩落術]
 Turn in Desperate Times	交任務 非常時期
 Accept Prepare for Battle	接受任務 準備作戰
 Talk to Valennia Stormfist::253844.	與 |cFF00FF25瓦倫妮亞·風暴之拳::253844|r 對話。
 Turn in Prepare for Battle	交任務 準備作戰
-Talk to Valennia Stormfist.	與 |cFF00FF25瓦倫妮亞·風暴之拳|r 對話。
-Accept Making Our Move	接受任務 展開行動
-Kill Al'Aketh Guardians.	殺死 |cFFFF5722奧拉凱斯守護者|r。
-Cross the bridge	過橋
-Kill Al'Akeths.	擊殺 |cFFFF5722奧拉凱斯|r。
-Talk to Hyusaa Quickbreeze.	與 |cFF00FF25休薩·疾風|r 對話。
-Take the stairs to Hyusaa Quickbreeze	登上樓梯去找 |cFF00FF25休薩·疾風|r
-Turn in Making Our Move	交任務 展開行動
-Accept The Inner Sanctum	接受任務 內殿
-Talk to Valennia Stormfist::253590.	與 |cFF00FF25瓦倫妮亞·風暴之拳::253590|r 對話。
-Turn in The Inner Sanctum	交任務 內殿
-Accept Confront Lorthuna	接受任務 直面洛蘇娜
-Take the spiral staircase	登上螺旋樓梯
-Go around the plateau and take the windstream to Elaadrin Evengale	繞過高原，乘著氣流前往 |cFF00FF25伊拉德林·晚風|r
-Another player may have already started the event. If it is in progress, skip this step.	|cFFFCDC00可能有其他的玩家已經開始了該事件。如果事件正在進行，就跳過這一步|r。
-Talk to Elaadrin Evengale to begin the event if it has not started.	若事件尚未開啟，與 |cFF00FF25伊拉德林·晚風|r 對話以開啟事件。
-Follow Elaadrin Evengale. Kill Baron Anvillaxx and the Malevolent Storms that attack.	跟隨 |cFF00FF25伊拉德林·晚風|r。擊殺 |cFFFF5722安維拉斯男爵|r 以及攻擊你的 |cFFFF5722惡意風暴|r。
-Talk to Elaadrin Evengale.	與 |cFF00FF25伊拉德林·晚風|r 對話。
-Turn in Confront Lorthuna	交任務 直面洛蘇娜
-Accept The Fate of Zephras	接受任務 澤風島的命運
-Talk to Talaanis Shadowsong.	與 |cFF00FF25塔拉尼斯·影歌|r 對話。
-Turn in The Fate of Zephras	交任務 澤風島的命運
-Accept What Comes Next	接受任務 下一步
-Turn in What Comes Next	交任務 下一步
-Accept The Magical City of Dalaran	接受任務 魔法之城達拉然
-Abandon any remaining "Camping 101" quests.	放棄所有剩餘的“露營基礎”任務。
+Abandon any remaining "Camping 101" quests.	放棄任何剩餘的 "露營基礎" 任務。
 Abandon Camping 101: Mining	放棄任務 露營基礎：採礦
 Abandon Camping 101: Skinning	放棄任務 露營基礎：剝皮
 Abandon Camping 101: Cooking	放棄任務 露營基礎：烹飪
@@ -21192,8 +21717,7 @@ Abandon A Grand Adventure	放棄任務 大冒險
 Accept Welcome to Azeroth	接受任務 歡迎來到艾澤拉斯
 Take the Zeppelin to Dalaran City	乘坐飛艇前往達拉然
 Do not jump off the zeppelin early, as you may be pushed off the platform.	|cFFFCDC00不要提前跳離飛艇，否則你可能會被推離平臺|r。
-Turn in The Magical City of Dalaran	交任務 魔法之城達拉然
-Talk to Archmage Ansirem Runeweaver::2543.	與 |cFF00FF25大法師安斯雷姆·魯因維沃爾::2543|r 對話。
+Talk to Alfina Nightgaze.	與 |cFF00FF25阿爾菲娜·夜視|r 對話。
 Accept Child of Nature	接受任務 自然之子
 Talk to Sheldras Moontree::5504	與 |cFF00FF25沙德拉斯·月樹::5504|r 對話
 Turn in Child of Nature	交任務 自然之子
@@ -21201,47 +21725,57 @@ Talk to Catherine Leland::5494	與|cFF00FF25凱瑟琳·利蘭::5494|r對話
 Talk to Thurman Mullby::1285	與 |cFF00FF25瑟爾曼·穆爾比::1285|r 對話
 Talk to Auctioneer Jaxon::15659	與 |cFF00FF25拍賣師亞克森::15659|r對話
 Buy the following items for faster turn-ins at Westfall and Darkshore shortly:	|cFF0E8312購買以下物品，以便在西部荒野和黑海岸更快交任務：|r
+Talk to Highlord Bolvar Fordragon::1748 inside the Keep.	在堡壘裡與 |cFF00FF25伯瓦爾·弗塔根公爵::1748|r 對話。
 Turn in Welcome to Azeroth	交任務 歡迎來到艾澤拉斯
-Use [Skysight] near the Elemental Convergence.	在 |cFFDB2EEF元素交匯|r 附近使用 [天穹視界]。
-Use [Read Ley Line] near the Blue Rift on the ground	在 |cFFFCDC00藍色裂隙|r 附近的地上使用 [閱讀魔網]
-Use [Skysight] for the 10% movement speed buff.	使用 [天穹視界] 以獲得 10% 移動速度加成。
-Use [Read Ley Line] for 100% increased passive Mana and Health regeneration.	使用 [閱讀魔網] 以獲得 100% 的被動法力與生命回覆提升。
-Buy enough [Ice Cold Milk] to have at least 5.	|cFF0E8312購買足夠的|r [冰鎮牛奶]|cFF0E8312，使包內至少擁有 5 個|r。
-Talk to Zerril Softbreeze::251905.	與 |cFF00FF25澤瑞爾·柔風::251905|r 對話。
-Buy enough [Mild Spices] to have at least 5.	|cFF0E8312購買足夠的|r [甜香料]|cFF0E8312，使包內至少擁有 5 個|r。
-Jump off the mountain and use [Walk on Air] to fly towards the waypoint.	從山上跳下，使用 [踏空而行] 飛向路徑點。
-Kill Hippogryph Youths::251291, Hippogryph Protectors::251284 and the Hippogryph Matriarch::251261.	擊殺 |cFFFF5722幼年角鷹獸::251291|r、|cFFFF5722角鷹獸保衛者::251284|r 和 |cFFFF5722角鷹獸雌獸::251261|r。
-Talk to Naleeia Tattermend::257018 inside the tower	在塔內與 |cFF00FF25娜麗婭·碎補::257018|r 對話
-Buy up to three [Small Brown Pouches] as needed.	|cFF0E8312如有需要，|r|cFF0E8312購買最多三個|r [棕色小包]。
-Buy up to 10 [Ice Cold Milk] from him	|cFF0E8312購買最多10個|r [冰鎮牛奶] |cFF0E8312從他那裡|r
-After clicking on the Wardrobe, return to the city.	點擊衣櫃後，返回城中。
-Return to the city and wait for the roleplay.	返回城中並等待劇情演出。
-Die southwest of Shen'dar Village and respawn at the Spirit Healer::6491	在申達爾村西南方死亡，然後在 |cFF00FF25靈魂醫者::6491|r 處復活
-Jump off the tower and use [Walk on Air] to fly towards the waypoint location.	從塔上跳下，使用 [踏空而行] 飛向路徑點位置。
-Click on the Supply Caches (small bags).	點擊 |cFFDB2EEF補給箱|r （小包）。
-Grind to 4400+/5400 to reach level 10 later at the correct moment	刷怪刷到4400+/5400點經驗，以便在正確的時機升到10級
-Talk to Naleeia Tattermend::257018	與 |cFF00FF25娜麗婭·碎補::257018|r 對話
-Go over the hill	翻過山丘
-Jump off the cliff	跳下懸崖
-Equip the [Planting Shovel]	|cFFFCDC00裝備|r [種植鏟]
-Equip the [Roofing Hammer]	|cFFFCDC00裝備|r [屋面錘]
-Equip the [Trusty Wrench]	|cFFFCDC00裝備|r [可靠的扳手]
-Talk to Alfina Nightgaze.	與 |cFF00FF25阿爾菲娜·夜視|r 對話。
-Run up the ramp to Vagash	衝上斜坡去找 |cFFFF5722瓦加什|r
-Try to avoid getting close to him or he will cast [Glacial Roar] which stuns you for 3 seconds	|cFFFCDC00儘量不要靠他太近，否則他會施放|r [寒冰咆哮] |cFFFCDC00，這會讓你昏迷3秒|r
-Kite Vagash into the Dun Morogh Mountaineer	把 |cFFFF5722瓦加什|r 風箏 |cFF00FF25丹莫羅巡山人|r 那裡
-Make sure you deal at least 50% damage to him	|cFFFCDC00確保你至少對他造成50%的傷害|r
+Accept Exploring the Alliance	接受任務 聯盟之旅
+Accept Journey to Sentinel Hill	接受任務 前往哨兵嶺
+Train [Demoralizing Shout]	學習 [挫志怒吼]
+Train [Revenge]	學習 [復仇]
+Train [Tactical Mastery]	學習 [戰術掌握]
+Turn in The Broken Construct	交任務 損壞的構造體
+Accept The Broken Construct	接受任務 損壞的構造體
+Talk to Endaria Mistgaze::254344.	與 |cFF00FF25恩達莉亞·霧凝::254344|r 對話。
+Turn in Unwelcome Spirits	交任務 不受歡迎的靈魂
+Take the airship to Mulgore.	乘坐飛艇前往|cFFDB2EEF莫高雷|r。
+Talk to Muln Earthfury::259118.	與 |cFF00FF25穆恩·大地之怒::259118|r 對話。
+Talk to Alaana Stormwalker::259119.	與 |cFF00FF25阿拉娜·風暴行者::259119|r 對話。
+Jump off the cliff.	跳下懸崖。
+Talk to Turak Runetotem::3033.	與 |cFF00FF25圖拉克·符文圖騰::3033|r 對話。
+Enter Thunder Bluff	進入雷霆崖
+Talk to Tal::2995.	與 |cFF00FF25塔爾::2995|r 對話。
+Talk to Innkeeper Gryshka::6929	與 |cFF00FF25旅店老闆格雷什卡::6929|r 對話
+Talk to Thatog::268701	與 |cFF00FF25薩託格::268701|r 對話
+Talk to Borstan::3368	與 |cFF00FF25博斯坦::3368|r 對話
+Talk to Ormak Grimshot::3352	與 |cFF00FF25奧瑪克::3352|r 對話
+Talk to Grezz Ragefist::3353	與 |cFF00FF25格雷茲·怒拳::3353|r 對話
+Talk to Yelmak::3347	與 |cFF00FF25耶爾瑪克::3347|r 對話
+Talk to Whuut::11046	與 |cFF00FF25伍特::11046|r 對話
+Talk to Thrall::4949.	與 |cFF00FF25薩爾::4949|r 對話。
+Talk to Nazgrel::3230.	與 |cFF00FF25納茲格雷爾::3230|r 對話。
+Talk to Vol'jin::10540.	與 |cFF00FF25沃金::10540|r 對話。
+Talk to Zor Lonetree::4047	與 |cFF00FF25佐爾·孤樹::4047|r 對話
+Talk to Ormok::3328	與 |cFF00FF25奧莫克::3328|r 對話
+Talk to Pephredo::5882	與 皮菲瑞多::5882|cFF00FF25 對話|r
+Talk to Takrin Pathseeker::3336	與 |cFF00FF25塔克林·尋路者::3336|r 對話
+Talk to Kargal Battlescar::3337	與 |cFF00FF25卡加爾·戰痕::3337|r 對話
+Talk to Deathguard Terrence::1738	與 |cFF00FF25亡靈衛兵特倫斯::1738|r 對話
+Talk to Apothecary Johaan::1518	與 |cFF00FF25藥劑師喬漢::1518|r 對話
+Talk to Hadric Harlson::267009	與 |cFF00FF25哈德里克·哈爾森::267009|r 對話
+Kill Dark Enforcers::275437 and Dark Neophytes. Loot them for Necrotic Crystal Fragments	擊殺 |cFFFF5722黑暗執行者::275437|r 和 |cFFFF5722黑暗新教徒|r。拾取它們的 |cFF00BCD4死靈水晶碎片|r
+Be careful! These mobs hit hard. Dark Enforcers::275437 also have an instant cast 50-70 damage ability	|cFFFCDC00小心！這些小怪傷害很高。|cFFFF5722黑暗執行者::275437|r 還擁有可以造成 50-70 傷害的順發技能|r
+Talk to Michael Garrett::4551	與 |cFF00FF25邁克爾·加勒特::4551|r 對話
+Talk to Auctioneer Cain::15682	與 |cFF00FF25拍賣師凱恩::15682|r 對話
+Buy three [Murloc Eyes] from the Auction House	|cFF0E8312從拍賣行|r |cFF0E8312購買三個|r [魚人的眼球]
 Fly to Rutheran Village	飛往魯瑟蘭村
 Hearthstone to Ironforge	爐石回鐵爐堡
-Abandon Patrolling Westfall	放棄任務 西部荒野的豺狼人
-You won't complete this quest in this guide	|cFFFCDC00你不會在本指南中完成這個任務|r
-If there is too much competition and you cannot complete this quest quickly, feel free to skip this step	|cFFFCDC00如果競爭太激烈且你無法快速完成此任務，可以跳過這一步|r
+Loot the Dwarven Heirlooms on the ground through the Hall of Thanes	與 |cFF00FF25布瑞爾索恩|r 對話
+Loot all mobs for the [Bloodied Insignia]	與 |cFF00FF25圖曼上尉|r 對話
+Talk to Orphan Matron Nightingale	與 |cFF00FF25孤兒監護員奈丁加爾|r 對話
+Turn in Remember That I Love You	交任務 記住我愛你
+Accept Remember That I Love You	接受任務 記住我愛你
+Open the Strange Lockbox. Loot it for the Half Pendant of Aquatic Endurance	打開 |cFFDB2EEF奇怪的保險箱|r。拾取 |cFF00BCD4水獸耐力墜飾|r
 If possible, have party members share the following quest	|cFFFCDC00如果可能，讓隊友共享以下任務|r
-If needed, ask someone in Undercity for a share	|cFFFCDC00如果需要，在幽暗城裡找人分享任務|r
-If needed, ask someone in Thunder Bluff for a share	|cFFFCDC00如果需要，在雷霆崖裡找人分享任務|r
-Now you should be looking for a group to Ruins of Lordaeron	現在你應該找一個小隊前往洛丹倫廢墟
-Turn in The Engraved Ring	交任務 黛麗婭的戒指
-Accept Raleigh and the Undercity	接受任務 拉林夫與幽暗城
+If needed, ask someone in Undercity for a share	|cFFFCDC00如果需要，在雷霆崖裡找人分享任務|r
 Click the Weapon Rack for the [Trainee's Crossbow]	點擊 |cFFDB2EEF武器架|r 拿取 [徒弟的弩]
 Equip the [Trainee's Crossbow]	裝備 [徒弟的弩]
 Click the Weapon Rack for the [Trainee's Spellblade] and [Trainee's Hand Fan]	點擊 |cFFDB2EEF武器架|r 拿取 [徒弟的法刃] 和 [徒弟的扇子]
@@ -21823,7 +22357,6 @@ Kill Starving Dire Wolves and Rabid Dire Wolves	擊殺 |cFFFF5722飢餓的恐狼
 Turn in The Hermit	交任務隱士
 Click the Old Footlocker on the ground	點擊地上的 |cFFDB2EEF舊箱子|r
 Swim out to sea	遊向海中
-Open the Strange Lockbox. Loot it for the Half Pendant of Aquatic Endurance	打開 |cFFDB2EEF奇怪的保險箱|r。拾取 |cFF00BCD4水獸耐力墜飾|r
 Use the [Half Pendant of Aquatic Agility] to combine it with the [Half Pendant of Aquatic Endurance] at the Shrine of Remulos	|cFFFCDC00使用|r [水獸敏捷墜飾] |cFFFCDC00將其與|r [水獸耐力墜飾] |cFFFCDC00在雷姆洛斯神殿合併|r
 This will save you time from running back	|cFFFCDC00這樣可以節省你跑回去的時間|r
 Turn in Trial of the Sea Lion	交任務海獅試煉
@@ -22173,7 +22706,6 @@ Travel to Kharanos and buy your [Mechanostrider]	|cFFFCDC00前往卡拉諾斯併
 Travel to Amberstill Ranch and buy your [Ram]	|cFFFCDC00前往琥珀崗牧場併購買你的|r [山羊]
 Head back to Ironforge	回到鐵爐堡
 Turn in Gyrodrillmatic Excavationators	交任務陀螺式挖掘機
-Talk to Karrina Mekenda	與 |cFF00FF25卡瑞娜·麥肯達|r 對話
 Turn in Blessed Arm	交任務格瑞曼德·艾爾默
 Accept Armed and Ready	接受任務整裝待發
 Thomas walks around through the Cathedral	|cFF00FF25托馬斯|r |cFFFCDC00在大教堂內四處走動|r
@@ -22315,7 +22847,6 @@ Turn in James Hyal	交任務詹姆斯·海厄爾
 Take the boat to Theramore	乘船前往塞拉摩
 Level your [First Aid] while waiting	|cFFFCDC00在等待期間提升你的|r [急救] |cFFFCDC00|r
 Click here for a logout skip inside the tram	點擊這裡查看在地鐵內進行登出跳過的方法
-Take the tram to Ironforge	乘坐地鐵前往鐵爐堡
 Talk to Skuerto	與 |cFF00FF25斯奎爾圖|r 對話
 Turn in Malin's Request	交任務馬林的要求
 Talk to Huraan	與 |cFF00FF25忽爾蘭|r 對話
@@ -22335,8 +22866,6 @@ Set your Hearthstone to Southshore	將你的爐石設為南海鎮
 Fly to Chillwind Camp	飛往冰風崗，西瘟疫之地
 Talk to Anchorite Truuen	與 |cFF00FF25學者特盧恩|r 對話
 Accept The Mark of the Lightbringer	接任務 光明使者的印記
-Talk to Commander Ashlam Valorfist	與 |cFF00FF25指揮官阿什拉姆·瓦羅菲斯特|r 對話
-Accept Clear the Way	接任務 掃清道路
 Talk to Argent Officer Pureheart	與 |cFF00FF25銀色黎明軍官普爾哈特|r 對話
 Accept Argent Dawn Commission	接任務 銀色黎明委任徽章
 Turn in Argent Dawn Commission	交任務 銀色黎明委任徽章
@@ -22354,13 +22883,11 @@ Open the Large Termite Mounds throughout Plaguewood. Loot them for the Plaguelan
 Talk to Egan	與 |cFF00FF25埃根|r 對話
 Turn in The Restless Souls	交任務 永不安息的靈魂
 Hearth to Southshore	爐石回南海鎮
-Kill Skeletal Flayers and Slavering Ghouls	擊殺 |cFFFF5722骷髏剝皮者|r 和 |cFFFF5722被奴役的食屍鬼|r
 Talk to Marlene Redpath	與 |cFF00FF25瑪萊恩·雷德帕斯|r 對話
 Marlene Redpath may also be upstairs	|cFF00FF25瑪萊恩·雷德帕斯|r 可能也在樓上
 Accept Little Pamela	接任務 小帕米拉
 Turn in Clear the Way	交任務 掃清道路
 Accept The Scourge Cauldrons	接任務 瘟疫之鍋
-Accept All Along the Watchtowers	接受任務 標記哨塔
 Talk to High Priestess MacDonnell	與 |cFF00FF25高階牧師瑪多妮爾|r 對話
 Turn in The Scourge Cauldrons	交任務 瘟疫之鍋
 Accept Target: Felstone Field	接受任務 目標：費爾斯通農場
@@ -22372,12 +22899,7 @@ Click on the Scourge Cauldron	點擊 the |cFFDB2EEF瘟疫之鍋|r
 Turn in Target: Felstone Field	交任務 目標：費爾斯通農場
 Accept Return to Chillwind Camp	接受任務 返回冰風崗
 Travel to Chillwind Camp	前往冰風崗
-Turn in All Along the Watchtowers	交任務 標記哨塔
-Accept Scholomance	接受任務 通靈學院
 Destroy the [Beacon Torch]	摧毀 [信號火炬]
-Talk to Alchemist Arbington	與 |cFF00FF25化學家阿爾比頓|r 對話
-Turn in Scholomance	交任務 通靈學院
-Accept Skeletal Fragments	接受任務 骸骨碎片
 Turn in Return to Chillwind Camp	交任務 返回冰風崗
 Accept Target: Dalson's Tears	接受任務 目標：達爾松之淚
 Talk to Mulgris Deepriver	與 |cFF00FF25穆格雷斯·深水|r 對話
@@ -22414,7 +22936,6 @@ You may either run straight to the top and jump down or clear your way up	|cFFFC
 Avoid High Protector Lorik who is a strong Elite that roams Hearthglen	|cFFFCDC00躲避 |cFFFF5722保衛者洛瑞克|r 他是一個在壁爐谷巡邏的強大精英怪|r
 Accept Target: Writhing Haunt	接受任務 目標：嚎哭鬼屋
 Turn in The Mark of the Lightbringer	交任務 光明使者的印記
-Kill Skeletal Executioners and Skeletal Acolytes. Loot them for their Skeletal Fragments	擊殺 |cFFFF5722骷髏劊子手|r 和 |cFFFF5722骷髏侍僧|r。拾取他們的 |cFF00BCD4骸骨碎片|r
 Talk to Chromie upstairs	與 |cFF00FF25克羅米|r 在樓上對話
 Accept A Matter of Time	接受任務 時間問題
 Kill Temporal Parasites	擊殺 |cFFFF5722時光寄生蟲|r
@@ -22442,7 +22963,6 @@ Accept Auntie Marlene	接受任務 瑪萊恩姑媽
 Accept Uncle Carlin	接受任務 卡林叔叔
 Accept Mission Accomplished!	接受任務 任務完成！
 Turn in Mission Accomplished!	交任務 任務完成！
-Turn in Skeletal Fragments	交任務 骸骨碎片
 Turn in Auntie Marlene	交任務 瑪萊恩姑媽
 Accept A Strange Historian	接受任務 古怪的歷史學家
 Click Joseph Redpath's Monument. Loot it for Joseph's Wedding Ring	點擊 |cFFDB2EEF約瑟夫·雷德帕斯的紀念碑|r。拾取 |cFF00BCD4約瑟夫的結婚戒指|r
@@ -22898,7 +23418,6 @@ Buy a [Claymore] from him from him or check the Auction House for a better weapo
 Buy a [Giant Mace] from her	|cFF0E8312購買1把|r [巨棒] |cFF0E8312從她那裡|r
 Equip the [Giant Mace]	|cFFFCDC00裝備|r [巨棒]
 Equip the [Claymore]	|cFFFCDC00Equip the|r [優質重劍]
-Level your [First Aid] while waiting for the boat	|cFFFCDC00趁等船時升級|r [急救] |cFFFCDC00技能|r
 Buy and equip a [Cutlass]	|cFF0E8312購買並裝備1把|r [鬥士短劍]
 Equip the [Cutlass]	|cFFFCDC00裝備|r [鬥士短劍]
 Kill Riverpaw Runts and Riverpaw Outrunners. Loot them for their [Linen Cloth]	殺死 |cFFFF5722Riverpaw 小鬼|r 和 |cFFFF5722Riverpaw Outrunners|r。拾取他們的 [亞麻布]
@@ -23111,7 +23630,6 @@ Turn in Trial of the Naaru: Tenacity	交任務 納魯的試煉：堅韌
 Accept Trial of the Naaru: Magtheridon	接受任務 納魯的試煉：瑪瑟裡頓
 Kill Magtheridon	擊殺 |cFFFF5722瑪瑟裡頓|r
 Turn in Trial of the Naaru: Magtheridon	交任務 納魯的試煉：瑪瑟裡頓
-Travel to the Caverns of Time	前往時光之穴
 Talk to Soridormi	與 |cFF00FF25索莉多米|r 對話
 Soridormi patrols slightly	|cFF00FF25索莉多米|r |cFFFCDC00會小範圍巡邏|r
 Accept The Vials of Eternity	接受任務 永恆水瓶
@@ -23722,16 +24240,10 @@ Buy 2 stacks of food	|cFF0E8312買2組食物|r
 Buy 2 stacks of food and water	|cFF0E8312買2組水|r
 Exit Undercity and travel to the Bulwark	離開幽暗城並前往亡靈壁壘
 Travel to the Bulwark, then talk to Derrington	前往亡靈壁壘，然後與 |cFF00FF25德靈頓|r 對話
-Accept Scarlet Diversions	接受任務 誤導血色十字軍
-Click the Box of Incendiaries by the fire	點擊 |cFFDB2EEF火巖箱|r 在火堆邊
 Talk to Garush	與 |cFF00FF25加魯什|r 對話
 Talk to Mehlar Dawnblade	與 |cFF00FF25麥拉·黎明之刃|r 對話
 Talk to Mickey	與 |cFF00FF25米克|r 對話
 Equip your [Argent Dawn Commission] trinket	|cFFFCDC00裝備|r [銀色黎明委任徽章] |cFFFCDC00飾品|r
-Click the Command Tent, then use your [Scourge Banner]	點擊 |cFFDB2EEF指揮官帳篷|r，然後使用你的 [天災戰旗]
-These mobs are relatively difficult and can chain-pull each other, so be careful	|cFFFCDC00這些怪物比較難打，而且容易引到周圍的怪，小心點|r
-Talk to Derrington	與 |cFF00FF25德靈頓|r 對話
-Turn in Scarlet Diversions	交任務 誤導血色十字軍
 Talk to Vandis	與 |cFF00FF25範蒂絲|r 對話
 Kill Cauldron Lord Bilemaw. Loot him for his Cauldron Key	擊殺 |cFFFF5722護鍋者拜爾摩|r 拾取它的 |cFF00BCD4瘟疫之鍋鑰匙|r
 Click the Scourge Cauldron roiling atop the dais	點擊在高臺上翻滾的 |cFFDB2EEF瘟疫之鍋|r
@@ -23768,7 +24280,6 @@ Run into Hearthglen and follow the arrow to reset the mobs once you're inside	�
 Run up to the top of the tower. Be careful as the Paladins outside can heal. You can try running past them/Crowd controlling them and going to the top	跑上塔頂，需要注意外面的聖騎士會加血。你可以嘗試直接衝過去或者控制他們然後再往塔頂跑
 Be mindful that mobs have no Z axis range. They can hit you from the bottom of the tower if they're directly below you	|cFFFCDC00注意，怪物的攻擊判定沒有Z軸限制。如果它們站在你的正下方，依然能打到你|r
 Exit Hearthglen	離開壁爐谷
-Talk to Dithers	與 |cFF00FF25迪瑟斯|r 對話
 Turn in The So-Called Mark of the Lightbringer	交任務 所謂的光明使者印記
 Accept Defiling Uther's Tomb	接受任務 褻瀆烏瑟爾之墓
 Loot the Small Lockboxes in the ruined buildings for Andorhal Watches	拾取 |cFFDB2EEF小箱子|r 在建築廢墟中以找到 |cFF00BCD4安多哈爾懷錶|r
@@ -28563,7 +29074,75 @@ RestedXP Forever Guide (H)	RestedXP 無限指南 (部落)
 RestedXP Forever Dungeon Guide (A)	RestedXP 無限 地下城指南 (聯盟)
 RestedXP Forever Dungeon Guide (H)	RestedXP無限服地下城指南（部落）
 Alternatively buy them from the Auction House or from |cRXP_FRIENDLY_Pix Xizzix	且可從拍賣行購買，或在藏寶海灣從|cRXP_FRIENDLY_ 皮克希·希基克斯
-Buy 15	購買15瓶
+You will need 20 gold and	你需要20金幣和
+to turn in this quest	來交還此任務
+Collect the following items	收集以下物品
+are made by engineers	由工程師製造
+are obtained by enchanters	由附魔師獲得
+is made by alchemists	由鍊金術師製造
+is made by engineers	由工程師製造
+Buy them from the Auction House if possible	如果可能的話從拍賣行購買它們
+They look like large piles of grey dirt and can be found in mainly in Northern Burning Steppes among the lava pools and rivers	它們看起來像成堆的灰色泥土，主要分佈在北方燃燒平原的熔岩湖和河流中
+You will need 40 gold to turn in this quest	你需要40金幣來完成這個任務
+Collect at least 3	收集至少3個
+. It is made by engineers	。它由工程師製造
+Place the	將
+on the ground. It lasts for 5 minutes	放在地上。它持續5分鐘
+One	每次使用
+is needed each time you use the	都需要一個
+Pull them to the	在擊殺它們時
+as you kill them	將它們拉向
+This will cost 40 gold	這將花費40金幣
+Collect at least 2	收集至少2個
+Note that before the AQ patch, this item is supposed to drop from	註釋 在 AQ 補丁之前，這個物品應該由
+Alternatively buy them from |cRXP_FRIENDLY_Pix Xizzix	且可在藏寶海灣從|cRXP_FRIENDLY_ 皮克希·希基克斯
+are created by miners	由礦工製造
+and	和
+are created by enchanters	由附魔師製造
+is created by tailors	由裁縫製造
+are created by leatherworkers	由皮甲匠製造
+are random drops in	隨機掉落在
+Use the	使用
+to reveal	來顯露
+The timer starts as you get the	當你進入亡靈陣營並獲得
+debuff upon entering the undead side	減益效果時，計時器便開始計時
+is created by enchanters	由附魔師製造
+This next section takes place in Dire Maul. It is possible to solo but grouping up is strongly recommended	接下來的部分將在厄運之槌進行。單人可以完成，但強烈建議組隊
+This next section takes place in Dire Maul. Make sure you have a group ready of at least 3 players	接下來的部分將在厄運之槌進行。請確保你有一個至少3人的小隊
+You must have the	你必須擁有
+to be able to open the door into Dire Maul North and into the library	才能打開通往厄運之槌北區和圖書館的大門
+or have 300 skill in lockpicking to be able to open the door into Dire Maul North and into the library	或者擁有300點開鎖技能才能打開通往厄運之槌北區和圖書館的大門
+Alternatively ask another player to open the doors for you	或者請另一名玩家為你打開大門
+Alternatively you can kill	或者可以
+to be able to open the door into Dire Maul West	才能打開通往厄運之槌西區的大門
+or have 300 skill in lockpicking to be able to open the door into Dire Maul West	或者擁有300點開鎖技能才能打開通往厄運之槌西區的大門
+Alternatively ask another player to open the door for you	或者請另一名玩家為你打開大門
+This fight is hard. |cRXP_ENEMY_Theldren	這場戰鬥很艱難。|cRXP_ENEMY_塞爾德林
+At least one	至少一個
+Buy it from the auction house if possible	如果可能的話從拍賣行購買它
+Get an honored reputation with the Argent Dawn	獲得銀色黎明的尊敬聲望
+This costs 120 gold	這將花費120金幣
+This is a 10-man dungeon. You or somebody in your party must have the	這是一個10人副本。你或者你的隊伍中的某人必須擁有
+to be able to enter Upper Blackrock Spire	才能進入黑石塔上層
+This is the first boss in	這是
+You are going to need multiple	你需要多套
+sets. It is recommended for your group to have at least 5 sets	套裝。建議你的小隊至少有5套
+Alternatively buy them from the auction house	或者可從拍賣行購買
+Grind |cRXP_ENEMY_Twilight	在希利蘇斯刷 |cRXP_ENEMY_暮光
+You or somebody in your group must equip a	你或隊伍中的某人每次召喚
+set every time to summon a	暮光信徒
+(25% spawn chance)	(25% 幾率)
+You or somebody in your group must have a	你或隊伍中的某人必須擁有一個
+and must equip a	，並且每次召喚新的
+set every time to summon a new	暮光信徒
+You may need to collect more	如果運氣不好，你可能需要收集更多的
+sets if unlucky	套裝
+This has a very low droprate and can take quite some time. It is recommended to grind them in a 5-man group	這個掉落物的掉率很低，可能會耗費不少時間。建議組一個5人小隊來刷
+If you lost the	如果你丟失了
+, talk to	，去找
+to obtain it again	重新獲取
+Collect a	收集一瓶
+Then use	瓦塔拉克公爵
 Make sure that you have 1 silver leftover after leaving the vendor to be able to afford	請確保你在離開商人後還剩有1個銀幣，以便有錢學習
 Buy 2 stacks of	購買2組
 Take the Tunic as a reward from this quest and equip it. You will use it to engrave a rune on later	選擇該任務獎勵中的胸甲並裝備。你稍後需要用它來刻印符文
@@ -28571,14 +29150,28 @@ Take the Robes as a reward from this quest and equip it. You will use it to engr
 Take the leggings as the reward and keep them. You will use them to engrave a rune on later on	選擇腿甲作為獎勵並留著它。你稍後需要用它來刻印符文
 Buy 3 or 4 stacks of	購買3或4組
 Take the pants as reward from him. You will use them to engrave a rune on later	選擇短褲作為獎勵。你稍後需要用它來刻印符文
+Be careful as the	小心，
+move very fast!	移動速度非常快！
+if you run past them while in combat with one	身邊跑過，它們也會加入戰鬥
 You need these for a later quest	你之後的任務會用到這些物品
 Make sure you have 1 empty bagspace slot before accepting this quest	在接受這個任務前，確保你的揹包裡有 1 個空位
+until your Quiver is full	直到箭袋裝滿為止
+if you can afford it (5s 36c), if not skip this step	如果錢夠(5銀36銅), 如果不夠跳過此步
+if you can afford it (4s 1c), if not skip this step	如果錢夠 (4銀 1銅), 如果錢不夠跳過此步
+if you can afford it (5s 4c), if not skip this step	如果錢夠(5銀 4銅),如果錢不夠跳過此步
 Buy 10 |T132815:0|t|cRXP_LOOT_Ice Cold Milk	購買10瓶|T132815:0|t|cRXP_LOOT_冰鎮牛奶
+If you would rather purchase 5	如果你更願意稍後從拍賣行購買 5 個
+from the Auction House later, skip this step	，可跳過此步驟
+to 15 to be able to gather 5	提升至 15，以便採集 5 個
 Collect 5 |T134187:0|t[Earthroot] via |T136065:0|t[Herbalism] and rarely |cRXP_PICK_Battered Chests	，偶爾也可從 |cRXP_PICK_破舊寶箱
+at the Starbreeze Village Moonwell	在星風村的月泉處
+if you can afford it (2s 85c), if not skip this step	如果去錢夠 (2銀85銅), 如果錢不夠跳過此步
 Buy up to 800	購買至800支
 Skip this step if any of them is not there and you're unable to complete the objective	如果其中任何一個不在場且你無法完成目標，請跳過此步驟
 They are usually located next to tree trunks	它們通常位於樹幹旁邊
 If there aren't many |cRXP_ENEMY_Gnarlpine Mystics	如果 |cRXP_ENEMY_瘤背秘法師
+Be careful as he can	小心，他會施放
+hitting you up to three times at once	，一次最多可連續攻擊你三次
 Use the |T133288:0|t[|cRXP_LOOT_Gnarlpine Necklace	使用 |T133288:0|t[|cRXP_LOOT_瘤背熊怪的項鍊
 Vendor and repair if necessary	如有需要，出售物品並修理裝備
 If you're not even close do the Lord Melenas quest	如果你還差得遠，就去做邁雷納斯任務
@@ -28595,90 +29188,205 @@ You don't have to complete this objective now	你現在不必完成這個目標
 Buy some more	購買更多
 It will be in your spellbook	它會在你的法術書中
 This will make you return faster	這樣可以讓你更快返回
+Buy 4 stacks of	購買4組
+. Equip them as soon as you reach level 10	。達到10級後立即裝備它們
 patrols the road west of Dolanaar	在多蘭納爾西邊的路上巡邏
 You will equip this later. Skip this step if you happened to find a different staff	你之後會裝備它。如果你已經找到了另一個法杖就跳過這一步
+on a |cRXP_ENEMY_Strigid Hunter	在|cRXP_ENEMY_巨翼獵梟
 Click here for more info about pet training	點擊此處瞭解更多關於寵物訓練的信息
 can spawn in 3 different locations, check your map for a recomended path to take	可能在3個不同地點刷新，請查看地圖以獲取推薦路線
-Cast	施放
+Head north along the river and check the easternmost spawn point first. Work on the	沿河向北前進，先檢查最東邊的刷新點。在途中完成
+quest as you go	任務
+If she's not east of the river complete the	如果她不在河的東側，則在前往西側之前完成
+quest before heading west	任務
+You must be in	你必須處於
 walks along the big tree branch	沿著大樹枝移動
+Avoid fighting |cRXP_ENEMY_Sethir the Ancient	避免與 |cRXP_ENEMY_遠古的塞希爾
 Skip this quest if the NPC is not there	如果NPC不在就跳過這個任務
 Make sure you're on the west side of the river or you might end up going the wrong way	確保你在河流的西側，否則可能會走錯方向
 Go up the ramp to the right of	從
+Use	使用
 You will need it to feed your owl, they only eat meat and there's no meat vendor in Darkshore	你需要用它來餵養你的貓頭鷹，它們只吃肉類，而黑海岸沒有出售肉類的商人
+. Equip it at level 15	.在15級時裝備
+. Equip it at level 11	.在11級時裝備
 Vendor your Body Armor, Shirt, Pants and Boots along with the Food and Water in your bags. You need 10c total	出售你的胸甲、襯衣、褲子和靴子，還有你揹包裡的食物與水。你一共需要10枚銅幣
 Carefully avoid as many |cRXP_ENEMY_Defias Thugs	前往|cRXP_ENEMY_迪菲亞藏寶箱
 Kill the |cRXP_ENEMY_Defias Thugs	擊殺|cRXP_ENEMY_迪菲亞寶箱
 Open the |cRXP_PICK_Defias Stashbox	打開地上的|cRXP_PICK_迪菲亞儲物箱
+to learn	來學習
 Run into the Tent at the Defias Camp	闖入迪菲亞營地裡的帳篷
 You can loot the |cRXP_LOOT_Powers of the Void	你可以在帳篷內安全地拾取 |cRXP_LOOT_虛空靈能
 Click here for video reference	點擊此處查看視頻參考
 Remain inside the Tent so |cRXP_ENEMY_Defias Thugs	待在帳篷裡，這樣|cRXP_ENEMY_迪菲亞暴徒
 Equip the	裝備
+You will train	你會學習
+which increases early leveling speeds	從而加快前期升級速度
 Once you have 50c worth of vendor trash:	當你擁有價值50銅幣的垃圾物品:
+Buy 10 more	從他那裡
 Make sure you save 10c or more for later	請至少保留 10 銅幣，後續要用
+NOTE: You will be unable to train	注意：你無法在此處學習
+here as you can only get a	，因為你只能在種族出生區域獲得
+10 times to gain the	10次以獲得
+Equip a pair of	裝備一對
+if you have some or when you loot some	如果你有或拾取到的話
+Engrave the	銘刻
 Skip the followup	跳過後續任務
 Using the crates outside of the house, jump up on to the roof and run up behind the chimney	使用屋外的板條箱跳上屋頂，然後跑到煙囪後面
+This will allow you to make	這能讓你製作
+which increase your melee damage by 2	使你的近戰傷害增加 2
 If you don't want to do this, skip this step	如果不願完成，可跳過此步驟
+from her if you can afford it. If not you can buy it later	如果錢不夠，可以今後再來買
+from him until you're down to 1 Silver	從他那裡。直到你的錢剩下 1 銀幣為止
+You need 10	你需要10點
+for a quest in Auberdine later	後續在奧伯丁完成一個任務
+You need 50	你需要50點
+for a quest in Darkshire later.	後續在夜色鎮完成一個任務
 Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by	現在不必特意去刷這個，只需順手擊殺並拾取沿途遇到的所有野豬即可
+on your current weapon	使用
+as you can afford	就買多少
+This is one of three items you need to unlock your	這是解鎖
+for when you get to Stormwind later	所需的三件物品之一，供你後續抵達暴風城時使用
+You must be	你必須處於
 Be careful as he usually pulls with the |cRXP_ENEMY_Kobold Miner	小心，他通常會拉到旁邊的|cRXP_ENEMY_
+buff by typing /kneel in a holy area such as Northshire Abbey or Stormwind Cathedral	增益效果
 Jump on top of a shredder, the floating logs, the crates, or the minecart light inside the cave. Perform a logout skip by then logging out and back in	跳到洞穴內的碎木機、漂浮原木、箱子或礦車燈上，然後登出再登入來執行登出跳過
+Do NOT vendor the	不要出售
+reward. This is an incredibly valuable item all the way through to level 60	這個任務獎勵是一件非常有價值的道具，一直到 60 級都很有用
+type /kneel, then have the other priest type /pray on you whilst you're kneeling for you to gain their	輸入 /kneel，然後讓另一位牧師在你跪下時對你輸入 /pray，即可獲得他們的
+buffs which you can use later	增益效果，你可以在之後使用
+in order to acquire	以儘快獲得
+soon	儘快
+for when you get to Stormwind at level 10	所需的三個物品之一，在你10級到達暴風城時使用
 Don't go out of your way to farm this now. Simply kill and loot all the wolves you're passing by	現在不必特意去刷這個，只需順手擊殺並拾取沿途遇到的所有狼即可
+on the |cRXP_FRIENDLY_Wounded Adventurer	在|cRXP_FRIENDLY_受傷的冒險者
+Talk to the |cRXP_FRIENDLY_Wounded Adventurer	對|cRXP_FRIENDLY_受傷的冒險者
+on him to be given the	後與他對話，即可獲得
 Try to talk to |cRXP_FRIENDLY_Guard Thomas	試圖與 |cRXP_FRIENDLY_衛兵托馬斯
 Make sure to deal 51%+ damage to get credit	確保對他造成 51% 以上的傷害，以獲得擊殺判定
 Prioritize killing any |cRXP_ENEMY_Young Forest Bears	優先擊殺任何看到的|cRXP_ENEMY_
+Run on top of |cRXP_PICK_Rolf's corpse	站到|cRXP_PICK_羅爾夫的屍體
+and then immediately click	並立刻點擊
 Run away and reset the |cRXP_ENEMY_Murlocs	完成任務後跑開，重置 |cRXP_ENEMY_魚人
+Be careful as |cRXP_ENEMY_Murloc Foragers	小心，|cRXP_ENEMY_魚人強盜
+which heals themselves for 61-68 health	，為自己回覆 61-68 點生命值
+Pull the 2	將小屋前的 2 個
+in front of the huts, move away and nuke one of them down fast. Use	，拉開距離後快速集火秒掉一隻。必要時使用
+and your Heals as required. This is a good opportunity to use	和治療技能。這裡很適合用
+Remember during	記住，在
+you are unable to attack	期間你無法攻擊
+then get full mana. Pull the 2 |cRXP_ENEMY_Murlocs	然後恢復滿法力。拉開小屋前的 2 個 |cRXP_ENEMY_魚人
+in front of the huts, move away and	引到你面前，拉開距離，並使用
+one whilst killing the other. Kill the	控制其中一個，同時擊殺另一個。之後再擊殺被
+one after	的那個
+Pool 100 Rage. Pull the 2	積攢 100 點怒氣。將小屋前的 2 個
+in front of the huts, move away and keep	拉到你面前，拉開距離，對其中一個持續使用
+on one whilst killing the other. Also use	，同時擊殺另一個。在你擊殺的目標上使用
+on the one you're killing. Run away and reset the one being kited with	。擊殺一個後，遠離並用
+after you've killed one	重置被風箏的那個
+in front of the huts, move away and focus killing one of them. Use	引到你面前，拉開距離，集中擊殺其中一個。當兩者同時攻擊你時，使用
+once they're both attacking you. This is a good opportunity to use	。這是使用
+in front of the huts, move away and cast	，遠離後持續對其中一個施放
+on one of them constantly, and try to keep DoTs on both	，並儘量在兩者身上保持 DoT 效果
 Use the |T134939:0|t[|cRXP_LOOT_Westfall Deed	使用 |T134939:0|t[|cRXP_LOOT_西部荒野地契
 will aggro with both of her	會與她的
+will also cast	還會施放
+which deals heavy damage	，造成高額傷害
 Pool 100 Rage before you engage	在與
 Be sure |T136205:0|t[Evasion] |cRXP_WARN_is ready. If you're struggling, you can use the Fence with Throwing Weapons to abuse pathing and buy time	確保 |T136205:0|t[閃避] |cRXP_WARN_已準備就緒。如果你覺得吃力，可以利用圍欄並使用投擲武器卡路徑來拖延時間
 Be ready to use a	準備好使用
 Note: This can also come from any other |cRXP_ENEMY_Defias	注意：此物品也可從艾爾文森林的其他|cRXP_ENEMY_迪菲亞
+Use any of the	使用任意
+to combine them into the	將其組合成
+at the arrow location. This will cause a |cRXP_PICK_Buried Treasure	。這會觸發一個|cRXP_PICK_埋藏的寶藏
 BE CAREFUL: Stick to the main road and avoid any close mobs en-route	小心：沿著主路走，避開沿途的近距離怪物
+We choose the	我們選擇的獎勵是
+as the reward. It deals decent damage, and can be used for "Split pulling" which is incredibly useful	它能造成不錯的傷害，還可以用於"仇恨分離"，非常實用
 Click here for video reference on "Split pulling". It is a short video and invaluable to learn	點擊此處查看"仇恨分離"技巧的視頻參考。這是一個簡短卻非常有價值的教學視頻
 Use the |T133739:0|t[|cRXP_LOOT_The Tome of Divinity	使用 |T133739:0|t[|cRXP_LOOT_聖潔之書
 You'll receive 16s 50c from turnins until then	在此之前每次交任務可獲得16銀50銅
 You'll receive 18s 25c from turnins until then	在此之前，每次交任務你將獲得18銀25銅
+. Do not train other spells to save your money for later	。不要學習其他技能，把金幣留到後面使用
 Do not train as you need to save your money for later	不要學技能，因為你需要為後續存錢
 Use the |T134939:0|t[|cRXP_LOOT_Gold Pickup Schedule	使用|T134939:0|t[|cRXP_LOOT_採金日程表
 a rare spawn, does have a 100% drop chance	為稀有刷新怪，但掉落率為 100%
 can spawn in multiple locations	可能會在多個位置刷新
+on |cRXP_ENEMY_Hogger	施放 |cRXP_ENEMY_|T136183:0|t[恐懼]
 Kite him back to the guard tower if required ensuring you've done at least 50% damage to him	如有必要，將他風箏回哨塔，確保你已對其造成至少50%傷害
 Do not accept the other quests	暫時不要接受其他任務
+from her. They are very cheap level 5 food	。這是非常便宜的5級食物
+There is a very high chance that the	由於你等級不足，
+will fail because your are underleved. If it does, skip this step and fly to Stormwind. You will complete it in Loch Modan shortly	極有可能失敗。若失敗，跳過此步驟，飛往暴風城。稍後在洛克莫丹即可完成
+DO NOT aggro THE |cRXP_ENEMY_Defias Scout	不要引怪|cRXP_ENEMY_迪菲亞斯考特
+AND DESPAWN FOR 3-5 MINUTES. ENSURE TO GO IN	並消失3-5分鐘。務必提前進入
+EARLY!	狀態！
 The |cRXP_ENEMY_Defias Scout	|cRXP_ENEMY_迪菲亞斯斥候
-Use the	使用
 Alternatively, check the Auction House for something better or cheaper	或者你也可以稍後去拍賣行看看是否有更好或更便宜的替代品
 Make sure you save 6s for training later	務必保留 6 銀幣，用於之後的訓練
 Note: This can be quite difficult to solo at this level. Look for some help or you'll complete it soon at level 12	注意：這個等級單刷難度較大，建議找人幫忙，或者等你升到12級再來完成
+Choose the	選擇
+Grind en-route. Try to level your	沿途刷怪升級。嘗試提升你的
+skill	技能等級
 Focus on killing |cRXP_ENEMY_Surena Caledon	集中火力快速擊殺 |cRXP_ENEMY_蘇倫娜·凱爾東
+on |cRXP_ENEMY_Morgan the Collector	施放 |cRXP_ENEMY_|T136183:0|t[恐懼]
+by using	——通過
 STICK TO THE MAIN ROAD AND AVOID ANY CLOSE MOBS EN-ROUTE	沿主路行進，避開沿途的近距離怪物
 Travel to the bottom of The Slaughtered Lamb	前往屠宰場的最底層
 Head upstairs into the house	上樓進入房屋
 Doing this will spawn two level 10 |cRXP_ENEMY_Cut-throat Muggers	這樣做會刷新兩個等級10的|cRXP_ENEMY_兇殘盜賊
+You'll train	你之後會學習
 On the Tram when it arrives:	地鐵到站時：
+for a quest in Duskwood later	，以便之後在暮色森林完成一個任務
 Take the Deeprun Tram to the Ironforge side	乘坐礦道地鐵前往鐵爐堡方向
+while waiting for the Tram to Ironforge if needed	技能
+to be 80 for a quest at level 24	提升至 80，以完成 24 級的一個任務
+on |cRXP_ENEMY_Deeprun Rats	使用 |cRXP_ENEMY_|T133942:0|t[捕鼠者長笛]
+Be careful as he casts	小心，他會施放
+(stuns you for 2 seconds)	（擊暈你2秒）
+Remember to pre-cast	記得預讀
+on him	對他
+Kite him upstairs to the balcony, then drop down outside the inn and use	將他風箏到樓上的陽臺，然後從旅店外跳下，如果有/需要的話使用
 After defeating |cRXP_ENEMY_Bruart	擊敗|cRXP_ENEMY_布魯阿爾特
 NOTE: This can be difficult to solo. Look for some help, or you will be told to complete it again later in the guide	注意：此任務可能難以獨自完成。請尋求幫助，否則後續指南中會要求你重新完成
+onto your action bars	放到你的動作條上
 Ensure you save 20s 70c for later	確保你保留20銀70銅以備後用
 Jump on top of the Candles on the table. Perform a Logout Skip by logging out and back in	跳到桌上的蠟燭上，通過登出再登入執行登出跳過
 Jump on top of either shoulder of the throne, then perform a Logout Skip by logging out and back in	跳到王座任意一側肩部的頂部，然後通過登出再登錄執行返回角色選擇跳過
 Jump on top of either pillar above |cRXP_FRIENDLY_Toldren Deepiron	跳到|cRXP_FRIENDLY_託德雷·鐵礦
+and/or	或
+to level your	，以便稍後提升你的
+with later	技能
+for a quest in Darkshire later	後續在夜色鎮完成一個任務
 If you don't want to or can't do this, skip this step	如果你不想這樣做，或者無法完成，可以跳過此步驟
+Buy the following items for a faster turn in at Loch Modan shortly and to level your	購買以下物品，以便稍後在洛克莫丹快速交任務並提升你的
+skill with:	技能：
 Buy the following items for a faster turn in at Loch Modan shortly:	購買以下物品，以便在洛克莫丹更快交任務：
 Jump onto the very top of the |cRXP_PICK_Mailbox	跳到|cRXP_PICK_郵箱
 Kite him to the guard south of the ranch. Make sure you do 51%+ damage to him	風箏他到農場南邊的守衛處。確保對他造成 51% 以上的傷害
 Watch the video below before you attempt to kill |cRXP_ENEMY_Vagash	請先看以下的短視頻，然後再擊殺 |cRXP_ENEMY_瓦加什
+in your offhand	裝備在副手
+This is used in conjunction with	該物品用於
+to increase your weapon damage	用來提高你的武器傷害
 Do not accept Stormpike's Order yet	先別接受卡爾·雷矛的訂單
 patrols the road through Thelsamar	會沿著通往塞爾薩瑪的道路巡邏
 Don't go out of your way for this as you will likely skip this quest	不必特意去做這個任務，因為你很可能會跳過它
 The |cRXP_PICK_Miners' League Crates	|cRXP_PICK_礦工聯盟的儲物箱
 You will be able to do this quest at a higher level if you wish to skip it for now	若想暫時跳過此任務，可等到等級更高時再來完成
+OR the	或
 If you can't afford this, then grind money from the nearby |cRXP_ENEMY_Tunnel Rats	如果買不起，就去附近的|cRXP_ENEMY_坑道鼠
 Do this quickly as another player may purchase it before you do	動作要快，否則其他玩家可能會在你之前買下它
 If you don't wish to do this, skip this step	如果你不想這樣做，請跳過此步驟
+Ensure you have 10	確保你身上有10個
+for your upcoming Paladin class quest	用於後續的聖騎士職業任務
 Vendor and repair if needed	如果需要，出售物品並修理裝備
+This is used to make	這個是用來
+on Boats or Trams to level your	|T135805:0|t[烹飪用火]，以便在不浪費時間的情況下提升你的
+skill without losing time	技能
 During combat it'll hit you, turning the |cRXP_LOOT_Skull-Shaped Geode	戰鬥中擊中你後，會將|cRXP_LOOT_頭骨形晶簇
+from her or check the Auction House for a	從她那裡 或者查看拍賣行購買
+if you can afford them. If not you can buy them later	如果買得起的話。如果不行，可以之後再買
 Equip them both once you're level 14	當你達到14級時裝備它們
 Buy the following items for faster turn ins at Westfall and Darkshore shortly:	購買以下物品，以便在西部荒野和黑海岸更快交任務：
+if it costs less than 33s 40c	，如果價格低於 33 銀 40 銅
 Buy the following items for faster turn ins in Darkshore shortly:	購買以下物品，以便稍後在黑海岸更快交任務
 Jump onto the top of the weapon stand. Perform a Logout Skip by logging out and back in	跳躍到武器架頂部。通過登出和重新登入執行返回角色選擇跳過
 walk onto the top of the bed, then jump onto the top of the bookshelf. Perform a Logout Skip by logging out and back in	走到床頂，然後跳到書架頂。通過下線並重新上線來執行下線跳過操作
@@ -28687,25 +29395,44 @@ Watch the video guide for a reference on how to do the skip first!	首先觀看�
 Do the Deathless Dun Morogh -> Wetlands skip	走無傷翻山路線，從丹莫羅翻山前往溼地
 Avoid the |cRXP_ENEMY_Wetlands Crocolisks	穿越水域時，避開|cRXP_ENEMY_溼地鱷魚
 Click here for a video guide	點擊此處查看視頻指南
+NOTE: You're doing the slower deathless skip as you have the	注意：你正在執行較慢的無死亡跳過，因為你擁有
+world buff	世界增益效果
 Do the Dun Morogh -> Wetlands deathskip. Follow the arrow closely	進行 丹莫羅 -> 溼地 死亡跳躍。細跟箭頭指示
 Do NOT jump off any heights yet	暫時不要從任何高地跳下
 Climb the mountain, then walk down past the jagged pattern until your subzone changes to The Great Sea	爬上這座山，然後沿著鋸齒狀圖案往下走，直到你的子區域變為無盡之海
 Jump off the mountain toward the north or north-west	面朝北方或西北方，跳下山坡
+Unequip your	卸下你的
+, and	和
+so you can vendor them for 4 copper	你即可出售它們並獲得 4 枚銅幣
+so you can vendor them for 3 copper	你即可出售它們並獲得3枚銅幣
 Grind extra |cRXP_ENEMY_Ragged Young Wolves	如果你錢不夠的話，額外刷 |cRXP_ENEMY_蓬毛幼狼
 Make sure you save 10c for later	請保留 10 銅幣，後續要用
+Buy 600	從他那裡
+Target the |cRXP_FRIENDLY_Altar of the Light	對內部的|cRXP_FRIENDLY_聖光祭壇
 If this doesn't work, type /kneel with the |cRXP_FRIENDLY_Altar of the Light	如果這不起作用，在選中|cRXP_FRIENDLY_聖光祭壇
 Try to avoid	儘量避開
 This will start a 5 minute timer for the quest. Do NOT go AFK or log out for the next 5 minutes	這將為該任務開始一個 5 分鐘倒計時。在接下來的 5 分鐘內請不要離開（AFK）或退出遊戲
 You're on a timer. Do NOT go AFK or log out	你正在倒計時中，請勿離開或下線
+You have 5 minutes to return to Anvilmar before	你有5分鐘時間返回安威瑪爾，在
+expires	失效之前
+if you have a pair or you loot a pair	如果你有或拾取到一對
 If you fail the quest don't worry as you can get it again later	無需擔心任務失敗，你可以重試
 If you failed the quest, skip this step	如果任務失敗，請跳過此步驟
+as you'll need them for a class quest soon	你很快會在職業任務中用到它們
+you get for Stocking Jetsteam and then for leveling your	你稍後會在升級
 Make sure your subzone is NOT Coldridge Pass	請確保你的區域不是寒脊山小徑
 Get onto the roof of the Kharanos Inn, then jump on top of the massive keg. Follow the arrow	爬上卡拉諾斯旅店的屋頂，然後跳到大酒桶頂部。跟隨箭頭方向
 Don't kill any |cRXP_ENEMY_Young Black Bears	在途中請勿擊殺任何 |cRXP_ENEMY_黑熊幼崽
+from |cRXP_FRIENDLY_Loslor Rudge	從 |cRXP_FRIENDLY_羅斯洛·魯治
 If you can't afford it, skip this step	如果錢不夠，可以跳過此步驟
 If you don't have enough money, farm mobs around Kharanos. You'll need this spell soon	如果你錢不夠，就在卡拉諾斯周圍刷怪。你很快就要用到這個法術了
+Remember to keep an eye out for	記得留意
+which yield	它可產出
+so you can craft	並讓你製造出
 Wait until |cRXP_ENEMY_Old Icebeard	等|cRXP_ENEMY_冰須
 Even though |cRXP_ENEMY_Fyodi	儘管|cRXP_ENEMY_菲歐迪
+(Self Instant: Increases movespeed for 3 seconds, dealing 35-80 melee damage on hit. Only castable at range)	（自身瞬發：提高移動速度3秒，命中後造成35-80點近戰傷害。僅可在遠程距離施放）
+NOTE: The	注意：
 Climb the mountain, then walk down past the jagged pattern until your subzone changes to the Wetlands	登山，然後沿著鋸齒形狀地形下走，直到區域切換成溼地
 Drop down into the small dead-end room of the cave if there is only one |cRXP_ENEMY_Frostmane Shadowcaster	如果洞穴盡頭的死路小房間裡只有一隻|cRXP_ENEMY_霜鬃暗法師
 Be careful as |cRXP_ENEMY_Great Father Arctikus	注意|cRXP_ENEMY_霜鬃長老阿克提卡斯
@@ -28715,7 +29442,10 @@ Drop down into the small dead-end room of the cave	跳入洞穴裡的小死衚�
 Don't worry about dying to do this as you're about to deathskip back to Kharanos	不必擔心死亡，你即將通過死亡回到卡拉諾斯
 Walk onto the edge of the metal floor on top of the waypoint arrow	走到金屬地板的邊緣，站在箭頭所在的位置上
 Position your character until it looks like they're floating, then perform a Logout Skip by logging out and back in	慢慢調整角色位置（可以切換為走動），直到你看起來像在漂浮。然後登出並重新登錄，以執行一次小退出洞
+from him if needed	和
 After turning in the three items, you will receive the	上交三件物品後，你將獲得
+under the small bridge. This will cause a |cRXP_PICK_Buried Treasure	，這將觸發一個|cRXP_PICK_埋藏的寶物
+too from her if needed	購買一個
 Don't go out of your way to complete this right now. You'll come back to Loch Modan soon	不必特意現在完成這個任務，你很快會回到洛克莫丹
 Do NOT fly anywhere	不要飛到任何地方
 Use the |T133739:0|t|cRXP_LOOT_[The Tome of Divinity]	使用|T133739:0|t|T133739:0|t|cRXP_LOOT_[聖潔之書]
@@ -28723,39 +29453,66 @@ patrols along the outer ring of Ironforge between just past the Stonefire Tavern
 These are needed for learning runes	這些是學習符文所需的材料
 Jump on top of the pillar above |cRXP_FRIENDLY_Bink	跳到|cRXP_FRIENDLY_賓克
 Jump on top of the Gryphon's Head. Perform a Logout Skip by logging out and back in	跳到獅鷲的頭頂。通過下線並重新上線來執行下線跳過操作
+Kite him upstairs to the balcony, then drop down outside the inn cast	將他風箏到樓上的陽臺，然後從旅店外跳下，必要時施放
 NOTE: This can be difficult to solo. You may need to look for help, otherwise you can do this again later in the guide	注意：此任務可能較難獨自完成。你可能需要尋求幫助，否則可以稍後在本指南中再來完成
 Walk on top of the cannon. Perform a Logout Skip by logging out and back in	走到大炮頂部，通過登出再登入執行登出跳過
 Take the Deeprun Tram to the Stormwind side	搭乘礦道地鐵前往暴風城方向
+while waiting for the Tram to Stormwind City if needed	技能等級
 This quest is difficult. Find a group for him if needed. Skip this step if you're unable to find a group or solo him	這個任務有點難。如有需要請組隊完成。如果你找不到隊伍或無法單刷，就跳過這一步
 Be careful of high level mobs en route	小心前進，途中有高等級怪物
 Swim underwater and check the spawn locations. There are 8 locations with 2 spawns up at once	潛入水下並檢查刷新點。共有8個位置，同時最多會刷新2個
 You can talk to her whilst in the lake if you jump up directly below her whilst trying to talk to her	如果你在湖中，嘗試與她對話時直接在她正下方跳起，即可與她交談
 Prioritize training	優先訓練
+on her	對她
+(instantly deals 45 shadow damage. Costs her 75 mana. You should kill her quick enough for her to only cast it 3 times)	（立即造成45點暗影傷害，消耗她75點法力值。你應儘快擊殺她，讓她最多隻能施放3次）
 After defeating |cRXP_ENEMY_Ada Gelhardt	擊敗 |cRXP_ENEMY_艾達·蓋爾哈特
+onto your action bars. It is better than both	放到你的動作條上。它比
+(until you get	都要好（直到你獲得
 The level 5 mobs may turn gray during this quest. Still finish it as you need to complete this quest to unlock the follow up's	任務過程中5級怪物可能會變灰，但仍需完成此任務以解鎖後續任務
 Enter and explore Fargodeep Mine	進入並探察法戈第礦洞
 They are found beneath the trees	它們位於樹下
 Be careful as nearby |cRXP_ENEMY_Murlocs	點擊|cRXP_ENEMY_羅爾夫的屍體
+will cast	會施放
+which heals themselves for 61-68	為自己恢復61-68點生命值
 Skip the turn in for now if you don't have enough [Chunks of Boar Meat]	如果你沒有足夠的[大塊野豬肉]，就暫時跳過交任務
+if you can afford it, or buy something cheaper/better from the Auction House	如果買得起，或者從拍賣行買更便宜/更好的替代品
 If you don't wish to do this or would rather try to buy a cheaper/better weapon from the AH soon instead, skip this step	如果你不想這樣做或想嘗試從拍賣行快速購買更便宜/更好的武器，就跳過此步驟
+Be careful as |cRXP_ENEMY_Stonesplinter Scouts	小心 |cRXP_ENEMY_碎石怪斥候
+(Ranged Cast: Deals 14-20 damage)	(遠程攻擊：造成14-20點傷害)
 This is a hyperspawn area. You should not need to move from here	這是一個超級刷怪點，你無需離開這裡
+on |cRXP_FRIENDLY_Narm Faulk	對地上的|cRXP_FRIENDLY_
+from her if you can afford it or something better from the Auction House	如果你買得起，或者從拍賣行買更好的裝備
+from him if you can afford it or buy something better from the Auction House	如果你買得起，或者從拍賣行買更好的裝備
 Jump onto the very top of the clothes rack, then perform a Logout Skip by logging out and back in	跳到衣架最頂端，然後通過登出再登入執行登出跳過
+. Skip this step if you can't afford it	. 如果你負擔不起，可跳過此步驟
 Drop down to this location to explore Frostmane Hold. If there are mobs below, clear around normally and do NOT drop down	跳下至此處探索霜鬃巨魔要塞。若下方有怪物，正常清理周圍區域，切勿直接跳下
 can spawn throughout Loch Modan. Check your World Map for their locations	會刷新在洛克莫丹各處。查看世界地圖瞭解它們的位置
 Enter the Deeprun Tram	進入礦道地鐵
+if needed while waiting for the Tram	技能
 is on the center platform	位於中央平臺上
 Do a logout skip inside the Tram. Click here for video reference	在地鐵內執行登出跳過。點擊此處查看視頻參考
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Neal Allen	這是限量供應物品。如果 |cRXP_FRIENDLY_尼爾·奧雷
+that are available	有庫存的話
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Samor Festivus	這是限量供應物品，如果 |cRXP_FRIENDLY_薩莫爾·菲斯蒂沃斯
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Dewin Shimmerdawn	這是限量供應物品。如果 |cRXP_FRIENDLY_德溫·晨光
+Buy food/water if needed	如有需要，購買食物/水
 is very cheap	非常便宜
 You can usually find them near Farm Fences or Buildings	你通常可以在農場的圍欄或建築物附近找到它們
 work on the other quest objectives as you move there	途中完成其他任務目標
 You can loot |cRXP_PICK_Furlbrow's Wardrobe	如果你調整到正確的視角，你可以從外面拾取 |cRXP_PICK_法布隆的櫃子
 Be aware of |cRXP_ENEMY_Benny Blanco	小心 |cRXP_ENEMY_本尼·布蘭科
 Travel to the coast, kill Gnolls on the way	前往海岸，如果需要，沿途擊殺豺狼人
+Vendor trash	出售垃圾物品
+Do NOT sell	不要出售
 It is a dynamic respawn area meaning if you kill enough mobs they will keep respawning	這是一個動態刷新區域，意味著如果你擊殺的怪物足夠多，它們就會不斷快速刷新
+from her or something better from the Auction House and equip it your off-hand	或者從拍賣行購買更好的裝備，然後裝備到你的副手
+from him. Sell all your other level 5 or below food	。出售你的所有5級或以下的食物
 Send your pet to attack a |cRXP_ENEMY_Thistle Bear	讓你的寵物去攻擊一隻 |cRXP_ENEMY_薊熊
+on a |cRXP_ENEMY_Thistle Bear	施放|cRXP_ENEMY_ |T132164:0|t[馴服野獸]
+Be careful as they	小心它們會在低於30% 生命值時
+to 15 to be able to herb	提升至15點，以便稍後能為重要的職業任務採集
+.It can be used from any range as long as you're targeting the bear	。只要你的目標是熊，就可以在任何距離使用
+from him until your Quiver/Ammo Pouch is full	直到你的箭袋/彈藥滿為止
 Check "Enable Interact Key" and bind the "Interact with Target" option to a key	勾選 "啟用交互鍵" 並將 "與目標互動" 綁定到一個按鍵
 ==BE AWARE OF YOUR BREATH METER==	==注意你的呼吸條==
 Swim underwater to the outside of the back of the boat	潛入水下，游到船隻後方的外側
@@ -28767,21 +29524,49 @@ Avoid killing |cRXP_ENEMY_Wild Grells	途中儘量避免擊殺 |cRXP_ENEMY_野�
 Avoid killing |cRXP_ENEMY_Deth'ryll Satyrs	暫時避免擊殺 |cRXP_ENEMY_戴瑟雷薩特
 They do not have dynamic respawns. Skip this step if you can't find any	他們沒有動態刷新。如果找不到，請跳過此步驟
 Be aware that they do not have dynamic respawns	請注意它們沒有動態刷新
+to 10 later	提升至 10 級
 Don't go out of your way to farm this now. Just remember to hold onto the eggs and start thinking how many skillups u still need to reach 50 cooking	現在不要特意去刷這個。只需記住把雞蛋留好，並計算一下還需要多少點才能把烹飪升到50級
 Be careful of the two group of 2 |cRXP_ENEMY_Raging Moonkins	注意 |cRXP_ENEMY_神秘的紅色水晶
+from her. Sell all your other level 5 or below water	。出售你所有其他5級或以下的物品
+Buy up to 2000	從他那裡購買最多2000個
+from him. You will need them for a grinding section soon	。你很快會在刷怪階段用到它們
+Be careful as they cast	小心，它們會施放
+if you dont kill them fast enough (Instant Melee: Reduces ALL health regen by 50% for 10 Minutes)	如果你沒有足夠快擊殺它們（瞬發近戰：在 10 分鐘內減少所有生命恢復 50%）
 Be aware that she has a 7-8 minute spawn time and 4 different spawnpoints across Ameth'Aran	請注意她的刷新時間是7-8分鐘，而且在亞米薩蘭有4個不同的刷新點
 If you can't find her and want to try again later at the cost of potentially grinding more mobs soon, skip this step	如果你找不到她，而且也願意稍後可能需要擊殺更多怪物來補經驗，那就跳過這一步
 You may want to group with others nearby if you can't find her. Ask in General Chat (/1) to group with anyone else that is also looking for her	如果你找不到她，可以與附近的玩家組隊。在綜合頻道（/1）詢問是否有其他也在找她的人一起組隊。
+This is a hyperspawn area	這是一個超快刷新區域
+EXTREMELY efficient grinding spot	極度高效的刷怪點
 Completing this grind will allow you to quest through the entirety of Darkshore later without having to struggle with higher level mobs	完成這次的刷怪會讓你稍後在整個黑海岸做任務時無需再與高等級怪物交戰
 move out of melee range when they are casting it	當他們施放時走出近戰距離
 You may need to wait out his RP if someone else just turned in	如果有人剛交了任務，你可能需要等待他完成 RP
+from him until you have	，直到你擁有的
+equal or more than the amount of	數量等於或多於你當前擁有的
+that you currently have	數量
 Travel toward the |cRXP_PICK_Campfire	朝地面上的 |cRXP_PICK_營火
+Continue leveling your	繼續提升你的
+until you run out of	技能，直到你用完
+There is a quest in Duskwood later requiring your	之後在暮色森林有一個任務需要你的
+to be 50 or higher. You can also cook this when you get on the boat soon	達到 50 或更高。你也可以在稍後上船時烹飪這些
 Be careful of the 2 groups of 2 |cRXP_ENEMY_Raging Moonkins	注意 |cRXP_ENEMY_神秘的紅色水晶
+Be careful	注意
+at <30% health	會在生命值低於 30% 時觸發
+Consider skipping some of the level 17	如果獲得不錯的掉落
+if you get decent drops.	暗礁蟹
+at the base of the Cliffspring River	在峭壁之泉河的河底使用
+in the water at the entrance of the Cliffspring River Cave	在峭壁之泉河洞入口處的水中使用
 Stay on the upper section. If there is not a |cRXP_LOOT_Death Cap	待在上層區域。如果上側盡頭沒有 |cRXP_LOOT_毒帽蘑菇
+Be careful as |cRXP_ENEMY_Stormscale Wave Riders	小心 |cRXP_ENEMY_雷鱗御浪者
+(Ranged Instant: Deals damage to nearby enemies and knocks them back) - make sure you're not in a position to get knocked off the upper level of the cave	（遠程瞬發：對附近敵人造成傷害並將其擊退）——確保你站在不會被擊退到洞穴下層的位置
 Jump on top of the rock on the top floor inside the cave. Position your character until it looks like they're floating, then perform a Logout Skip by logging out and back in	跳到洞穴頂層最高的岩石上，調整角色位置直到看起來像是漂浮狀態，然後通過登出重新登入執行返回角色選擇跳過
+as you should try to save a	以便稍後完成你的
+quest later	任務
 It may spawn in different locations underwater	它可能會在水下的不同位置刷新
-Stock up on	補充 |T132382:0|t[鋒利的箭] 庫存
+at the Shrine of Remulos tree	使用
+if you can afford it. If not then buy a	如果你能負擔的話。如果不能，那就購買
+if you dont kill them fast enough (Instant Melee: Reduces all health regeneration by 50% for 10 minutes)	如果你沒有足夠快擊殺它們（瞬發近戰：在 10 分鐘內減少所有生命恢復 50%）
 knocking you down for 2s	會將你擊倒2秒
+and place it on the ground	並將其放置在地面上
 Click the |cRXP_PICK_Scrying Bowl	點擊地上的 |cRXP_PICK_占卜之碗
 Skip this step if she is not there	如果他不在，就跳過這一步
 Escort |cRXP_FRIENDLY_Therylune	護送 |cRXP_FRIENDLY_瑟瑞露尼
@@ -28789,6 +29574,7 @@ You may have to wait for him to respawn or for others to finish the escort	你�
 This quest is VERY difficult. You can skip this step and come back at level 19	這個任務非常困難。你可以線跳過這一步，等19級的時候再回來做。
 Escort |cRXP_FRIENDLY_Prospector Remtravel	護送 |cRXP_FRIENDLY_勘察員雷塔維
 This quest can be VERY difficult. Engage the |cRXP_ENEMY_Murlocs	這個任務可能會非常困難。請與 |cRXP_ENEMY_魚人
+damage, they can also heal with	傷害，他們還會使用
 Finish collecting the |T134187:0|t[Earthroot] via |T136065:0|t[Herbalism] and rarely	來收集齊
 If you give up and can't find enough, skip this step	如果你放棄了並且找不到足夠的，跳過這一步
 Make sure you check if |cRXP_ENEMY_Murkdeep	請務必檢查 |cRXP_ENEMY_莫克迪普
@@ -28798,28 +29584,75 @@ Vendor and restock on Food and Water	從商人處補充食物和水
 Restock on Ammo	補充彈藥
 Looting this will spawn 2 |cRXP_ENEMY_Blackwood Furbolgs	拾取該物品會刷新 2 個 |cRXP_ENEMY_黑木熊怪
 If you see |cRXP_ENEMY_Xabraxxis	如果你看到 |cRXP_ENEMY_薩巴克希斯
+Be careful as the |cRXP_ENEMY_Thistle Cubs	小心 |cRXP_ENEMY_薊熊幼崽
+, a melee instant attack which stuns you for 2 seconds	，一個近戰即時攻擊，會將你眩暈2 秒
+at the |cRXP_PICK_Bonfire	在 |cRXP_PICK_篝火
+ability. You can take 200 damage instantly from their melee hits	技能。它們的近戰攻擊可能會瞬間造成200點傷害
+damage and they can also heal with	傷害，他們還會使用
+You can LoS (Line of Sight) the |cRXP_ENEMY_Greymist Oracles	你可以在沉船周圍卡視角（LoS）來躲避 |cRXP_ENEMY_灰霧智者
+around the sunken ship to avoid taking its damage	傷害
 Be aware of |cRXP_ENEMY_Moonstalker Matriarchs	注意 |cRXP_ENEMY_月夜雌虎
 Start looking for a group for Gyromast's Revenge/	開始為“基爾卡克的報復”尋找隊伍/
 This quest is VERY difficult	這個任務非常困難
+Try to do this quest if you can as it'll save you time later as it rewards	水下呼吸藥劑
+for underwater quests later	能為後續的水下任務節省時間
+on him when he turns hostile then create distance and kite using instant cast spells	在他變成敵對時，然後拉開距離並使用即時施放的咒語來風箏
 If you are unable to kill the |cRXP_ENEMY_The Threshwackonator 4100	如果你無法擊殺|cRXP_ENEMY_ 機械打手4100型
 Swim out in the water	游到水中
+This is for leveling up your	烹飪
+while on the boat soon	技能等級
+If you equip the	如果你裝備了
+, make sure you save your current cloak for later as the	，記得把當前穿的斗篷留好，因為後續交任務時這件
+is lost upon a later turn in	會被收走
+If it's better than your current Cloak	裝備
+while waiting for the boat to Menethil Harbor if needed	等級，如有需要可在等候前往米奈希爾港的船時進行
 If you have a very good weapon in your bags that you can equip soon, skip this step	如果你的揹包裡有很好的武器可以立即裝備，請跳過這一步
+from him (if its up and you can afford it)	向他購買一把
 If there isn't one, don't worry as you'll be going to the AH later	如果沒有，別擔心，因為你稍後會去拍賣行
+If there isn't one, buy a	如果沒有而且你買得起的話，購買一把
 Use the |T133743:0|t[|cRXP_LOOT_Book: The Powers Below	使用 |T133743:0|t[|cRXP_LOOT_書籍：下層的力量
+Buy up to 4	從她那裡購買最多4個
+to be 80+ for a quest later	達到80點以上
+from him (if its up)	買一個
+if you have spare money and a	，可以學習
+equipped or in your bags. It'll save you time later	。這在以後會為你節省時間
+Make sure you train	確保你學習了
+as you'll need them later	，因為你之後會需要它們
 BE VERY CAREFUL with your money management in the coming steps. Only buy essential spells. You will need to have money for vanish soon and 75 silver to obtain a rune after returning to wetlands	在接下來的步驟中，請務必精打細算。只買必要的法術，因為很快就需要花錢學[消失]，而且在回到溼地後還得準備75銀幣用於獲取符文。
+as you'll need it later	，因為之後會用到
 BE VERY CAREFUL with your money management in the coming steps. Only buy one dagger if you don't have the money. You will need to have money for vanish soon and 75 silver to obtain a rune after returning to wetlands	在接下來的步驟中，請務必精打細算。如果錢不夠就只購買一把匕首，因為很快就需要花錢學[消失]，而且在回到溼地後還得準備75銀幣用於獲取符文。
+You MUST do this for your	你必須完成這一步，才能進行之後的
 Stand on the waypoint location. Position your camera and cursor until you can click 3 |cRXP_PICK_Practice Lockboxes	站在路徑點位置。調整你的鏡頭和鼠標位置，使你無需移動即可一次性點擊 3 個|cRXP_PICK_
 Open the |cRXP_PICK_Practice Lockboxes	在奧瑟爾磨坊打開地上的 |cRXP_PICK_練習用保險箱
 gnolls	豺狼人
+You need a |cRXP_LOOT_Small Venom Sac	你需要一個|cRXP_LOOT_小毒囊
+later to remove the	，後面用來解除
+debuff later	的debuff
 Save the |cRXP_LOOT_Gooey Spider Legs	把|cRXP_LOOT_粘糊的蜘蛛腿
+friend you can skip this step and ask them to remove it for you later	朋友，可以直接跳過這步，之後請他們幫你解掉就行
 Press Escape, then go into -> Options -> Controls	按下 Esc，然後進入 → 選項 → 控制
 Additionally, it's recommended you enable Enemy Nameplates (Default Key: V) as it allows you to see enemies behind some of the corners inside the tower	另外，建議啟用敵方姓名板（默認按鍵：V）這樣可以在塔內的一些拐角處看到躲在後面的敵人
 You MUST do this quest your	|T132290:0|t[毒藥]
 The |cRXP_ENEMY_Malformed Defias Drone	|cRXP_ENEMY_醜陋的迪菲亞懶漢
+Be careful as he deals a LOT of damage. If your	小心，他傷害很高。如果你的
+breaks, quickly use	被打破，立刻使用
+and run away	並逃離
+Travel up to 2nd top floor of the tower. Whilst in	前往塔樓的第2層頂樓。在
+and the |cRXP_ENEMY_Defias Tower Sentries	狀態下，並且 |cRXP_ENEMY_迪菲亞哨兵
+Manually	手動
+, then press your "Interact with Target" keybind to open the |cRXP_PICK_Duskwood Chest	，然後按下你的 "與目標互動" 快捷鍵來打開 |cRXP_PICK_暮色森林寶箱
+NOTE: Your	注意：你的
+will temporarily stop working after looting	在拾取
 Be prepared to run if you don't kill the |cRXP_ENEMY_Defias Tower Sentries	如果你在第2層沒有擊殺 |cRXP_ENEMY_迪菲亞哨兵
+in your bags or equipped, you can cast	，你可以施放
+on the |cRXP_ENEMY_Defias Tower Patrollers	對付裡面的 |cRXP_ENEMY_迪菲亞巡塔員
 Be careful as the |cRXP_ENEMY_Malformed Defias Drone	注意，如果你需要跑出塔樓，|cRXP_ENEMY_醜陋的迪菲亞懶漢
 Use the |T134437:0|t[Anti-Venom] in your bags to remove the |T136230:0|t[Touch of Zanzil] debuff	使用你揹包裡的 |T134437:0|t[抗毒藥劑] 來移除 |T136230:0|t[贊吉爾之觸] 的減益效果
 Cast |T136225:0|t[Stoneform] to remove the |T136230:0|t[Touch of Zanzil] debuff	施放 |T136225:0|t[石像形態] 來移除 |T136230:0|t[贊吉爾之觸] 的減益效果
+friend, ask them to remove the	朋友，建議讓他們幫你移除
+for you instead	，而不是自己處理
+Remember to re-equip your main weapon if you switched to a	如果你之前切換成了
+earlier	，記得重新裝備你的主武器
 Remember to keep them applied to both your weapons during combat	記得在戰鬥中始終將毒藥塗在你的兩把武器上
 BE VERY CAREFUL with your money management in the coming steps. Only buy essential spells. You will need 75 silver to obtain a rune after a couple quests in wetlands	在接下來請務必非常小心地管理你的資金。只購買必不可少的技能。在完成溼地的幾個任務後，你將需要75銀幣來獲取一枚符文
 Ghetto hearth from Stockades instead if it's on cooldown	如果爐石正在冷卻中，則去暴風城監獄使用副本爐石返回
@@ -28830,6 +29663,7 @@ If you are unable to do this, make your way back to Auberdine	如果你無法完
 You will now begin to travel to The Deadmines	你現在將開始前往死亡礦井
 Alternatively, you can check the Auction House soon for something better or cheaper	或者你也可以稍後去拍賣行看看是否有更好或更便宜的替代品
 Use the |T133739:0|t[|cRXP_LOOT_Tome of Valor	使用 |T133739:0|t[|cRXP_LOOT_勇氣之書
+from him or check the Auction House for something better/cheaper	，或在拍賣行查找更好或更便宜的
 The |cRXP_ENEMY_Defias Messenger	|cRXP_ENEMY_迪菲亞信使
 He has a 4-5 minute respawn timer	它的刷新時間為4-5分鐘
 You may need to wait for |cRXP_FRIENDLY_The Defias Traitor	如果|cRXP_FRIENDLY_迪菲亞叛徒
@@ -28848,23 +29682,33 @@ CLICK HERE for a reference	點擊此處查看參考視頻
 Stay on the main road to avoid mobs	停留在主幹道上以避免小怪
 Perform a Logout skip by jumping on top of one of the Gryphon's heads, and logging out, then back in	跳到其中一個獅鷲雕像的頭部上方，然後通過下線並重新上線來完成下線跳過
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Gearcutter Cogspinner	這是限量供應物品。如果 |cRXP_FRIENDLY_考格斯賓
-You will need your	|T135966:0|t[急救]
+if needed while waiting for the tram	技能
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Billibub Cogspinner	這是限量供應物品。如果 |cRXP_FRIENDLY_比利巴布·旋輪
 It's important to buy a non-shadow damage wand. You'll have to deal with mobs resistant to shadow damage later	購買一把非暗影傷害的魔杖非常重要。稍後你將不得不面對對暗影傷害有抗性的怪物
+Ensure you train	確保你訓練
+as well as you will need it for your Rogue class quest soon	，因為你很快需要它來完成你的潛行者職業任務
 You will need 10 |T132889:0|t[Linen Cloth]	|T132889:0|t[亞麻布]
+or something better from the Auction House	或從拍賣行購買更好的裝備
 Equip it once you're level 19	當你達到19級時裝備它
 You may complete this after you enter the Dungeon	你可以在進入副本後繼續完成該任務
 Use |T133471:0|t[|cRXP_LOOT_An Unsent Letter	使用 |T133471:0|t[|cRXP_LOOT_未寄出的信
+and equip it at 21	，21級時裝備上
 Buy something from the Auction House if there's something cheaper/better	如果拍賣行有更便宜或更好的裝備就購買它
+if you have enough money. Equip it at 21	在21級時裝備上
+has has limited supply items such as	也有一些限量供應物品，例如
+as well, which you should buy if available	，如果有庫存應當購買
 walks around inside the Inn	在旅館裡走動
 Kite |cRXP_ENEMY_Bellygrub	把|cRXP_ENEMY_貝利格拉布
 This quest is VERY difficult. You can skip this step and come back later	這個任務非常困難。你可以跳過這一步，稍後再回來。
 Jump into the Lake	跳躍入湖中
 It has multiple spawn locations in the Lake	它在湖中有多個刷新點
 Do NOT sell any of these items until you turn the Redridge Goulash quest	在交赤脊山燉肉任務之前不要賣掉這些物品
+you loot as well as you can use them to level	因為你可以用它們將
+to 50 which is required for Duskwood later	提升到50級，這是稍後去暮色森林所必需的
 Be aware this area is a hyperspawn, meaning the |cRXP_ENEMY_Murlocs	小心這個區域刷怪很快，|cRXP_ENEMY_魚人
 Skip this step if you aren't seeing any	如果你沒有看到任何
 Be aware the |cRXP_ENEMY_Blackrock Outrunners	注意 |cRXP_ENEMY_黑石前鋒
+friend you can skip this step and ask them to remove it for you	朋友，這步可以直接跳過，之後請他們幫你解掉就行
 If you're in Goldshire it will be faster to Fly from Stormwind	如果你在閃金鎮，從暴風城飛過去會更快
 If you're at the Tower of Azora simply run to Redridge	如果你在阿祖拉之塔，直接跑去赤脊山
 Skip this step if he is not there. It can take up to 25 minutes for him to respawn	如果他不在那裡就跳過這一步。他最多需要25分鐘才會重新刷新
@@ -28879,21 +29723,30 @@ They look like small brown sacks. They can be hard to see	它們看起來像小�
 Buy food and water if necessary	如果需要，購買食物和水
 Restock on Ammo if necessary	如果需要，補充彈藥
 Their spawn locations are scattered throughout the island	它們的刷新點分佈在整個島嶼各處
+which is a 5 second long cast and will summon 2 Voidwalkers. Stop this cast if you're able to	。如果可以的話，請中斷此施法
 Clear an exit path if needed so you can reset them along with the |cRXP_ENEMY_Succubus	如有需要，清理出一條撤退路線，以便與|cRXP_ENEMY_魅魔
 Don't go out of your way to complete this yet	暫時不要特意繞路去完成這個
 patrols the island with a |cRXP_ENEMY_Wrathtail Myrmidon	怒尾侍從|cRXP_ENEMY_ 和
+you can also use them to split pull	，也可以用它們來分拉
 is a rarespawn that can also drop the |cRXP_LOOT_Ring of Zoram	是一隻稀有刷新怪，如果遇到她，也有可能掉落 |cRXP_LOOT_佐拉姆之戒
 Click here for video reference on "Split pulling"	點擊此處查看"仇恨分離"技巧的視頻參考
 Be careful as the |cRXP_ENEMY_Oracles	小心，|cRXP_ENEMY_先知
 They look like small brown sacks and can be partially buried into the ground. They can be hard to see	它們看起來像小型的棕色袋子，可能會半埋在地面中，因此不太容易發現
+Make sure you have	確保你的
+enabled to see them on the minimap	已啟用，以便在小地圖上看到它們
 Kill Level 1 |cRXP_ENEMY_Kobold Vermin	如果可能的話，擊殺1級 |cRXP_ENEMY_狗頭人歹徒
 This has a 5 second cast time	該操作有 5 秒施法時間
+down to 2 silver	，直到身上只剩2個銀幣
 Perform a Logout Skip inside the cave by jumping on top of a shredder, the floating logs, the crates, or the minecart light inside the cave, then log out and back in	在洞穴內跳上伐木機、浮木、板條箱或礦車燈，執行登出跳過，然後登出再登入
 Alternatively, run back to Goldshire	或者，跑回閃金鎮
 NOTE: Itemrack currently can cause problems after logout skipping where your ingame UI freezes. Make sure to disable the addon or make a /reload macro you can click when/if that happens	注意：Itemrack 當前在登出跳過時可能導致遊戲內界面卡死。請確保禁用該插件，或製作一個 /reload 宏，以便在出現問題時點擊使用
 CLICK HERE to learn how to logout skip	點擊這裡學習如何跳過登出
 Be careful as |cRXP_ENEMY_Murloc Streamrunners	小心，|cRXP_ENEMY_ 魚人士兵
+Be careful as |cRXP_ENEMY_Kobold Geomancers	小心，|cRXP_ENEMY_狗頭人地卜師
+(Ranged Cast: Deals about 30 damage)	（遠程施法：造成約30點傷害）
 You may have to kill one then reset	你可能需要擊殺其中一個然後重置
+(Melee Instant: Deals double damage from behind) and |cRXP_ENEMY_Murloc Foragers	（近戰攻擊，瞬發：從背後造成雙倍傷害）|cRXP_ENEMY_，
+(Self Cast: Heals for about 65 damage)	（自我施法：治療約65點傷害）
 Deal 51%+ damage to |cRXP_ENEMY_Young Forest Bears	對|cRXP_ENEMY_森林熊幼崽
 Remember to kite her using the fence	記得用柵欄風箏她
 Be VERY careful of |cRXP_ENEMY_Harvest Watchers	小心沿路的|cRXP_ENEMY_
@@ -28903,6 +29756,7 @@ Jump on top of the sides of the vault. Logout skip to Dun Morogh	跳上保險庫
 Kite |cRXP_ENEMY_Vagash	將|cRXP_ENEMY_瓦加什
 Remember to get The Tundrid Hills explore xp and pull the |cRXP_ENEMY_Snow Leopard	記得拿凍土嶺的探索經驗，方便的話把|cRXP_ENEMY_雪豹
 Don't go out of your way to kill them	不要特意去擊殺他們
+(Melee Instant: Stuns for 2 seconds)	（瞬發近戰攻擊：昏迷2秒）
 CLICK HERE if you're struggling	遇到困難，請點擊這裡
 Kite the nearby |cRXP_ENEMY_Rockjaw Ambushers	將附近的|cRXP_ENEMY_石顎伏擊者
 MAKE SURE You have a free inventory slot. |cRXP_ENEMY_Mangeclaw	確保你有一個空閒的揹包欄位。如果你不接受下一個任務 |cRXP_ENEMY_癩爪
@@ -28920,15 +29774,27 @@ Be Aware that "Scalding Mornbrew Delivery" has a 5-minute timer	請注意，"熱
 Make sure you have 3 inventory slots for these turnins/accepts	確保你有3個揹包空格用於這些交任務/接任務
 Enter the Cave. Run through the path you cleared (without fighting if possible) toward the Frozen Lake inside	進入洞穴。沿著你清理過的路線跑（儘可能避免戰鬥），前往內部的凍結湖
 Kill the |cRXP_ENEMY_Frostmane Troll Whelp	擊殺你面前的|cRXP_ENEMY_小霜鬃巨魔
+(Range Instant: Deals 10 Frost damage and slows movespeed by 50% for 8 seconds)	（徘徊 瞬發：造成10點冰霜傷害，並使移動速度降低50%，持續8秒）
 Position your character until it looks like they're floating on the edge of the cliff above the Frozen Lake, then logout skip back to Anvilmar	調整角色位置，使其看起來像是漂浮在凍結湖上方的懸崖邊緣，然後使用退出跳過返回安威瑪爾
 Kill ALL |cRXP_ENEMY_Rockjaw Troggs	擊殺所有你看到的|cRXP_ENEMY_石顎穴居怪
 Deal 51%+ damage to nearby |cRXP_ENEMY_Juvenile Snow Leopards	對附近的|cRXP_ENEMY_幼年雪地豹
 (make sure to deal 51%+ damage to get credit)	（確保造成51%以上傷害以獲得擊殺計數）
 Jump up on top of the barrels on the wall behind |cRXP_FRIENDLY_Belm	跳到|cRXP_FRIENDLY_旅店老闆貝爾姆
+(Melee Cast: Deals 6-10 Frost damage) and have increased	（近戰攻擊：造成6-10點冰霜傷害）並且擁有更高的
+Be careful as |cRXP_ENEMY_Crag Boars	小心，因為 |cRXP_ENEMY_峭壁野豬
+Be careful as |cRXP_ENEMY_Large Crag Boars	注意|cRXP_ENEMY_大型石鬃野豬
 Try to accept the quest before the |cRXP_ENEMY_Ice Claw Bear	儘量在|cRXP_ENEMY_冰爪熊
+Buy up to 5 more	從他那裡購買最多5杯
 Focus on the	專注擊殺
+Be careful as |cRXP_ENEMY_Ice Claw Bears	小心，|cRXP_ENEMY_冰爪熊
+(Melee Instant: Deals an additional 4 melee damage), and |cRXP_ENEMY_Elder Crag Boars	瞬發近戰攻擊：（額外造成4點近戰傷害），而 |cRXP_ENEMY_老峭壁野豬
 Perform a Logout Skip inside the cave to teleport back to Kharanos	在洞穴內執行登出跳過，傳送回卡拉諾斯
+Be careful as |cRXP_ENEMY_Snow Tracker Wolves	注意|cRXP_ENEMY_雪蹤狼
+(Aggro range is increased by about 8 yards)	（仇恨範圍增加約8碼）
 Be careful, as he patrols between all the stationary	小心，他會在所有固定的
+(Ranged Cast: Deals 8-15 damage)	（遠程讀條：造成8-15傷害）
+(Ranged Cast: Deals 15-30 Nature damage)	（遠程施法：造成15-30點自然傷害）
+(Self Instant: Increases movespeed for 3 seconds, dealing 25-85 melee damage on hit. Only castable at range)	（自身瞬發：提高移動速度，持續3秒，並在擊中時造成25-85點近戰傷害。僅可在遠程施放）
 If |cRXP_ENEMY_Old Icebeard	如果|cRXP_ENEMY_冰須
 Remember to kite an |cRXP_ENEMY_Ice Claw Bear	如果可能，記住要把 |cRXP_ENEMY_冰爪熊
 Be careful of the patrolling |cRXP_ENEMY_Frostmane Headhunter	小心在裡面巡邏的 |cRXP_ENEMY_霜鬃獵頭者
@@ -28938,6 +29804,7 @@ Get ready to cast	準備使用
 If you don't see the |cRXP_FRIENDLY_Ironforge Mountaineers	如果你沒看到 |cRXP_FRIENDLY_鐵爐堡巡山人
 MAKE SURE You have a 1 free inventory slot for this turnin	確保你有1個空揹包格子用於此任務交付
 Remember you're going to kite |cRXP_ENEMY_Mangeclaw	記住你需要把 |cRXP_ENEMY_癩爪
+(Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range), and |cRXP_ENEMY_Ice Claw Bears	（自身瞬發：提升移動速度3秒，命中時造成40-100點近戰傷害。僅可在遠程施放），而|cRXP_ENEMY_寒冰爪熊
 He can be inside or outside the building	他可能在建築內部或外部
 Jump on top of the Candles on the table. Logout skip to Dun Morogh	跳到桌子上的蠟燭頂部，使用下線跳過法前往丹莫羅
 Eat to full after each fall if you don't feel confident	如果不自信，每次墜落都吃滿食物
@@ -28947,8 +29814,17 @@ Be careful of the |cRXP_ENEMY_Bluegill Raiders	到達海邊時小心西邊的|cR
 Avoid the |cRXP_ENEMY_Young Wetlands Crocolisks	渡海時避開|cRXP_ENEMY_溼地幼年鱷魚
 NOTE: To do this, bind "Interact with Target" under Gameplay -> Controls in the Options menu	注意：要實現此操作，請在選項菜單的“遊戲功能 -> 控制”中綁定“與目標互動”按鍵
 If the Boat has just arrived, skip this step	如果船隻剛剛抵達，跳過此步驟
+as you need/can	按需/按能力購買
+(Instant Melee: Reduces ALL health regen by 50% for 10 Minutes)	（瞬發近戰：使所有生命恢復速度降低50%，持續10分鐘）
 Do not attempt to fight the	不要嘗試與
 Kill |cRXP_ENEMY_Wailing Highbornes	僅在擋路時擊殺|cRXP_ENEMY_哀嚎上層精靈
+He casts	他施放
+(Ranged Cast: Deals 55-70 Shadow damage)	（遠程施法：造成55-70點暗影傷害）
+Be careful as the |cRXP_ENEMY_Vile Sprites	小心，|cRXP_ENEMY_邪惡小精靈
+(Melee Instant: Deals 3 damage every 3 seconds for 15 seconds) and |cRXP_ENEMY_Wild Grells	（近戰瞬發：每3秒造成3點傷害，持續15秒），而|cRXP_ENEMY_狂熱地精
+(Self Instant: Increases attack speed by 20% at <20% health)	（自身瞬發：生命值低於20%時，攻擊速度提高20%）
+(Ranged Cast: Deals 15-25 damage)	（遠程讀條：造成15-25傷害）
+you loot from the |cRXP_ENEMY_Greymist Coastrunners	你從 |cRXP_ENEMY_灰霧灘行者
 Be careful as the nearby |cRXP_ENEMY_Greymist Coastrunners	小心附近的|cRXP_ENEMY_灰霧海岸行者
 Do NOT go out of your way for these	不要特意去追求這些
 ===PAY ATTENTION===	===請特別注意===
@@ -28957,10 +29833,20 @@ If this is your first time doing a Hearthstone Batch, watch the guide for it bel
 Open the "Set Hearthstone" menu, then cast	打開"設置爐石"菜單，然後使用
 Hearthstone BATCH from Auberdine to Ironforge	從奧伯丁到鐵爐堡的爐石批量操作
 CLICK HERE (it is HEAVILY advised you do so). Make sure you've set and tested your Batching Window Size prior to reduce risk of failure	點擊此處（強烈建議你這樣做）。請確保已設置並測試好你的批處理窗口大小，以降低失敗風險
+If you find a |cRXP_ENEMY_Rabid Thistle Bear	如果遇到|cRXP_ENEMY_狂暴薊熊
+then aggro it	再將其引向自己
 Avoid |cRXP_ENEMY_Thistle Bears	沿途（如果可能的話）避開|cRXP_ENEMY_薊皮熊
 Kill the |cRXP_ENEMY_Moonkin Oracle	擊殺洞穴內的|cRXP_ENEMY_月夜梟獸聖者
+(Ranged Cast: Deals 30-45 Nature damage),	（遠程施法：造成30-45點自然傷害），
+(Ranged Instant: Deals 20-30 Nature damage, then 44 Nature damage over 12 seconds), and	（遠程瞬發：立即造成20-30點自然傷害，並在12秒內額外造成44點自然傷害），以及
+(Self Cast: Heals for about 150 damage. Rare, but run if this happens)	（自我施法：治療約150點傷害。較少出現，但如果發生請立即逃跑）
+behind the rocks inside the mouth of the cave	技能
 Remember to kite them to |cRXP_FRIENDLY_Mountaineers	如果需要，記住把它們引導到 |cRXP_FRIENDLY_巡山人
+Be careful as |cRXP_ENEMY_Mountain Boars	注意|cRXP_ENEMY_雕像 - 野豬之王
 They share spawnpoints	它們共享刷新點
+Be careful as the |cRXP_ENEMY_Tunnel Rat Geomancers	小心，|cRXP_ENEMY_鑽地鼠地卜師
+(Self Cast: Gives 10-second fire immunity) and	（自我施法：提供10秒火焰免疫）以及
+Be careful as |cRXP_ENEMY_Tunnel Rat Kobolds	小心，|cRXP_ENEMY_鑽地鼠狗頭人
 They can be inside or outside the building	它們可以在建築物內部或外部
 Do NOT get rid of any of your extra	不要丟棄任何多餘的
 Do NOT go below 45 Silver	不要讓你的錢低於45銀幣
@@ -28969,14 +29855,31 @@ NOTE: There is a small chance of dying using this method. You can also walk to t
 Hearthstone BATCH from Stormwind to Auberdine	暴風城至奧伯丁爐石批量傳送
 Use your "Interact with Target" keybind underwater next to the arrow location	在箭頭位置的水下使用"與目標互動"按鍵
 Remember to pull the |cRXP_ENEMY_Raging Moonkins	記得拉上拴在一起的|cRXP_ENEMY_狂暴月爪梟獸
+Be careful as |cRXP_ENEMY_Blackwood Pathfinders	小心|cRXP_ENEMY_黑木探路者
+(Charges 2 extra attacks every 10 seconds), and |cRXP_ENEMY_Blackwood Windtalkers	（每10秒額外增加2次攻擊衝鋒），以及|cRXP_ENEMY_黑木風語者
+(melee-range aoe stun)	（近戰範圍AOE眩暈）
+, loot the |cRXP_LOOT_Blackwood Grain Sample	，拾取|cRXP_LOOT_黑木穀物
+Be careful as |cRXP_ENEMY_Den Mother	小心|cRXP_ENEMY_雌薊熊
+(2 second stun)	（2秒眩暈）
 Split Pull |cRXP_ENEMY_Den Mother	將|cRXP_ENEMY_雌薊熊
+, loot the |cRXP_LOOT_Blackwood Nut Sample	，拾取|cRXP_LOOT_黑木堅果
 Perform a Logout Skip inside the cave	在洞穴內執行返回角色選擇跳躍技巧
 Do NOT go below 30 Silver	不要讓你的錢低於 30銀幣
 Hearthstone BATCH from Auberdine to Stormwind City	從奧伯丁爐石回暴風城
+Remember to	銘記
+AoE now	現在進行AOE
+Be careful as the |cRXP_ENEMY_Defias Highwaymen	小心|cRXP_ENEMY_迪菲亞路霸
+(deals double damage from behind)	（從背後造成雙倍傷害）
+Be careful as the |cRXP_ENEMY_Defias Trappers	小心|cRXP_ENEMY_迪菲亞捕獸者
+(deals double damage from behind) and	（從背後造成雙倍傷害）和
+(Immobilizes for 9 seconds)	（定身9秒）
 Skip this step if you're not at least 10/15 on both |cRXP_ENEMY_Defias Trappers	如果你在|cRXP_ENEMY_迪菲亞捕獸者
 Be careful as |cRXP_ENEMY_Defias Footpads	小心|cRXP_ENEMY_迪菲亞竊賊
 Skip this step if you've finished the objective of The People's Militia	如果已完成 西部荒野人民軍 任務，可跳過此步驟
+NOTE: You need 12 stacks of each cloth (	注意：每種布料需要準備12組（
+) to do the cloth turnins later. You'll get these naturally as you level	），用於後續的布料捐獻任務。這些布料在升級過程中會自然獲得
 If |cRXP_FRIENDLY_Kerlonian	如果 |cRXP_FRIENDLY_克羅尼亞
+on |cRXP_FRIENDLY_Kerlonian	在|cRXP_FRIENDLY_喚醒克羅尼亞
 These both have a 5 second cast time	這兩者都有5秒的施法時間
 If |cRXP_FRIENDLY_Therylune	如果 |cRXP_FRIENDLY_瑟瑞露尼
 Make sure |cRXP_FRIENDLY_Therylune	確保 |cRXP_FRIENDLY_瑟瑞露尼
@@ -28984,88 +29887,223 @@ Loot it at the Neck	在頸部拾取它
 The Turtle Shell has LoS	龜殼具有視野阻擋效果
 If you're lucky, |cRXP_ENEMY_Murkdeep	如果運氣好的話，|cRXP_ENEMY_莫克迪普
 Do NOT train Blizzard yet	暫時不要訓練暴風雪
+, and a	，以及一個
 DON'T go below 18s 31c	不要讓你的錢低於18銀31銅
+Buy two	購買2把
 DON'T go below 26s 31c	不要讓你的錢低於 26銀31銅
 DON'T go below 11s 38c	不要讓你的錢低於11銀38銅
 DON'T go below 19s 38c	不要讓你的錢低於19銀38銅
+from him (if they're up, and if needed)	（如果有貨且需要的話）
 You'll need this for later	之後你會用到它
 Remember to deadzone the	記住利用卡8碼盲區來對付
+Be careful as |cRXP_ENEMY_Blackrock Outrunners	小心，|cRXP_ENEMY_黑石騎兵
+, |cRXP_ENEMY_Dire Condors	，|cRXP_ENEMY_兇猛禿鷲
 Kite her toward the fence north of |cRXP_FRIENDLY_Lamar	將她風箏到|cRXP_FRIENDLY_扎拉瑪
 Travel to	前往
+are elite. Group up if needed	都是精英怪。如有需要請組隊
+If your group does not have a Rogue you may need to kill	如果你的隊伍中沒有盜賊，你可能需要擊殺
+to open the doors	以打開牢門
+The quest chain will stop here until you find	直到你在黑石深淵裡找到
+at BRD	該任務鏈將在此中斷
+to start the quest	來開始任務
 It is important you do this before killing bosses |cRXP_ENEMY_General Angerforge	請務必在擊殺首領 |cRXP_ENEMY_安格弗將軍
 If you still have not found this by now clear around the Detention Block until it drops	如果你到現在還沒有找到它，就在禁閉室附近清理怪物，直到它掉落為止
 ENSURE ALL PARTY MEMBERS HAVE AUTO ACCEPT OFF FOR THIS STEP! RestedXP HAS AUTO ACCEPT OFF FOR THIS STEP	確保所有隊友在這一步都關閉了自動接取任務！RestedXP已在這一步默認關閉自動接取
 Accepting this quest will begin the Jail Break escort. Ensure you have cleared all of the Detention Block area for an easier time escorting	接受任務之後會開啟衝破牢籠的護送任務。請確保你已清理乾淨監獄區域的所有怪物，以便更輕鬆地完成護送
 IF YOU ARE IN A PARTY ENSURE NO ONE AUTO ACCEPTS The Great Masquerade. AUTO ACCEPT HAS BEEN TURNED OFF FOR THIS STEP	如果你在隊伍中，請確保沒人自動接受了潛藏者任務。為此，插件已暫時關閉了自動接取任務功能
+If you have	如果你有
+, you can use them to gain	，你可以使用它們來獲得
+to make the jump easier	效果，使跳躍變得更容易
+Be careful of the blue circle in front of |cRXP_FRIENDLY_Haleh	小心|cRXP_FRIENDLY_ 哈爾琳
+Be careful! DO NOT step on the blue circle in front of |cRXP_FRIENDLY_Haleh	小心！千萬不要踩到 |cRXP_FRIENDLY_哈爾琳
+At the feet of	在
+In an empty corner next to	在
+Near	在
+Next to |cRXP_ENEMY_Urok Doomhowl's	在 |cRXP_ENEMY_烏洛克
+patrols North to South through |cFFfa9602Desolace	淒涼之地|cFFfa9602
+He despawns once he reaches The Twin Colossals in |cFFfa9602Feralas	菲拉斯|cFFfa9602的雙塔山就會消失。經過5分鐘的倒計時後，他會在
+Only the |cRXP_ENEMY_Dragonkin	只有黑石塔上層中的 |cRXP_ENEMY_龍類
+Be careful! Make sure you use the	當心！確保你使用
+BEFORE you approach |cRXP_ENEMY_Emberstrife	在接近|cRXP_ENEMY_埃博斯塔夫
+to disguise yourself	來偽裝自己
+Their locations are marked on the map. It is recommended to do this with at least 5 players	他們的位置標記在地圖上。建議至少與5名玩家一起進行此任務
+Be careful of his	小心他的
+ability (AOE spray in front of him)	技能（它面前的AOE噴吐）
+The fastest way to get here is by doing the 'Lava skip'. This starts from the platform of	最快到達這裡的方法是從岩漿裡游過去。這需要從
+This is a strong level 55 elite. Do this with a group for safety	這是一個強大的55級精英。為了安全起見，找個隊伍一起做
+He is located in the hallway to the right of the Blackrock Spire instance portal	他位於黑石塔副本傳送門右邊的走廊中
+As you enter Hordemar City at the start of the dungeon, he will be located on a platform to your left	在你剛進入副本的霍德瑪爾城時，他會位於你左側的一個平臺上
+have a ~30% drop chance. You will most likely have to complete multiple LBRS runs	的掉落幾率約為30%。你很可能需要打多次黑石塔下層
+Open	打開
+to loot	來拾取
+You will need a group of at least 3 players to complete this next section	你需要一個至少有3名玩家的隊伍才能完成接下來的部分
+You will need a group of at least 3 players to complete this next section, including a tank and healer for safety!	你需要至少3個玩家的隊伍來完成下一階段，包括一個坦克和一個治療者以確保安全！
+on the ground before pulling	未淬火的晉升印章
+Attack	攻擊
+Once he is below 10% health, use the	當他的血量低於10%時，使用
+to gain control of	來控制
+to forge the	來鍛造你放在地上的
+Go to the Auction House in any Major city and buy 2	前往任何主城的拍賣行併購買2個
+patrols through all of Ironforge	在整個鐵爐堡巡邏
+This quest can also be accepted in	此任務也可在
+next to the Tower entrance. You can do this without aggroing the Elite |cRXP_ENEMY_Skeletal Warlord	。你可以在不引到裡面精英|cRXP_ENEMY_ 骷髏軍官
+Turning in this quest requires you to pay 15 Gold	交任務需要支付15金錢
+If you did not buy them earlier, go to the Auction House in any Major city and buy 2	如果你之前沒有購買它們，前往任何主城的拍賣行併購買2個
+at the pool of lava to create the	來製造
+is a strong elite. It is recommended to kill him in a group of at least 3 players	是一個強大的精英怪。建議至少3名玩家組隊擊殺他
+Use an	如果你有的話，對他使用
+is a strong elite and is surrunded by many mobs, clear them carefully. It is recommended to kill him in a group of at least 4 players	是一個強力的精英，並且周圍有許多怪物，請小心清理它們。建議組成一個至少有4名玩家的隊伍來擊殺他
+This quest can be also be accepted in	此任務也可在
+These mobs are relatively difficult and can chain-pull each other, so be careful	這些怪物比較難打，而且容易引到周圍的怪，小心點
+You must be a	你必須處於
+to be able to talk to	才能與
+Click the	點擊
+debuff to see him	debuff才能看到他
+He patrols the quarry outside of Lord Incendius' chamber	他在伊森迪奧斯房間外的採石場巡邏
+This is a green |cRXP_FRIENDLY_Imp	這是副本入口處的一隻綠名|cRXP_FRIENDLY_小鬼
+Buy them from the auction house if possible	如果可能的話，從拍賣行購買它們
+You will need them to turn in the quest that attunes you to Naxxramas. Reaching higher reputation thresholds with the Argent Dawn makes it cost less materials and gold!	你需要它們來完成使你認證納克薩瑪斯的任務。提高與銀色黎明的聲望等級會減少所需的材料和金幣數量！
+Grind |cRXP_ENEMY_Undead	在瘟疫之地刷|cRXP_ENEMY_ 亡靈
+equipped for to collect and turn in	來收集並上交
+Your reputation must be Honored to accept this quest	你的聲望必須達到尊敬等級才能接受該任務
+You will also need to pay	你還需要支付
+60 gold	60金幣
+to turn in the quest	來交任務
+Your reputation must be Revered to accept this quest	你的聲望必須達到崇敬等級才能接受該任務
+30 gold	30金幣
+Your reputation must be Exalted to accept this quest	你的聲望必須達到崇拜等級才能接受該任務
 Try to get to level 2 before getting there	儘量在到達那裡之前升到 2 級
 Grind |cRXP_ENEMY_Mottled Boars	刷怪 |cRXP_ENEMY_雜斑野豬
 Save 10 copper to train	保留10銅幣用於學習技能
 Perform a Logout Skip by positioning your character on the edge of the rock until it looks like they're floating, then logging out and back in	進行返回角色選擇跳過操作：將你的角色定位在岩石邊緣使其看起來漂浮，然後登出並重新登入
 Die and respawn at the |cRXP_FRIENDLY_Spirit Healer	在箭頭附近死亡並在|cRXP_FRIENDLY_靈魂治療者
 You can talk to him from outside or on top of the bunker	你可以在外面或在碉堡頂部與他對話
+This will allow you to find	這將使你能夠從礦點中獲得
+from nodes in order to craft	，從而製作
+(+2 Weapon Damage for 30 minutes)	(使武器傷害 +2，持續 30 分鐘)
+Start collecting 3 stacks of	開始收集3組
+as you quest throughout Durotar. This will be used to make your wand later	，這些將用於稍後製作你的魔杖
 Skip this step if you've already bought a wand or can get one cheap from the AH.	如果你已經購買了魔杖或能從拍賣行買到便宜的，就跳過此步。
 He is stealthed!	他處於隱身狀態!
 Grind mobs on the way	途中擊殺怪物升級
 Go upstairs in the keep	前往要塞的樓上
+Talk to |cRXP_FRIENDLY_Ghrawt	與|cRXP_FRIENDLY_ 格勞特
 Save 4 silver for your class spells!	為你的職業法術預留 4 銀幣！
 Save 2 silver for your class spells!	為你的職業法術預留 2 銀幣！
+him	他
 They're usually guarded by a	它們通常由一隻
+Save your	保留你的
+for when he casts	，在他施放 |T136052:0|t[治療波] 時使用
 Jump into the hut	跳進小屋裡
 Now you have to find an Undead Priest with a Loa buff. You have to kneel before him and he has to /pray for you.	現在你需要找到一名帶有洛阿神靈增益效果的亡靈牧師。你必須在他面前跪下，而他需要對你使用/pray。
+Don't kill the	不要殺掉你看到的
+you see. You'll need them later	，你之後還會用到它們
+You will use this to feed your pet later	你之後會用它來餵你的寵物
 Be careful to not fall of the mountain, the path is very narrow. You could die if you fall	注意不要從山上掉下去，路徑非常狹窄，跌落可能會導致死亡
+Be careful. Kill the patrolling	小心。在拉怪之前，先擊殺巡邏的
+and the	和
+Pull him backwards towards the	將他向後拉向你剛剛擊殺的
+you just killed. Otherwise you may bodypull additional Burning Blade mobs	。否則你可能會引到額外的火刃怪
 Don't be afraid to die for the |cRXP_LOOT_Claw	不要害怕為了獲得|cRXP_LOOT_爪
+when he casts	時使用
+You can cast	你可以對
 Kill the imp first	先擊殺小鬼
+if you have it and your	，並在需要時使用你的
 Travel east around the hills to reach the cave. Follow the waypoint arrow	向東繞過山丘到達洞穴，跟隨路標箭頭前進
+and then jump into Thunder Ridge	然後跳入雷霆山脊
 This will start a 45 minute timer for the quest. Do NOT go AFK or log out for the next 5 minutes	這將為該任務開始一個 5 分鐘倒計時。在接下來的 5 分鐘內請不要離開（AFK）或退出遊戲
 Remember to train your pet whenever they get Training Points for	|T132162:0|t[野獸訓練]
 Abandon Need for a Cure. This will remove the timer on the quest but you will still be able to do it	放棄 救命如救火。這將移除該任務的計時限制，但你仍然可以完成它
 Do NOT fly to Orgrimmar!	不要飛往奧格瑞瑪！
+as you loot the mushrooms. They are level 12-14	保持最大距離。他們的等級為 12-14 級
+The follow-up of this quest has the powerful |cRXP_FRIENDLY_Cauldron Stirrer	此任務的後續獎勵是強力的 |cRXP_FRIENDLY_鍋爐攪拌器
+as a reward. You can skip this quest for now if you do not intend to use it	。如果你暫時不打算使用它，可以先跳過此任務
+in the area. They are level 12-14	保持最大距離。他們的等級為 12-14 級
 This starts a 45-minute timed quest	這將開啟一個 45 分鐘的限時任務
 He patrols along the eastern road	他沿著東側道路巡邏
 Do not accept the quest yet	暫時不要接任務
 Do not follow the wolf that spawns	不要跟隨刷新的那隻狼
 He is located in the cave south/west of Thunder Bluff	他位於雷霆崖西南方的洞穴中
+Be careful as |cRXP_ENEMY_Bael'dun Appraisers	小心|cRXP_ENEMY_ 巴爾丹鑑定官
+(Ranged Cast: Heals themselves or a nearby mob below 50% health for about 75 health)	(遠程施法:當自身或附近生命值低於 50% 的單位時，為其恢復約 75 點生命值)
+Kill enemies having dealt damage using	擊殺敵人時，確保至少對其使用過一次
+on them at least once. Do this 10 times to gain the	並造成傷害。重複此操作10次以獲得
 NOTE: You must do this on enemies that can provide experience to gain stacks	注意：你必須在能提供經驗值的敵人身上完成此操作才能獲得層數
 Stay on the upper levels of the cave if possible	如果可能的話，儘量待在洞穴的上層
+Attach the	將
+to your	裝在你的
 Use the |T134085:0|t[|cRXP_LOOT_Eye of Burning Shadow	使用 |T134085:0|t[|cRXP_LOOT_燃影之眼
+to avoid being hit, and	以避免被擊中，然後使用
+to restore health. Use LoS (line of sight) to avoid	以恢復生命值。利用卡視角（LoS）來躲避
+his Shadow Bolts	的暗影箭
+You can run to bodies of water found within the cave to evade the	在擊殺
+after killing	虛空行者
 Be careful as he is VERY difficult. You can skip this quest if you need	注意他比較難對付，如有需要可以跳過這個任務
+Skip the	如果掉落運氣不好，可以跳過
 It's located in The Drag on the upper floor	它位於暗影裂口的二樓
 Skip and abandon this quest if it won't drop	如果任務物品沒有掉落，跳過並放棄這個任務
+next to	雅克塞羅斯
+. This item has a 30 minute timer, so be sure to be quick	。該物品有 30 分鐘的計時器，所以要儘快操作
 Conjure water while waiting	在等待時做水
+Buy Six	從拍賣行購買六個
 Skip this if you want, it's only a small time saver	如果你願意，可以跳過這一步，這隻能節省一點點時間
 Perform a Logout Skip in the Magic Quarter by positioning your character on the highest part of the lowest staircase until it looks like they're floating, then logging out and back in	在魔法區進行小退重置，將你的角色停留在最下方樓梯的最高處，直到角色看起來像是在漂浮，然後下線並重新登錄
 CLICK HERE for an example	點擊此處查看示例
 If you can't do this, just run out of Undercity normally	如果你做不到，就正常跑出幽暗城
 is on the second floor	在二樓
+Mausoleum Trigger	陵墓觸發器
+on the ground. This will summon	。這將召喚出
+Kill him	擊殺他
+You will receive	你將在此任務的後續中獲得
 You don't have to complete this step now	你現在不需要完成這一步
 Perform a Logout Skip by positioning your character on the highest part of the lowest staircase until it looks like they're floating, then logging out and back in	執行一個返回角色選擇跳過技巧，通過將你的角色定位在最低樓梯的最高部分，直到看起來像他們在漂浮，然後登出再登入
 may drop from these mobs. Accept the quest if it does	可能從這些怪物身上掉落。如果掉落，請接受任務
 Be careful. Don't take too much fall damage. Follow the waypoint for safety	當心。不要承受太多的墜落傷害。為了安全起見，請跟隨導航點移動
+Collect 3 stacks of	收集3組
+for your Lesser Magic Wand. This is the last chance to get enough before Silverpine Forest	用於製作你的次級魔法魔杖。這是進入銀松森林前收集足夠數量的最後機會
+Be careful!	小心！
 You can skip this quest if your rng has been bad	如果你的運氣不好，可以跳過此任務
 Be careful! The mobs in this crypt respawn dynamically!	小心！這個地下室的小怪會動態刷新！
 Jump onto one of the weapon racks. Perform a Logout Skip by logging out and back in	跳躍到武器架上。通過登出和重新登入執行返回角色選擇跳過
 Skip this step if you already took the flight path!	若已解鎖飛行點，請跳過此步驟！
-Create a	製造一個
+Turn all your	將你所有的
+Create as many	創建儘可能多的
+Disenchant all the	分解你製作的所有
+that you made and create a	並製作一根
+If you did not get a	如果你還沒有
+then buy one from	，可以從
+if there is one available. Otherwise finish this step later	處購買（如果有貨的話）。否則稍後再完成這一步
 MAKE SURE NOT TO VENDOR GEAR THAT CAN BE EQUIPPED	千萬不要把能穿的裝備賣給商人
-Vendor trash and buy the	垃圾賣店然後購買
 Vendor trash and buy all of the key AoE runes	垃圾賣店併購買所有重要的AoE符文
 Vendor trash and buy all of the following runes:	垃圾賣店併購買以下的所有AoE符文
 You will get the rest of your runes later	你將在稍後獲得剩餘的符文
 use it as your main armor spell	並將其作為你的主要護甲法術使用
 Run deeper into the den	往洞穴更深處跑去
+Vendor Trash. Buy a	垃圾賣店。購買一件
+from him to engrave a rune on	以便對其銘刻符文
 Engrave your pants with	在你的褲子上銘刻
 This spell is extremely overpowered	這個技能過於逆天
+Vendor Trash. Buy a pair of	垃圾賣店。從他那裡購買一副
+drops	掉落
+. Equip them and engrave the respective runes	。裝備它們並銘刻相應的符文
 Sell your junk, then restock on food and water if necessary	出售你的垃圾物品，如有需要補充食物和水
 Sell your junk, then restock on food if necessary	出售你的垃圾物品，如有需要補充食物
+Buy and use the	購買並使用
 Skip this if you're unlucky with the drop	如果掉落運氣不好，可以跳過這一步
+Destroy	摧毀
 Try to avoid |cRXP_ENEMY_Mangy Duskbats	儘量避免與 |cRXP_ENEMY_癩皮夜行蝙蝠
 Do NOT go below 1 Silver	不要讓你的錢低於 1 銀幣
 Perform a Logout Skip inside the cave by jumping on top of a shredder, well, or the wooden plank stuck in the wall, then log out and back in	在洞穴內執行跳過操作：跳上切割機、水井或卡在牆上的木板，然後退出並重新登錄
 Alternatively, run back to Deathknell	或者，返回喪鐘鎮
 Don't kill |cRXP_ENEMY_Meven Korgal	暫時不要擊殺|cRXP_ENEMY_邁文·考加爾
+Try to avoid |cRXP_ENEMY_Scarlet Initiates	如果可以的話，儘量避免 |cRXP_ENEMY_血色新兵
+(slows your attack speed)	(會降低你的攻擊速度)
 He's an abomination that patrols along the road to Brill	他是一個在通往布瑞爾的道路上巡邏的憎惡
 is on the second floor of the inn	在旅館的二樓
+This together with	結合
+will allow you to create a wand later	，你之後就能製作魔杖了
 You need Lesser Heal Rank 2 for this quest	此任務需要次級治療術（等級2）
+. This will be used to make a	。這些將用於稍後製作一個
 If you don't want to do this or you'd rather buy it from the Auction House later, skip this step	如果你不想做這個任務，或者打算以後從拍賣行購買，請跳過此步驟
 Any of the Scarlet Humanoids in Tirisfal can drop the Map Piece	提瑞斯法的任何血色類人生物都有可能掉落地圖碎片
 Any of the Scarlet Humanoids in Tirisfal can drop the Spell Note	提瑞斯法林地的任何血色類人生物都有可能掉落法術筆記
@@ -29075,73 +30113,162 @@ This is a level 7 elite and not easy to kill. Skip him for now if it's too hard	
 Try to make them during points at which you're waiting for things, such as Zeppelins	儘量在等待的時候（比如等飛艇）完成這些任務
 They are found near trees in the Gnoll area	在豺狼人區域的樹木附近可以找到它們
 Make sure you die on (or to the west of) the arrow	確保你在箭頭位置（或箭頭西側）死亡
+below the bridge	橋下
+Click on the skull on the ground. This will summon	點擊地面上的骷髏頭。這將召喚出
+If you do this and were gathering	如果你之前這樣做並收集了
+earlier, you can sell your	，現在可以將
+on the Auction House	在拍賣行出售
 Perform a Logout Skip by jumping on top of the stack of barrels, then logging out and back in	跳到桶堆頂部，然後退出並重新登錄，執行登出跳過
 Perform a Logout Skip by jumping on top of the grinder of the Meat Wagon, then logging out and back in	通過跳到肉車的研磨機頂部，然後登出重入來執行返回角色選擇跳過
+If you see	如果你看到
+, talk to him and kill him. Loot him for the letter. He patrols the road between Brill and The Sepulcher	，就與他對話並將其擊殺。從他身上拾取信件。他在布瑞爾和瑟伯切爾之間的道路上巡邏。
 ON THE SMALLER ISLAND	較小的島嶼上
 Perform a Logout Skip by positioning your character on the edge of the circle until it looks like they're floating, then logging out and back in	通過將你的角色定位在圓形邊緣上（直到看起來像在浮動），然後註銷並重新登錄，來執行返回角色選擇跳過
 Grind mobs en route	沿途刷小怪
 Perform a Logout Skip by jumping on top of the abomination's abdomen, then logging out and back in	通過在憎惡的腹部頂部跳躍然後註銷並重新登錄來執行返回角色選擇跳過
 Position your character on the edge of the circle until it looks like they're floating. Perform a Logout Skip by logging out and back in	將你的角色位置放在圓形邊緣直到看起來像在漂浮。然後登出再登入來執行返回角色選擇跳過
 Make sure you are full health/mana before starting this quest	確保你在開始任務前滿血滿藍
-can spawn on top of each other, eat and drink whenever you are able to	可以堆疊刷新，儘可能多地進食和飲水
+Ivar is protected by two	伊瓦爾受到穀倉內兩名
+inside the barn. You can solopull one of them as he patrols forward	的保護。你可以在他向前巡邏時單獨拉出一名
 They are immune to fear!	它們對恐懼免疫！
+Be careful of	小心
+as it's impossibly difficult to kill her!	因為她極難擊殺！
+as it's difficult but doable. She has a 130 damage shield on a 15s cooldown, and 110 damage instant shock ability	雖然困難但可以擊殺，她擁有130點傷害的護盾，15秒冷卻，以及110點瞬間衝擊傷害
+enrage when they are below 25% health. Kill them quickly when they are low	在生命值低於25%時會狂暴。當它們血量較低時，請迅速擊殺
+Be careful! These mobs cast	小心！這些小怪會施放
+and flee at low health. Pull them back and kill them one by one until you can safely click on the crate	並在低生命值時逃離。把它們拉回來，一個一個擊殺，直到你能安全地點擊箱子為止
 Be careful, these mobs cast	小心，這些小怪會施放
+and then jump from the bridge toward the chest	，然後從橋上跳向寶箱
 Don't fly anywhere!	不要乘坐飛行路線前往任何地方！
 If possible, have party members share the following quests	如果可能，讓隊友共享以下任務
 Make sure you remember to activate your	請記得激活你的
 Engrave your gloves with	為你的手套附魔
 Engrave your bracers with	在你的護腕上銘刻
+drop. Equip them and engrave	掉落。裝備後，在上面銘刻
 You will get a two handed sword from a quest soon	你很快會從一個任務中獲得一把雙手劍
 Make sure you die on (or to the west of) the goto arrow	確保你在（或位於）前往箭頭的西側死亡
+Buy 6	從拍賣行購買6個
+on the three	月石
+. A chest will appear in between the stones	。寶箱會出現在石頭之間
 Get the items for Mazzranache as you quest throughout the zone	在該區域做任務的過程中收集 馬茲拉納其 所需的物品
+(Level 9 rare). He's too difficult to kill.	(9 級稀有)。他過於強大，建議不要嘗試擊殺
 Finish getting the items for Mazzranache	完成收集馬茲拉納其所需的物品
+at the Forge	在熔爐處
 Be careful as |cRXP_ENEMY_Ghost Howl	小心|cRXP_ENEMY_ 鬼嚎
+at max range	使用
+at max range and re-cast it immediately if they knock you down	進行馴服，如果它將你擊倒，立即重新施放
 If you fail and run out of Taming Rod Charges, abandon the quest, then pick it up again and come back	如果你失敗並用完了馴獸棒的充能次數，放棄任務後重新接取，再回來嘗試
+Be careful! |cRXP_ENEMY_Lunaclaw	小心！|cRXP_ENEMY_月爪梟獸
+Steer clear of the	避開該區域內的
 This will unlock an easy quest. If you already have 2 professions, skip this step	這會解鎖一個簡單任務。如果你已經有2個專業，請跳過此步
+Buy Twelve	從拍賣行購買12個
+from her to feed your pet	來餵食你的寵物
 Run into the mine and hug the right/east side to reach him	跑進礦洞，貼著右側/東側走來找到他
 Skip this step if you're unable to find him	如果你無法找到他，請跳過此步驟
 He patrols clockwise around Northern Mulgore	他在莫高雷北部順時針巡邏
 You can get it later if it's not there	如果現在沒有，你可以稍後再來獲取
+and buy the |T134920:0|t[|cRXP_FRIENDLY_Kajaric Icon	|T134920:0|t[|cRXP_FRIENDLY_卡亞聖像
+and buy the following runes:	併購買以下符文：
 Kill 4 |cRXP_ENEMY_Plainstriders	殺死4個 |cRXP_ENEMY_平原陸行鳥
+Buy a pair of	購買一對
+to engrave a rune on	來銘刻符文
 You will die upon arrival but can respawn instantly	你到達時會死亡，但可以立即復活
-Remove your	|T135992:0|t[魔法之翼s]
 Make sure you die at the waypoint arrow or further south of it	確保你在路點箭頭處或者它的南邊死去
+on a |cRXP_ENEMY_Prairie Wolf Alpha	|cRXP_ENEMY_施放
+Drag	將
+onto your Action Bars. Teach skills to your pet	拖到動作條上，並教會你的寵物技能
+Make sure you have a	請確保你身上帶有
+(30 minute duration) on you	（30 分鐘時限）
+Check if	檢查
+is in the Crossroads. He sells potions and	是否在十字路口。他出售藥水和
+which is a limited supply item	該物品為限量供應
 If you have the Thunder Bluff flight path, fly there instead	如果你已經解鎖雷霆崖的飛行點，可以直接飛過去
 Go to the Altar of Thorns	前往荊棘祭壇
 are extremely cheap, buy as many as you want	非常便宜，想買多少都可以
+Delete the	從你的揹包中刪除
 He patrols up and down the hill	他會在山上來回巡邏
+from him if it's available and stock up on arrows	] 。同時補充箭矢庫存
+instead	作為替代
 Be careful as |cRXP_ENEMY_Barak Kodobane	注意！|cRXP_ENEMY_
 Jump onto one of the cages. Perform a Logout Skip by logging out and back in	跳躍到籠子上，通過登出並重新登入來執行返回角色選擇跳過
+If |cRXP_ENEMY_Echeyakee	如果使用 |cRXP_ENEMY_|T134227:0|t[埃其亞基的號角]
+or you didn't get the tag when it did spawn, skip this step	沒有刷新，或者它刷新時你沒有獲得任務標記，請跳過此步驟
+or you didn't get the tag when it did spawn, abandon Echeyakee, then return to town and accept it again	沒有刷新，或者它刷新時你沒有獲得任務標記，請放棄 埃其亞基 任務，然後返回城鎮重新接取
+sells	出售
 Be careful! Two mobs will spawn after you shut off the Valve	小心！關閉閥門後會刷新兩個怪物
 One mob will spawn after you shut off the Valve	關閉閥門後會刷新一個怪物
 has a long respawn timer. Consider skipping this quest if there is a lot of competition	刷新時間較長。如果競爭人數較多，可以考慮跳過此任務
 This will begin an escort. Make sure you're at full health	這將開始一個護送任務。請確保你的生命值是滿的
+will spawn when the shredder moves onto the higher ground. Kill them then wait for his RP event at the end	。擊殺他們後，等待他在終點的劇情事件
 If it hasn't dropped after 25+ mobs, feel free to skip this quest	如果擊殺 25 個以上怪物仍未掉落，可以放心跳過這個任務
 You could also buy them from the auction house instead	你也可以從拍賣行購買這些物品
 Jump onto the wooden beam. Perform a Logout Skip by logging out and back in. Run back to Orgrimmar if you don't succeed	跳躍到木質樑上，通過登出再登入執行返回角色選擇跳過。如果你沒有成功就跑回奧格瑞瑪
+Create	製造
+until your skill is 40 or higher	直到你的急救技能達到 40 或更高
+Skip this step if you did not have enough	如果你沒有足夠的
+to reach 40 skill	將技能提升到40，請跳過此步驟
+until your skill is 50 or higher	直至你的技能達到50或更高
+to reach 50 skill	將技能提升到50，請跳過此步驟
+to obtain a rune later	來獲取後續的符文
+Make sure you have trained	確保你已經訓練了
+as it will be needed to obtain a rune later	，因為之後獲取符文時會用到
+to open	打開
+in the Inn. Use his key to open	，使用他的鑰匙打開
+You will need this to obtain	你需要這個來獲得
+Obtain an	獲取一個
 He patrols around the sunken boat in the water	它會在水中的沉船周圍巡邏
 He has a chance of spawning every time a |cRXP_ENEMY_Kolkar	每次擊殺一個 |cRXP_ENEMY_科卡爾
 On a highly populated server or fresh launch, your best option is camping his spawnpoint	在高人口服務器或新服開啟時，最好的做法是在他的刷新點蹲守
+Once you've learned	學會
+Deal 20 instances of bleeding damage from	對人型生物造成 20 次來自
+to humanoids, then use the	的流血傷害，然後再次使用
+again to learn	以學習
 Use the |T132318:0|t[|cRXP_LOOT_Hoof of Lakota'mani	使用 |T132318:0|t [|cRXP_LOOT_拉克塔曼尼之蹄
 Skip this step if you can't find him	如果找不到他，請跳過此步驟
+Delete any leftover	刪除你可能仍然留著的任何
 patrols around the lake	在湖泊周圍巡邏
 Feel free to skip this quest if you haven't had many drops yet so far	如果到目前為止掉落不多，可以跳過這個任務
+Be careful! He is a strong elite and is guarded by at least two	小心！他是一個強力精英，並且至少有兩個
+mobs	怪物守衛
 Click here for a guide video on how you can kite	點擊此處查看指南視頻風箏
+Be careful as |cRXP_ENEMY_Witchwing Slayers	小心，|cRXP_ENEMY_巫翼殺戮者
+(deals a LOT of damage when you're at <20% health), and |cRXP_ENEMY_Witchwing Ambushers	（當你的生命值低於 20% 時會造成大量傷害），而 |cRXP_ENEMY_巫翼伏擊者
+and patrol around	狀態，並在周圍巡邏
+Watch out for	注意
+. They are stealthed and patrol in the area	。它們處於潛行狀態，並在區域內巡邏
+on 10 different friendly Beasts such as Hunter Pets/Druids in Bear Form/Shamans in Ghost Wolf	在10個不同的友方野獸身上，例如獵人的寵物/熊形態下的德魯伊/幽魂之狼下的薩滿
+Make sure you kill all six	務必在開始洞內任務之前，先擊殺全部6 名
+will spawn when you reach the bonfire in Camp Aparaje	敵人
+Be careful! The	小心！
+have a chance of summoning a level 22	有幾率召喚一隻 22 級的
+. Be careful as she webs you. Keep her permanently feared with dots	周圍的區域。小心她的蛛網束縛。用持續傷害技能保持她處於恐懼狀態
 This quest is optional. If you can't do it, skip this quest. You can try it again later	這個任務是可選的。如果你無法完成，跳過這個任務，你可以稍後再試
 The Carcass only has a 30 minute duration!	這具屍體只有30分鐘的持續時間!
+If you have |cRXP_LOOT_3 gold	如果你有額外的|cRXP_LOOT_3金幣
+in the Ratchet inn. Judge for yourself if you can afford it and if the rune is useful for your class. You can always buy it later	處購買一枚符文。自行衡量你是否能負擔得起，以及該符文對你的職業是否有用。你隨時都可以以後再來買
+from the Auction House if possible	如果可能的話，從拍賣行購買
 Steer clear from the island. Follow the waypoint for safety!	避開島嶼。為了安全，請跟隨路徑點!
 patrols up and down the Longshore. If you don't see him along the Longshore, wait for him to spawn in the most southern |cRXP_ENEMY_Murloc	在長灘上來回巡邏。如果你在長灘上看不到他，就等他刷新在最南邊的|cRXP_ENEMY_魚人
 Starts a 45-minute timed quest	會開啟一個 45 分鐘的限時任務
 Use the |T133723:0|t[|cRXP_LOOT_Owatanka's Tailspike	使用|T133723:0|t[|cRXP_LOOT_奧瓦坦卡的尾刺
+Fill your	在布瑞恩的小屋下方的水坑中填滿你的
+If you have 10	如果你剩餘 10 個
+left, use them to obtain	，可用它們從
 Skip this step if you have the Thunder Bluff flight path	如果你已經擁有雷霆崖的飛行點，請跳過此步驟
+until your skill is 80 or higher	直至你的技能達到80或更高
+to reach 80 skill	將技能提升到 80，請跳過此步驟
+if you found any	如果你找到了任何
 Save them for later	留著以後再用
 Do not go underwater until you arive right above the Bauble	在到達飾品正上方之前不要下水
 Follow the arrow closely to reach the hidden cave	緊跟箭頭前進以到達隱藏的洞穴
 They are located above the the Wailing Caverns cave entrance	他們位於哀嚎洞穴入口上方
+It is recommended that maximum 3 players attempt to complete this quest if you're doing only 1 run. There aren't enough	建議最多3名玩家嘗試完成此任務，如果只做一次的話。因為
+to see them on your minimap	以便在小地圖上顯示草藥位置
 He has a long respawn timer. Skip this step if you cannot find him	他的刷新時間很長。如果找不到他，請跳過此步驟。
 He is located above the the Wailing Caverns cave entrance	他位於哀嚎洞穴入口上方
 has a 5 minute respawn time	重生時間為 5 分鐘
 When you clear the building, run toward the Balcony. When |cRXP_ENEMY_Duriel Moonfire	清理完建築物後，跑向陽臺。當 |cRXP_ENEMY_杜瑞爾·月火
+. Be careful as she webs you	周圍的區域，小心她會給你纏絲
 This quest is optional. If you can't do it, skip this quest	這個任務是可選的，如果你做不了，跳過這個任務
 Do NOT set your	不要設置你的
 Skip this step if you can't find it	如果找不到，請跳過這一步
@@ -29151,34 +30278,79 @@ Jump onto the wooden wheel. Perform a Logout Skip by logging out and back in	跳
 Jump onto the white stone on your right. Perform a Logout Skip by logging out and back in	跳上你右側的白色石頭。通過登出並重新登入來執行登出跳過
 Make sure to avoid Astranaar guards en route. Follow the waypoint for safety	途中務必避開阿斯特蘭納的守衛。為安全起見請跟隨路線指示
 This will start an escort quest. Be careful as it's difficult	這將開始一個護送任務。小心，任務難度較高
+There will be waves of	將會刷新一波波的
+that spawn. Be careful once	。一旦
+comes out, he hits very hard	出現，要小心，他攻擊力非常高
+You can let	在與他戰鬥之前，
+get some aggro before fighting him	引怪！
 Looting this will spawn	拾取此物會觸發
+Kill	擊殺
+first if you wish. This is the last boss of the dungeon	。這是副本的最終首領
+at the Summoning Circle	|T133290:0|t[多格蘭的吊墜]
+from him if you do not have a dagger	如果你還沒有匕首的話
 Be careful! Do NOT approach him until he becomes friendly or he will attack you!	小心！在他變為友好之前不要接近，否則他會攻擊你！
+to reduce his HP to half. Use	將他的生命值降至一半。使用
+to restore energy and use	恢復能量，並使用
+Remember to use a Potion and	記得根據需要使用藥水和
+, use one to cure yourself of	，使用一個來解除 |T136230:0|t[贊吉爾之觸]
+Delete	將
 Use it to learn how to summon an	使用它來學習如何召喚
+to learn how to summon an	學習如何召喚
 Be on the lookout for the portals until you get the rune	留意傳送門，直到獲得符文
 If it's not up you'll get it later	如果現在沒有刷新，之後再來獲取即可
+for	用於
 Run upward the hill and jump on top of the castle wall. From there you can jump on top of the stable	沿著山坡向上跑，跳上城堡城牆頂部。從那裡你可以跳上馬廄屋頂
 This quest is hard. Skip it needed	這個任務很難。如果需要的話就跳過
 Skip this step for now if you can't find him	如果現在找不到他，可以暫時跳過此步驟
+until your skill in First Aid is 80 or higher	直至你的急救技能達到80或更高
 Remember to Equip your Weapon	記得裝備上你的武器
+Race	冠軍
 STAND BEHIND MALORIC	站在瑪洛裡克身後！
-Champion	冠軍
 Remember to Equip your Weapon!	記得裝備你的武器！
 Silver Covenant	銀色盟約
 Sunreavers	奪日者
 You don't need to get the tag on her	你不需要在她身上拿到標記
+Aim towards the water and cast	瞄準水面，施放
+on their corpses	使用
+to transform into the	來變身成
+ability near |cRXP_FRIENDLY_Alpine Songbirds	, |cRXP_FRIENDLY_森林貓頭鷹
 These are the ghost deers that are randomly charging around	這些是幽靈鹿，它們會四處奔跑
+to exit the tree	來離開樹冠
+to also remove the	移除
+debuff off yourself which |cRXP_ENEMY_Pyrachnis	派拉齊尼斯|cRXP_ENEMY_
+at the |cRXP_PICK_Pile of Ash	上使用|cRXP_PICK_ |T135139:0|t[守護者之杖]
+near the western flame portal to summon	來召喚
+Stand under |cRXP_FRIENDLY_Tooga's	站在 |cRXP_FRIENDLY_圖加
 Take the |cRXP_FRIENDLY_Hyjal Wisp	帶跟隨你的|cRXP_FRIENDLY_ 海加爾小精靈
 Kill the mobs that come out of it. Ensure the |cRXP_FRIENDLY_Hyjal Wisp	殺死從中出來的小怪。|cRXP_FRIENDLY_ 務必保護好
 Drop down the large hole. Head toward	掉進大洞。前往
+Follow him closely and jump up the	緊跟他，
+alongside him	並與他一起跳上
+Head back to the large opening where you dropped down. Stand in the	回到你之前跳下來的那個大洞口。站在
+, then jump to return to the Molten Front surface	上，然後往上跳，就能回到熔火前線的地面了
+to kill |cRXP_ENEMY_Flamewakers	來擊殺|cRXP_ENEMY_
+to return	來返回
+Use the Stepping Stones to get onto Fireplume Ridge. You should aim to use an airvent at the end of the Stepping Stones as in doing so will grant the	使用踏腳石登上火羽峰。最好在踏腳石盡頭使用一個通風口，這樣可以獲得
+buff which Increases your attack speed and haste by 100% and allows you to jump much higher and farther than normal	增益，使你的攻擊速度和急速提高 100 %，並讓你跳得更高更遠
+at the Fireplume Peak	岩漿池
+Jump up using the	使用分佈於火羽峰各處的
+located through out Fireplume Peak to make your way to the top	來向上跳，一路登上山頂
 The top of Fireplume Peak has a large amount of them	火羽峰頂部有很多隻
+Continue completing the (	繼續完成 (
+) guide until you have enough	) 指南直到你擁有足夠的
 Skip this step if |cRXP_FRIENDLY_Ricket	如果 |cRXP_FRIENDLY_莉吉特
 If a |cRXP_ENEMY_Lava Burster	如果在拾取物品後刷出了一隻 |cRXP_ENEMY_熔岩破壞者
 Take your |cRXP_FRIENDLY_Crimson Lasher	帶上你的 |cRXP_FRIENDLY_火紅鞭笞者
+on a |cRXP_ENEMY_Emberspit Scorpion	使用|cRXP_ENEMY_ |T135834:0|t[冰凍陷阱]
+continously while your |cRXP_FRIENDLY_Crimson Lasher	，你的 |cRXP_FRIENDLY_火紅鞭笞者
+The |cRXP_ENEMY_Emberspit Scorpions	熔焰蠍蟲|cRXP_ENEMY_
+which your |cRXP_FRIENDLY_Crimson Lasher	，你的 |cRXP_FRIENDLY_火紅鞭笞者
 When you see the warning message: "The worm is about to bite! Place the bomb down now!" use	當你看到警告信息：“蟲要咬人了！現在就把炸彈放下去！”時，使用
 NOTE: If you just turned in [The Shadow Wardens] quest and |cRXP_FRIENDLY_Matoclaw	注意：如果你剛剛交完任務 [暗影守望者]，但 |cRXP_FRIENDLY_麥托克勞
 You must kill |cRXP_ENEMY_Druids of the Flame	你必須在野火哨站擊殺 |cRXP_ENEMY_利爪德魯伊
 NOTE: If |cRXP_FRIENDLY_Anren Shadowseeker	註釋：如果 |cRXP_FRIENDLY_安倫·覓影者
 Skip this step if she is not here	如果她不在就跳過這一步
+on |cRXP_ENEMY_Druids of the Flame	烈焰德魯伊|cRXP_ENEMY_
 You will have now received mail from |cRXP_FRIENDLY_Theresa Barkskin	你現在應已收到 |cRXP_FRIENDLY_瑟蕾莎·樹皮
 Skip this step if he is not offering this quest	如果他沒有提供任務，請跳過這一步
 You will also collect their |cRXP_LOOT_Flame Venom	在你對他造成傷害時，你還會自動拾取他們的 |cRXP_LOOT_火熱毒液
@@ -29193,38 +30365,74 @@ is an elite shark which patrols the Cape of Lost Hope	是一條精英鯊魚，�
 Continue to run around through the Hold until complete	繼續在要塞內繞行，直到完成任務
 can also be looted from the ground	也可從地面拾取
 Enter a	進入一個
+to destroy the Supply Boats in the water	來摧毀水中的補給船
 patrols the Wellson Shipyard	在維爾松船塢巡邏
 patrols slightly	會小範圍巡邏
+while at the Restless Front. This will cause |cRXP_LOOT_Siege Engine Scraps	，可使 |cRXP_LOOT_攻城坦克廢料
+Note the	注意
+doesn't always reveal	並非每次都能顯現
 Tank is an elite shark which patrols the Cape of Lost Hope	坦克是一條精英鯊魚，巡邏於失落希望海角
 You have completed all daily quests on the Tol Barad Peninsula for today. Head south to Tol Barad to complete more daily quests there	你已完成今日托爾巴拉德半島的所有日常任務。南行前往托爾巴拉德繼續完成那裡的日常任務
 patrols along the road	沿道路巡邏
 Go to the |cRXP_PICK_Runeforge	再次前往|cRXP_PICK_
 In your Spellbook (Default: P) click on	在你的法術書（默認按鍵：P）中，點擊
+Buy four	從他那裡購買四個
+on the New Avalon Forge	在新阿瓦隆熔爐上
+at all cost. Casting	。施放
+can also provide a small distraction	也能提供些許干擾
+on Scarlet Hold	在血色城堡
+on the New Avalon Town Hall	在新阿瓦隆市政廳
+on the Chapel of the Crimson Flame	在赤色烈焰禮拜堂
+Press Escape or	按下Escape或
+to return to The Ebon Hold	來返回黑鋒要塞
 patrols Death's Breach	在死亡裂口巡邏
 Don't go out of your way to complete this now	現在不要特意去完成這個
 Be sure the avoid the elite |cRXP_ENEMY_Stable Master Kitrik	務必避開在該區域巡邏的精英|cRXP_ENEMY_馬廄管理員基特里克
 Ride back to Death's Breach	騎乘回死亡裂口
+to increase movement speed	來增加移動速度
+once at	在
+once at Death's Breach. Wait out the short RP	在死亡裂口處使用一次。等待短暫的劇情動畫結束
+You now have your	你現在已經擁有
+. Be sure to added it to your action bars from your Mounts panel (Default: Shift+P)	。記得從坐騎面板（默認快捷鍵：Shift+P）將它添加到你的動作條上
 Do not run out of the 30 yard duel range	不要跑出30碼的對戰範圍
 Enter the Havenshire Mine	進入海文郡礦洞
+on |cRXP_ENEMY_Scarlet Miners	用於|cRXP_ENEMY_血色礦工
 Once you have 5 |cRXP_FRIENDLY_Scarlet Ghouls	當你擁有5只|cRXP_FRIENDLY_血色食屍鬼
 Kill any |cRXP_ENEMY_Scarlet Ghosts	擊殺任意與你交戰的|cRXP_ENEMY_血色鬼魂
 Follow the arrow to the to the Scarlet Ship. Drop down the small hill	沿著箭頭前往血色艦船。從小山丘上跳下
 Drop down below again	再次從下方跳下
 Run up the ramp onto the Scarlet Ship. Enter the	沿著坡道跑上血色戰艦。進入
+if any |cRXP_ENEMY_Scarlet Fleet Defender	如果任何 |cRXP_ENEMY_血色艦隊防禦者
+to return to Death's Breach	回到死亡裂口
 You can also use this |cRXP_PICK_Mailbox	你也可以使用這個 |cRXP_PICK_郵箱
+Open the	打開
+for 2	以獲取2個
+Equip	裝備
+in your Main Hand	在你的主手
+in your Off Hand	在你的副手
 Attack any of the |cRXP_ENEMY_Scarlet Crusade	攻擊任意|cRXP_ENEMY_血色十字軍
+You must have	你必須先學會
+equiped to complete the objective	才能完成目標
 can be found inside the buildings	可以在建築物內找到
 Do NOT release spirit if you die. A |cRXP_FRIENDLY_Val'kyr Battle-maiden	不要釋放靈魂（如果你死亡）。一名 |cRXP_FRIENDLY_瓦格里女武神
 Don't defend	不要防守
 You may need to kill adds attacking |cRXP_FRIENDLY_Koltira Deathweaver	在等待|cRXP_FRIENDLY_瓦洛斯
 If the RP has finished, talk to |cRXP_FRIENDLY_Koltira Deathweaver	如果劇情已完成，與 |cRXP_FRIENDLY_庫爾迪拉·織亡者
+Stand in the	站在
+to reduce spell damage	以減少法術傷害
 patrols the Chapel	巡邏禮拜堂
+at the Scarlet Overlook	在血色懸崖
 Go through the |cRXP_PICK_Portal to Acherus	穿過|cRXP_PICK_阿徹魯斯傳送門
+to mount the	以騎乘
+to kill |cRXP_ENEMY_Scarlet Soldiers	擊殺|cRXP_ENEMY_血色士兵
+on a |cRXP_ENEMY_Scarlet Crusader	於一名|cRXP_ENEMY_血色十字軍
 Talk to |cRXP_FRIENDLY_Highlord Darion Mograine	與 |cRXP_FRIENDLY_大領主達裡安·莫格萊尼
 If he is not standing next to |cRXP_FRIENDLY_Scourge Commander Thalanor	如果他不在 |cRXP_FRIENDLY_天災指揮官薩拉諾爾
 Wait out the RP at Light's Hope Chapel. You can sit back and stay out of combat during the battle	在聖光之願禮拜堂等待劇情演出。你可以坐下，請在戰鬥期間遠離戰鬥
 Go through the	穿過
+Engrave your new weapon with	在
 (the closest to you)	（最好是離你最近的那個）
+can’t	無法
 Wait for the Roleplay	等待劇情演出
 buy and sell any item	購買並出售任意物品
 on the waypoint location	在路徑點位置
@@ -29236,6 +30444,11 @@ repair all items	修理所有裝備
 run away quickly	迅速跑開
 Open the Group Finder (Default: I) and queue for "Darkmaul Citadel"	打開隊伍查找器（默認按鍵是I）並加入"暗槌堡壘"副本排隊
 Not Travelform	不能使用旅行形態
+Face the forge	面對熔爐
+(from far way)	（從遠處）
+Face the Castle	面對城堡
+Face the Town Hall	面對議政廳
+Face the chapel	面對教堂
 on the Mailbox	在郵箱
 Use the “Active Items Frame” macros to reveal the questgiver and dismount so you can turn in a quest while waiting.	請使用“主動物品框”的宏指令，即可顯示任務發佈者並解除坐騎狀態，從而在等待期間交付任務。
 Enter the Crypt	進入墓穴
@@ -29243,12 +30456,17 @@ inside the townhall	奎比市長
 if he's present	如果他在場的話
 The quest countdown begins when anyone speaks to him, not just you	任務倒計時會在任何玩家與其對話時觸發，並非僅限於你本人
 Green Fel Crystals	綠色邪能水晶
+If you picked up a Crystal	如果你拿到了水晶
+spam	狂按
+to move	來移動
 while facing the cave	面朝洞穴
 below	它在下方
 Follow the Arrow	跟隨箭頭
 Proceed to the location of the elevator and patiently await its arrival	前往電梯所在位置，耐心等待它過來
 Use Spectral Sight	使用幽靈視覺
 but without slowing down	但不要因此耽誤趕路速度
+hold it	按住技能蓄力
+Empowerment 1-3	強化1-3級
 Wait for the roleplay	等待劇情演出
 Jump through the gap under the second stairs to reach the top floor faster	從第二段樓梯下方的縫隙跳過去，可更快到達頂層
 Die and respawn at the Spirit Healer	死亡並在靈魂醫者處復活
@@ -29271,15 +30489,17 @@ Usually, the best move is to kill the gnomes near the 4 npcs and wait on respawn
 if respawns are slow	如果刷新較慢的話
 don't use the interact button	不要使用互動按鈕
 Wait out the RP next to	大工匠梅卡托克
-if able(class-dependent)	如果可以(職業相關)
 while facing them	機器人
 behind the inn	雷傑德·麥酒
+They are	它們已
+(but easily visible)	（但很容易被發現）
 and channel it on the fires	對著火焰持續噴射
 the Dolanaar Flight Path	多蘭納爾飛行點
 between the Houses	烏魯森
 Kill |cRXP_ENEMY_Threggil	擊殺|cRXP_ENEMY_瑟雷基爾
 She is	她處於
 to control when your horse dies, ideally near the Cannons in front of the Cathedral	控制你的馬何時死亡，最好死在大教堂前大炮附近
+Dogs will take care of her	獵犬會解決她
 including your own	羅娜·克羅雷
 in the house	在房屋內
 without a mount	不要騎坐騎
@@ -29320,7 +30540,6 @@ Make sure to use your |T134246:0|t[Keys to the Hot Rod]	確保使用你的|T1342
 When you see the spawn animation (purple circle) then you can already go back. Keep looking behind you because you still have to kill the |cRXP_ENEMY_leader	看到生成動畫（紫色圓圈）時即可返回，但仍需注意身後並擊殺 |cRXP_ENEMY_首領
 You have to cancel Shadowform if you are a shadow priest before you can use the boots	如果你是暗牧，需要先取消暗影形態才能用這雙鞋子
 Use the |T133029:0|t[Super Booster Rocket Boots]	使用|T133029:0|t[超級助推火箭靴]
-Avoid |cRXP_ENEMY_Oostan Headhunters	避開|cRXP_ENEMY_烏斯坦獵頭者
 in front of each pillar	在每根柱子前面
 Spires of Woe	定位水晶
 Wait for the Horde to arrive	等待部落到達
@@ -29384,19 +30603,33 @@ Follow the arrow out of the prison.	跟隨箭頭離開監獄。
 Follow the arrow into Baradin Hold.	跟隨箭頭進入巴拉丁監獄。
 don't oneshot him	不要一招秒殺
 again	再次
+on a |cRXP_ENEMY_Young Reef Crawler	使用 |cRXP_ENEMY_螃蟹點心
+While in	在
+, maintain 50 or more Rage for 60 seconds	中維持50或更多怒氣60秒
 Note: The |cRXP_PICK_Gnarlpine Stash	註釋：|cRXP_PICK_瘤背儲藏處
 Note: The |cRXP_PICK_Gnarlpine Cache	註釋：|cRXP_PICK_瘤背儲藏處
 may be located in many different spawn locations throughout Fel Rock	可能會在邪石山的多個刷新點出現
+and buy the |T135975:0|t[|cRXP_FRIENDLY_Prophecy of a Desecrated Citadel	，然後從他那裡購買|T135975:0|t|T135975:0|t[|cRXP_FRIENDLY_遭瀆城堡的預言
+and buy the |T133745:0|t[|cRXP_FRIENDLY_Testament of Martyrdom	，然後從他那裡購買|T133745:0|t|T133745:0|t[|cRXP_FRIENDLY_論述：殉道
+and buy the |T133733:0|t[|cRXP_FRIENDLY_Grimoire of Fel Armor	，並從他那裡購買 |T133733:0|t[|cRXP_FRIENDLY_魔典：邪甲術
 Vendor trash and buy the |T134419:0|t[|cRXP_FRIENDLY_Rune of Shadowstrike	將垃圾賣給商人，併購買|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_暗影打擊符文
+and buy the |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Living Flame	，並從他那裡購買 |T134939:0|t[|cRXP_FRIENDLY_法術筆記：活化烈焰
+and buy the |T134419:0|t[|cRXP_FRIENDLY_Rune of Kill Command	，然後從他那裡購買|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_殺戮命令符文
 use it as your primary Seal	並將其作為你的主要聖印使用
 TIP:	提示：
 Make sure to equip the gloves you get from this quest so you can engrave a rune of them	記得裝備這個任務獲得的護手，這樣你就可以在上面銘刻符文了
 Buy all of the following runes:	購買以下所有符文：
 Leveling with a shield and one-hander early is much faster due to the power of the shield runes early on	早期使用盾牌加單手武器升級會快得多，因為前期盾牌符文非常強力。
+you can equip	裝備
 You don't need to train spells yet, they're not worth using over the runes	你現在還不需要訓練法術，它們的效果不如符文
 (60 copper)	（60銅）
 This is a very strong cleave ability	這是非常強大的斬擊能力
+, you will need them to engrave a rune on soon	，你很快需要用到它們來銘刻符文
 Make sure you will have at least one silver after vendoring. You will need it to train	確保你在賣東西後至少留1銀幣，因為你需要用它來學習
+Consider buying missing gear pieces from |cRXP_FRIENDLY_Durnan Furcutter	考慮從安威瑪爾內的|cRXP_FRIENDLY_杜南·法卡特
+[Runes]	[符文]
+If you havent found any	如果你還沒找到
+yet, buy them from the vendor inside Anvilmar instead of spending money on training spells. Runes are stronger than spells you can buy	，就去安威瑪爾裡的商人那裡買，別把錢花在訓練技能上。符文比你能買到的技能更強
 Try to make sure you will have 2 silver after vendoring. You will need it to train spells soon	儘量確保賣東西後身上有2銀幣。你很快需要用它來學習技能。
 The |T136057:0|t|cRXP_PICK_Meditation on Elune	|T136057:0|t|T136057:0|t|cRXP_PICK_艾露恩的冥想
 If you don't have enough money, farm mobs around Kharanos. You'll need this spell for a rune later	如果錢不夠，在卡拉諾斯周圍刷怪賺錢。這個法術後面做符文時會用到。
@@ -29405,24 +30638,43 @@ Make sure you have looted a |T134026:0|t[Dun Morogh Pig Meat]. |cRXP_WARN_You wi
 If you dont have 30 copper worth of trash kill more wolves	如果你沒有價值30銅的垃圾，就多殺幾隻狼
 If you dont have 40 copper worth of trash kill more wolves	如果你沒有價值40銅的垃圾，就多殺幾隻狼
 Buy all of the key AoE runes	購買所有關鍵AOE符文
+drop.	掉落。
+Engrave them with	為其銘刻
 if you can't afford them, skip training. You will be mainly using rune abilities anyway	如果學不起就跳過，反正你主要會使用符文技能
+If you have extra money you can spend it on	如果有多餘的錢，可以花在
+if you're still missing them. I'd recommend prioritizing the chestpiece	上（如果還沒學會的話）。建議優先購買胸甲
 He has multiple spawn points and can only be present in one of them at the time	他有多個刷新點，同一時間只會出現在其中一個位置。
 You will most likely be unable to solo him at this level, skip this step if there's no one around to help you, you can come back after you get level 10 and check if he's still there	在這個等級你很可能無法單挑他，如果周圍沒人幫忙就跳過這一步，等你升到10級後再回來看看他是否還在
+All of the	所有
+steps are for unlocking the	步驟都是為了解鎖
+rune.	符文。
+It's useful but not mandatory for leveling and becomes obsolete around level 22 after unlocking your poisons. Feel free to skip all of those steps if you aren't interested in getting the rune ASAP and want to save some time in the short term.	該符文在升級過程中有用但非必需，解鎖毒藥後（約22級）便會過時。如果你不急於獲得該符文，想節省短期時間，可以跳過所有這些步驟。
 Don't go out of your way to farm it now, you can get this rune later	現在不必特意去刷它，你稍後還可以獲得這個符文
 If you're not close you can turn in the goldtooth quest but grinding mobs is more efficient	如果你離得不遠，可以先交金牙任務，但刷怪效率更高
 If you decide to skip getting the rune you can skip the run to redridge for now and just hearthstone or deathskip back straight to Goldshire	如果你決定跳過獲取符文，可以暫時不去赤脊山，直接使用爐石或死亡傳送返回閃金鎮。
 He has multiple spawn points and can only be present in one of them at the time. Skip this step if he's not there	他有多個刷新點，且同一時間只會出現在其中一個位置。如果他不在這裡，請跳過此步驟。
+as hogger is about to die. If he dies while under the effect of it you will receive a	。如果他在該效果影響下死亡，你將獲得一個
+which is used for unlocking the rune of	，用於解鎖
 Skip this step if you fail to get the soul shard or Hogger isn't up. The rune is not very strong	如果未能獲得靈魂碎片或霍格未刷新，請跳過此步驟。該符文強度一般。
+Pick the	選擇
 Head to the basement of the Goldshire Inn	前往閃金鎮旅店的地下室
 Be careful of mobs en-route	途中注意躲避怪物
 Make sure you have at least 24 silver left after the training. You will need it to get a Gun in Ironforge in order to be able to use your runes	確保訓練後身上至少還剩24銀。你需要這些錢在鐵爐堡買一把槍，才能使用你的符文。
+Try to kite him around using	嘗試使用
 Exit Ironforge and start heading east towards Vagash	退出鐵爐堡並開始向東前往瓦加什
 Vendor one of your |T133972:0|t|cRXP_LOOT_[Tough Jerky]	賣掉一個|T133972:0|t|T134419:0|t|cRXP_LOOT_[硬肉乾]
+and buy the |T134419:0|t[|cRXP_FRIENDLY_Rune of Shadowstrike	，然後購買|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_暗影打擊符文
+Make sure to equip all pieces of gear that you can if they drop. You will need them to engrave	確保裝備所有掉落的可用裝備。你需要它們來銘刻
+. You will need them to engrave runes on	。你需要它們來銘刻符文
 Buy 10 of	購買10個
-Buy 10	購買10瓶
+Don't buy the bow if you won't be able to afford training later	如果後續沒錢學技能，就別買這把弓
+Buy if you haven't already got it	如果還沒有的話就買下它
+until you have 2 silver left or you have 3 stacks	，直到剩餘2銀幣或擁有3組為止
 You will most likely be unable to solo him at this level, skip this step if there's no one around to help you, you can come back after you get your hamstring + thrown at lvl 10 and check if he's still there	在這個等級你很可能無法單挑他，如果周圍沒人幫忙就跳過這一步，等10級學會斷筋+投擲技能後再回來看看他是否還在
 Don't take the sprouts quest	不要接嫩芽任務
 On the massive tree branch you will see 3	在巨大的樹枝上你會看到3個
+on all 3	月石
+on the branch, then loot the chest at the arrow location which spawns after	，然後拾取在箭頭所在位置生成的寶箱
 Skip this step if there's no spiders near Zenn	如果賽恩附近沒有蜘蛛，就跳過這一步
 If you're already level 10 and you don't have the spider legs yet feel free to skip this quest. Do still train cooking regardless	如果你已經10級且還沒有獲得蜘蛛腿，可以跳過這個任務。不過無論如何都記得去訓練烹飪技能。
 Buy and equip 400	購買並裝備400只
@@ -29432,19 +30684,43 @@ Vendor and buy 5-10 |T133968:0|t[|cRXP_LOOT_Freshly Baked Bread	5至10個 |T1339
 Don't go out of your way to look for her yet	現在還不用特意去找她
 Skip the quest if you don't have 7 small spider legs. Train cooking anyway, you'll need it later	如果沒有7個小型蜘蛛腿，跳過這個任務。無論如何都要學習烹飪，之後會用到。
 Note: This can be quite difficult solo depending on your level. Look for some help if needed	注意：根據你的等級，這個任務單刷可能會相當困難。如果需要的話，可以找些幫手。
+You can solo him with thrown kiting. Try slowing him using	你可以通過投擲風箏流單挑他。嘗試用
+then run and	減速他，然後跑開並在遠程距離使用
+at him from range.	攻擊他。
 can spawn in 3 different locations	會在3個不同的地點刷新
 Make sure you're closer to Darnassus graveyard than Dolanaar one or you might end up going the wrong way. If you're uncertain die east of the spot marked on your map	確保你離達納蘇斯墓地的距離比多爾納爾墓地更近，否則可能會走錯方向。如果不確定，就在地圖標記點的東側死亡
 Skip this step and come back after turning in Tears of the Moon if you don't have enough money or aren't level 12 yet	如果你錢不夠或還沒到12級，先跳過這一步，等交完月神之淚任務後再回來
 Make sure you have at least 29 silver leftover after training. You will need it to get a bow	確保訓練後至少剩餘29銀幣，你需要用這些錢買一把弓
 Skip this step if you have a different staff ready in your bags	如果你的揹包裡已經有不同的法杖，跳過這一步
+if you have spare money	如果你有額外的金幣
+inside the tree trunk at Rut'theran Village. This will cause a |cRXP_PICK_Buried Treasure	，這將觸發一個|cRXP_PICK_埋藏的寶物
+Look for the	尋找
+He can be anywhere in the small area marked on your map	他可能出現在地圖上標記的小區域內的任何位置
+on the |cRXP_ENEMY_Frozen Trogg	在|cRXP_ENEMY_冰凍的石顎怪
+. Apply 5 stacks at once together to kill the |cRXP_ENEMY_Frozen Trogg	。一次性疊加5層以擊殺|cRXP_ENEMY_冰凍的石顎怪
+If there is no one there to help you, walk into melee range of the Trogg and use	如果沒人幫你，就走進石顎怪的近戰範圍，對他使用
+on him. Stay in melee range to keep yourself in combat and keep using	。保持在近戰範圍內讓自己進入戰鬥，並在冷卻時持續使用
+on cooldown. It will kill the trogg after 5-6 casts.	。大約5-6次施法就能殺死石顎怪。
 Look for |cRXP_FRIENDLY_Greishan Ironstove	尋找|cRXP_FRIENDLY_ 格雷珊·鐵爐
+to eat it. Once the	吃掉它。一旦
+debuff drops off you, you will receive the	減益效果消失，你將獲得
+Vendor trash, buy up to four	商人垃圾物品，購買最多四個
+if you still need	如果你還需要
 It's the highest DPS pet easily available to dwarven hunters, you will eventually aim to replace it with a raptor from Wetlands	這是矮人獵人最容易獲得的高DPS寵物，你最終的目標是用溼地的迅猛龍替換它。
+Buy at least 2	購買至少2個
 Skip the follow-up if waiting would make you miss the tram	如果等待會導致你錯過電車，就跳過跟隨部分
+DON'T BUY THE	不要購買
+is not there. You'll get a better weapon in stormwind shortly	不在那裡。你很快會在暴風城獲得更好的武器
 If you can't afford this, but you're not far off then grind money from the nearby |cRXP_ENEMY_Tunnel Rats	如果你買不起，但離目標金額不遠，可以在附近的|cRXP_ENEMY_隧道老鼠
+Once you have both	一旦你擁有兩個
+buffs use the	增益，使用
 If you are unable to do this now, skip this step and complete it later	如果你現在無法完成此步驟，請跳過，並稍後完成
 Kill the Moonkin Oracle inside and jump on top of the large mushroom at the back of the cave, then perform a Logout Skip by logging out and back in	擊殺月夜梟獸聖者，進入並跳到洞穴後方的大蘑菇上，然後執行 返回角色選擇 跳過（通過登出重新登入）
+Take the boat to Menethil Harbor. You will now go and get the	乘船前往米奈希爾港。接下來你要去溼地獲取
+rune in Wetlands which is incredibly powerful at this level	符文，這個符文在當前等級下非常強大
 You may die a few times during this process	在此過程中，你可能會死亡幾次
 He will give you a	他會給你一個
+to eat it	來食用它
 Make sure you're safe before using it, if you die you'll have to get the mushroom again	確保你在使用前是安全的，如果死亡就必須重新獲取蘑菇
 You don't have to complete this quest now but you should ideally have around 15+ killed as you enter the naga cave	你不需要現在完成這個任務，但進入娜迦洞穴時最好已經擊殺了15只以上
 Be aware of the |cRXP_ENEMY_Thistle Cubs	注意 |cRXP_ENEMY_薊熊幼崽
@@ -29469,13 +30745,23 @@ Jump on top of the mushroom at the back of Den Mother's cave and perform a logou
 Keep an eye out for groups going into the Tower of Althalaxx. If you see anyone, follow behind them slowly inside so you can loot the |cRXP_PICK_Strange Orb	留意前往奧薩拉克斯之塔的隊伍。如果看到有人進去，就慢慢跟在他們後面進入，這樣你就能在塔頂拾取|cRXP_PICK_奇異寶珠
 Be careful as the mobs in this tower are impossible for you to kill (Level 28-31)	小心，這座塔的怪物對你來說不可能擊殺（等級28-31）
 Keep an eye out for groups going into the Tower of Althalaxx. If you see anyone, follow behind them slowly inside so you can loot the |cRXP_PICK_Bough of Altek	留意是否有隊伍進入奧薩拉克斯之塔。若看到有人，便悄悄尾隨他們慢慢進入塔內，以便在塔頂拾取|cRXP_PICK_阿爾泰克之枝
+This is for your	這是為了你稍後的
+rune later. If you don't want to do this, skip this step	符文。如果不想做，可以跳過此步驟
+at the Shatterspear Idol underwater to receive the	，即可獲得
 Fly to Auberdine if your hearthstone is still on cooldown	如果你的爐石仍在冷卻中，就飛往奧伯丁
+Don't forget to keep waking	做這個任務時別忘了繼續喚醒
+while doing this quest. He will help you with the mobs	，他會幫你對付怪物
+on 10 different friendly Beasts such as Hunter Pets or Druids in Bear/Cat Form	在10個不同的友方野獸身上，例如獵人的寵物或處於熊/獵豹形態的德魯伊
 DO NOT DIE OR UNEQUIP THE RELIC	切勿死亡或卸下遺物
-Buy the	購買
+from her if you can afford it (35s)	，如果你買得起（35銀）
+If you were using maces up to this point you can buy a	如果你之前一直使用錘類武器，可以購買一把
+to avoid weapon skill issues for now	暫時避免武器技能問題
 Progress this quest on your way to Alther's Mill. You will complete it on the way back	在前往奧瑟爾伐木場的途中推進此任務，返回時即可完成
 Be careful with your money management from this point. You will need 75 silver spare once you reach wetlands in order to unlock a rune	從此刻開始，請謹慎管理你的資金。當你到達溼地時，需要預留75銀幣來解鎖一個符文。
 (lvl 23 elite)	(23級精英)
 Make sure you have 75 silver left after training. You will need it to unlock a rune soon. Only buy essential spells if necessary	確保訓練後留有75銀，稍後需要用它解鎖符文。僅購買必要的法術即可
+Make sure you train |T132331:0|t[Vanish].	確保你訓練了|T132331:0|t|T132331:0|t[消失]。
+You will need it to unlock a rune soon	你很快需要用它來解鎖一個符文
 If someone else completes this objective while you're nearby you will also get credit even if you're not in a group with them	如果其他人在你附近完成了這個目標，即使你沒有與他們組隊，你也會獲得任務進度
 Keep in mind you need to be attuned to enter Demon Fall Canyon.	請記住，你需要完成開門任務才能進入惡魔之隕峽谷。
 Avoid fighting the elite demons in the area. You can just run past them	避免與該區域的精英惡魔戰鬥。你直接跑過去就行了
@@ -29484,49 +30770,92 @@ Walk into the massive shadow orb there	走進那裡的巨大暗影球體
 Congratulations, you're now attuned to the Karazhan Crypts!	恭喜，你現在已經完成了卡拉贊地穴的開門任務！
 you can set your hearthstone here	，你可以把爐石綁在這裡
 elite	精英
+they will see through your disguise!	它們會看穿你的偽裝!
 They can be found more commonly near siege weapons or on the walls	通常可以在攻城武器附近或城牆上找到它們
 the first boss in the new Scarlet Enclave raid	巴納扎爾
+Kill a foe 6 times while they are afflicted with	影響時將其擊殺 6 次，以獲得
+to gain stacks of	層數
+Once you have the	一旦你在擊殺 6 次後獲得了
+buff after 6 kills, use the	buff，再次使用你剛剛裝備的
 These are found all over Teldrassil	這些散落在泰達希爾各處
+to combine them into a	來組合成
+on the |cRXP_ENEMY_Wooden Effigy	|cRXP_ENEMY_使用
 You may need to wait a few minutes for it to respawn	你可能需要等待幾分鐘直到它刷新
 This is a level 7 elite	這是一個7級精英怪
 This will start the summoning ritual which another player needs to also click	這會開啟召喚儀式，另一名玩家也需要點擊它
+on a |cRXP_ENEMY_Young Threshadon	使用|cRXP_ENEMY_ |T237270:0|t[彩鰭魚食] r
+Another players needs to click the portal. Loot the	另一名玩家需要點擊傳送門。隨後從
 These are found all over Mulgore	這些散落在莫高雷各處
+trained in order to acquire the	才能獲得
+rune	符文
+Stand next to the |cRXP_PICK_Beastly Effigy	站在|cRXP_PICK_野蠻塑像
+Go into	進入
+and cast	並施放
+(lvl 28 elite)	（28級精英）
+to taunt at least 2 enemies and kill one of them while they have the	嘲諷至少 2 個敵人，並在它們帶有
+debuff. This will give you a stack of the	debuff 時擊殺其中一個。這將使你獲得一層
+buff. Repeat this 5 times until you gain the	buff。重複此操作 5 次，直到你獲得
 Click it in your bags	在你的揹包中點擊它
 LOG OUT AFTER THE BOAT STARTS MOVING. WAIT 40 SECONDS AND THEN LOG BACK IN	在船開始移動後小退，等待40秒後再重新登錄
 DON'T USE THE FLIGHT MASTER	不要坐飛機
 LOG OUT AFTER THE BOAT STARTS MOVING. WAIT 40 SECONDS AND THEN LOG BACK IN.	在船開始移動後小退，等待40秒後再重新登錄
 Avoid Darkshire	避開夜色鎮
 Leave Undercity, go to Silverpine Forest and swim through the lake to Alterac Mountains	離開幽暗城，前往銀松森林並遊過湖泊到奧特蘭克山脈
+inside the tower	對話
+Wait until they use	等待他們對你施放
+to remove the	來移除
+Click on/Run to the	點擊或跑向
+to summon the |cRXP_ENEMY_Treant Avatar	來召喚|cRXP_ENEMY_
 with Melee Abilities (go into Cat or Bear Form)	（使用近戰技能，進入獵豹或熊形態）
-Use	使用
+to summon the	來召喚
 Moonkin Avatar	梟獸化身
+to combine the samples into the	將樣本混合成
+on the |cRXP_ENEMY_Thunderhead Hippogryph	|cRXP_ENEMY_使用
 five enemies with a Nature spell (e.g. Wrath) while under the effect of |T136097:0|t[Barkskin].	效果影響下，使用自然法術（例如：憤怒）擊殺五個敵人
 Attack a |cRXP_ENEMY_Ravasaur	攻擊|cRXP_ENEMY_暴掠龍
+Once they are 5-10% HP, cast	一旦它們的血量降至 5-10%，施放
+then switch into	，然後變形為
+to kill them to gain a stack of	將其擊殺，以此獲得一層
 Repeat this process 5 times	重複此過程5次
+Talk to a	與費伍德森林北部的
+in northern Felwood, then follow it through Jadefire Run and kill any |cRXP_ENEMY_Satyrs	對話，然後跟隨它穿過碧火小徑，並擊殺它所經過路上的所有|cRXP_ENEMY_
 Note that for this rune you must kill a level 58 Elite. Consider inviting friends to help you	請注意，獲取該符文你需要擊殺一隻 58 級的精英怪。建議邀請好友來協助你
 Note |cRXP_ENEMY_Arcterris	注意， |cRXP_ENEMY_阿克泰利斯
 They are more easily found around Razor Hill	它們更容易在剃刀嶺附近找到
 They are more easily found along the road just south/east of Bloodhoof Village	它們更容易在血蹄村南/東方的道路附近找到
+on |cRXP_ENEMY_Paxnozz	帕克斯諾茲|cRXP_ENEMY_
 Be careful as he is a level 20 elite	小心，他是一個20級精英怪
 Their locations are marked on your map	它們的位置被標記在你的地圖上
+on a |cRXP_ENEMY_Arbor Tarantula	（小動物）使用|cRXP_ENEMY_|T132599:0|t[空的誘餌籠]
 You may also use it on any other critter you see in the world	你也可以對在世界上看到的任何其他小動物使用它
 is a fish that swims in the Witherbark Village lake	是一種棲息於枯木村湖泊中的魚類
 is a carrion bird that patrols east to west in a large area spanning from south of Sandsorrow Watch to Gadgetzan	是一隻食腐鳥，它在從落沙哨所南部到加基森的廣闊區域內自東向西進行巡邏
-to train	來訓練
 As you enter the cave take the path to the right. You'll quickly see a large tablet called |cRXP_FRIENDLY_Weathered Etching	風蝕雕刻|cRXP_FRIENDLY_，在洞穴中間部分的高地上。跑到它那裡並接受任務
 check your map for waypoints for possible spawn locations	請檢查你的地圖路徑點以獲取可能的刷新位置
 The ichor is a gray item, be careful not to vendor it!	粘液是一個灰色物品，注意不要把它賣給商人！
 The grub will spawn a skeleton after a short animation, loot it for	在一段簡短的動畫後，該蠕蟲會吐出一具骸骨，拾取它以獲得
 ANY mobs	任何小怪
+Run around the spot marked on your map until you see the ground moving. When you do, use the	在地圖上標記的地點附近跑動，直到你看到地面開始震動。此時，使用
+to summon a |cRXP_ENEMY_Sandworm	來召喚一隻|cRXP_ENEMY_沙蟲
 Reputation gains are the same regardless of your level, however once you reach level 53 you can just do an infinite profession material turnin quest for extremely quick rep	無論你的等級如何，獲得的聲望值都是相同的。然而，一旦你達到53級，你就可以通過無限上交專業材料的任務來極其快速地提升聲望。
 Skip this step if you're not near an auction house location or the prices don't seem worth it. These three quests give a combined amount of 16.000xp and 225 reputation	如果你不在拍賣行所在地區附近或價格看起來不值得，跳過此步驟。這三個任務合計會給16000經驗和225聲望。
 Travel to Duskwood. Make sure you have plenty of QuestLog space. You will need to hold from 12 to 15 quests at once from the incursion in the log	前往暮色森林。請確保你的任務日誌有足夠的空間。你需要在任務日誌中同時保留來自侵入區的12到15個任務。
+from him if you want.	，如果你想要的話。
 You will now do an incursion quest loop. All of these quests can be completed in a party making them even more efficient. If u see any players near the questgiver try to form a group. If you find a couple players you can also do the boss quests that wouldn't be soloable otherwise	你現在要開始做一輪夢魘進犯任務。所有這些任務都可以在隊伍中完成，這會讓效率變得更高。如果你在任務發放人附近看到任何玩家，嘗試組個隊。如果你找到了幾個隊友，你還可以順便把那些無法單挑的Boss任務也一起做了
 If you're in a group consider taking the elite kill quests as well. The bosses you will need to kill for these quests have massive amounts of HP and might be challenging depending on your group	如果你在隊伍中，可以考慮把擊殺精英的任務也接了。這些任務需要擊殺的首領擁有極高的生命值，根據你隊伍的配置，挑戰起來可能會有一定難度。
 once inside the Emerald Dream	進入翡翠夢境後
 If she's not there that means someone else is escorting her, skip this step if u can't find her	如果她不在那裡，說明有其他人正在護送她，找不到她的話就跳過這一步
 The escort NPC will also stop following you 15 minutes after you pick them up so try to be quick!	護送NPC在你接他們15分鐘後將停止跟隨你，所以儘快完成任務！
+. Be careful as he has a massive health pool, casts	。小心，他擁有極高的生命值，會施放
+and summons	並召喚
+adds	小怪
+A green dragon flying above the farm	它是一隻在農場上空飛行的綠龍
+. He has a massive health pool, is immune to nature spells, has a	。他擁有極高的生命值，免疫自然系法術，擁有
+add that casts a frontal breath which does enormous damage	，它可以施放造成巨大傷害的正面吐息
 DO NOT ENTER DEEP INTO THE BARN. You can talk to the NPC through the inside wall by targetting him and then using your interact key	不要深入穀倉。你可以選中該NPC，然後使用互動鍵隔著內牆與他對話
+Be careful as the boss	小心，因為boss
+is standing right next to the NPC	就站在NPC旁邊
+inside the barn. Be careful as he has a massive health pool and casts an AoE	。小心他擁有巨大的生命值並施放範圍
 If he's not there that means someone else is escorting him, skip this step if u can't find him	如果他不在那裡，說明有其他人正在護送他，找不到他的話就跳過這一步
 Don't worry the NPCs you're escorting will follow you back	不用擔心，你護送的NPC會跟著你一起傳送回來
 Do not die on the way or the escort quests will fail! If you safely reach the portal all three quests should complete	千萬不要死在半路上，否則護送任務會失敗！如果你安全抵達傳送門，所有三個任務應該都會完成
@@ -29534,8 +30863,13 @@ Try moving back and forth a bit if you don't get the credit	如果沒有獲得�
 click it to phase back into the normal world	點擊它以傳送回現實世界
 Skip this step if you're not near an auction house location or the prices don't seem worth it. These three quests give a combined amount of 25.875xp and 225 reputation	如果你不在拍賣行所在地區附近或價格看起來不值得，跳過此步驟。這三個任務合計會給25875經驗和225聲望。
 Make sure you have plenty of QuestLog space. You will need to hold from 12 to 15 quests at once from the incursion in the log	請確保你的任務日誌有足夠的空間。你需要在任務日誌中同時保留來自侵入區的12到15個任務。
-These can only be used within the incursion zones	這些只能在夢魘進犯區域內使用
+from her if you want	可以從她那裡最多購買5瓶
 Run straight past the |cRXP_ENEMY_Satyrs	徑直穿過|cRXP_ENEMY_薩特
+Be careful.	小心。
+are lvl 41 elites	是41級精英怪
+. She has a massive health pool, is immune to nature spells, has a	。她有巨大的生命池，免疫自然法術，有一個
+The entrance is blocked by a	入口被一個
+(lvl 41 elite). Crowd control or kill it while you run inside	（41級精英怪）阻擋。控制或擊殺它，然後跑進去
 Kill the	擊殺
 Be careful as they are elite, skip this step if you aren't strong enough to solo them	請注意，它們是精英怪物。如果你還不能單挑它們，請跳過此步驟
 .Be careful as he has a massive health pool	。小心，它有極高的生命值
@@ -29543,17 +30877,34 @@ If |cRXP_FRIENDLY_Maseara	如果 |cRXP_FRIENDLY_馬塞拉
 Walk back and forth of the pointed marked by your arrow (bottom of the portal ramp) a couple times. This will make the NPCs cross the threshold and give you the credit	在箭頭標記的地點（傳送門斜坡底部）來回走動幾次。這會讓NPC跨越判定線，從而讓你獲得任務進度
 Skip this step if you're not near an auction house location or the prices don't seem worth it. These three quests give a combined amount of 38.250xp and 300 reputation	如果你不在拍賣行所在地區附近或價格看起來不值得，跳過此步驟。這三個任務合計會給38250經驗和300聲望。
 Avoid running into the |cRXP_ENEMY_Unstable Wisps	不穩定的幽靈|cRXP_ENEMY_，
-He is stealthed right next to the	他處於潛行狀態，就在
+boss. Try to quickly get the intelligence and run away, don't fight the boss	首領旁邊潛行。想辦法快速獲取情報後立刻撤離，不要與首領交戰
+You are likely to die doing this quest due to the	執行此任務時你很可能會因為
+high damage but the runback is very short	的高傷害而死亡，但復活跑屍距離很短
+dealing high damage and has an AoE	造成高傷害並有範圍
 You can talk to him through the back side of the wooden fence without having to go inside	你可以從木柵欄背面與他對話，無需進入裡面
+are elite and cast	是精英怪並會施放
+which hits for upwards of 500 damage. Skip this quest if you can't solo them	造成500以上的傷害。如果你無法單刷它們就跳過這個任務
 Try to go around the outer edge of the walls to avoid pulling any of the elite dragonkin in the area. You can loot the egg through the back of the tent without having to fight any elites	嘗試沿著牆壁外側繞行，避免引到該區域的精英龍族。你可以從帳篷後方拾取龍蛋，無需與任何精英戰鬥。
+Be careful as He has a massive health pool, is immune to nature spells, has a	小心，他有巨大的生命池，免疫自然法術，有一個
 Don't worry, all the escort NPCs will follow you eventually	別擔心，所有護送NPC最終都會跟隨你的
 Be careful not to aggro the boss	小心不要引到boss
+an attack that will hit you 3 times in a quick succession.	這是一種會快速連續攻擊你3次的技能。
+can hit you from range as well	也可以在遠程擊中你。
 If any of the three NPCs is no longer following you go back and talk to then again	如果這三個NPC中的任何一個不再跟隨你，請返回並再次與他們對話
+are elite. They can be difficult to solo	是精英，單刷可能比較困難
+Look for	尋找
+Alondrius	阿隆迪烏斯
+, a boss elite that patrols the road. Kill him	，一個在道路上巡邏的精英首領。擊殺他
+This is looted instantly.	拾取是瞬間完成的。
+may attack you, have an escape path cleared	可能會攻擊你，請提前清理好逃跑路線
+a 10 second cyclone, and	一個持續10秒的颶風控制，以及
+a circle that does damage if you don't move out of it	一個如果不躲開就會持續造成傷害的圓圈
 If |cRXP_FRIENDLY_Mellias	如果 |cRXP_FRIENDLY_梅里阿斯
 This will save you a few minutes later	這會在之後為你節省幾分鐘
 Look for other Mages or Warlocks near the |cRXP_ENEMY_Frozen Murloc	尋找其他法師或術士在|cRXP_ENEMY_ 冰凍漁人
+on the |cRXP_ENEMY_Frozen Murloc	在|cRXP_ENEMY_冰凍漁人
+. Apply 5 stacks at once together to kill the |cRXP_ENEMY_Frozen Murloc	。一次性疊加5層以擊殺|cRXP_ENEMY_冰凍漁人
 Look for other Mages, Warlocks, or Shamans near the |cRXP_ENEMY_Frozen Makrura	在|cRXP_ENEMY_ 被凍結的螯蝦人
-If you have	如果你有
 This will greatly reduce travel time.	這將大大縮短你的趕路時間。
 manually skip this step if you want to go without.	如果你不需要，可以手動跳過此步驟。
 Check your bank for any books that might have been deposited.	檢查一下你的銀行，看看有沒有之前存進去的書籍。
@@ -29572,13 +30923,30 @@ Fly to Arathi Highlands if you don't have the Hillsbrad Foothils flight path unl
 Fly to Wetlands if you don't have Arathi Highlands unlocked.	如果你沒有解鎖阿拉希高地，請飛往溼地。
 Deposit the remaining Books .	存入剩餘的書籍。
 Check your bank for any books that may have been deposited	檢查一下你的銀行，看看有沒有之前存進去的書籍。
+Crossroads	十字路口
+otherwise go on foot.	否則就步行前往。
 if you have neither flightpath.	如果你沒有開飛行路徑
+to gain another stack of the	以獲得另外一層
 Click it in your bags.	在你的揹包中點擊它
 inside the castle in the top left tower (go left after the first staircase)	佈滿灰塵的書架
 You will automatically train the rune by turning in the quest	交任務後你將自動學會該符文
+Blink against the	對著牆上的
+on the wall to obtain the	使用閃現，可獲得
+onto the green circles one by one. At the end, blink against the	逐一踩上綠色圓圈。最後，使用閃現術撞向
+from a |cRXP_FRIENDLY_Reagent Vendor	材料商人|cRXP_FRIENDLY_
+on the two bellows attached to the blacksmith building in Strahnbrad. Once one of the bellows starts glowing red and fiery, cast	|T135826:0|t[烈焰風暴]。當其中一個風箱開始發出紅光並燃燒時，對第二個風箱再次施放
+again on the second bellow to ignite it as well. This will trigger the |cRXP_ENEMY_Ancient Fire Elemental	將其點燃。這將觸發|cRXP_ENEMY_古代火元素
 Note: This has been reported to have a relatively low drop rate. You may want to consider getting it from Alterac Mountains instead	注意：據玩家反饋，該物品的掉率相對較低。你可以考慮改去奧特蘭克山脈獲取它
 You must only use Frost spells to weaken it so it can be damaged	你只能使用冰霜法術來削弱它，使其能夠受到傷害
+from the Auction House.	購買一個
+Alternatively an enchanter can craft it for you.	或者你也可以讓附魔師為你製作一張。
+Using Fire spells, unfreeze the	使用火焰系法術解凍
+. DO NOT KILL THEM!	。千萬別殺它們！
+Afterwards cast	隨後對他們施放
+on them and talk to them to receive their	，然後與他們對話即可獲得
 Repeat this for each |cRXP_FRIENDLY_Novice Frost Mage	對西瘟疫之地的各個農場中的為每一位 |cRXP_FRIENDLY_冰霜法師學徒
+to decipher it into the	進行解讀，將其轉化為
+on |cRXP_FRIENDLY_Calyx Greenglow	破譯的達納蘇斯卷軸|cRXP_FRIENDLY_]，
 You will need to kill |cRXP_ENEMY_Calyx Greenglow	交任務後需要擊殺 |cRXP_ENEMY_卡利克斯·暗綠
 Drop down the chain and head towards the Blackrock Depths entrance	順著鐵鏈滑下去，然後前往黑石深淵入口
 Head to the Timbermaw Hold tunnel. Note if you are not at least Unfriendly with Timbermaw Hold the furbolgs will attack you	前往木喉要塞隧道。請注意，如果你與木喉要塞的聲望未達到冷淡或以上，熊怪會攻擊你
@@ -29586,6 +30954,7 @@ IF YOU CANNOT ACCEPT THIS QUEST ENSURE YOU HAVE ACQUIRED THE RUNES FOR Icy Veins
 You will need 3 gold to buy the rune	你需要3枚金幣來購買符文
 You will need to defeat 3 waves of 2 mobs at a time ranging from levels 23-25	你需要依次擊殺3波，每波2只小怪，等級在23-25之間
 Ensure the |cRXP_FRIENDLY_Summoned Wisp	切記不要讓|cRXP_FRIENDLY_被召喚的精靈
+buff to see	增益才能看到
 You have 1 min 40 sec to get to the other small island and click the other	你有1分40秒的時間前往另一個小島並點擊另一個
 Ensure you use	確保你使用
 The other island is marked on your map	另一座島的位置已在你的地圖上標出
@@ -29593,13 +30962,18 @@ If you fail and lose the buff, click this |cRXP_PICK_Twin Owl Statue	如果你�
 This will summon a level 25 elite	這將召喚一個25級精英
 If someone else is there killing the |cRXP_ENEMY_Awakened Lich	如果有人在殺|cRXP_ENEMY_覺醒巫妖
 You may need to corpse run a couple times to get to him	你可能需要跑屍幾次才能到他那裡
+it costs 75 silver	花費75銀幣
 This is inside of the main keep upstairs behind |cRXP_ENEMY_Gath'Ilzogg	這位於主城堡二樓，在|cRXP_ENEMY_加塞爾佐格的頭顱
 You will need to kill |cRXP_ENEMY_Gath'Ilzogg	你需要擊殺|cRXP_ENEMY_加塞爾佐格
 This is found on a bench behind	這是在
 Run up the giant tree next to the cave entrance. Follow the arrow carefully	沿著洞口旁邊的巨樹向上跑。切記要仔細跟著箭頭走
+when you are next to the two dreamcatchers on the tree to create the	來合成
 are level 22-23 elites. Find a group for this	是22-23級精英怪。為此找一個隊伍
-Equip	裝備
+at the Secluded Grave behind the tower to receive the	以獲得
+Travel to the arrow location. As you approach you will receive the	前往箭頭位置。靠近時會獲得
 YOU MUST ALSO BE DISMOUNTED TO RECIEVE THE BUFF!	你也必須下馬才能獲得該buff效果！
+Ensure you have	確保你已裝備
+equiped	裝備
 (Booty Bay)	(藏寶海灣)
 Skill Books can now bought with gold from Stormwind instead of having to run Scarlet Monastery for them.	現在可以在暴風城用金幣購買技能書，而無需為了獲取它們去刷血色修道院。
 Skill Books can now bought with gold from Orgrimmar instead of having to run Scarlet Monastery for them.	現在可以在奧格瑞瑪用金幣購買技能書，而無需為了獲取它們去刷血色修道院。
@@ -29614,6 +30988,8 @@ Note: |T133735:0|t|cRXP_LOOT_[Manual of Redirect]	注意：|T133735:0|t|cRXP_LOO
 Note: |T133735:0|t|cRXP_LOOT_[Manual of Occult Poison]	注意：|T133735:0|t|cRXP_LOOT_[玄秘毒藥手冊]
 Note: |T133735:0|t|cRXP_LOOT_[Manual of Numbing Poison]	注意：|T133735:0|t|cRXP_LOOT_[麻痺毒藥手冊]
 Note: |T237162:0|t|cRXP_LOOT_[Scroll of Shadowfiend]	注意：|T237162:0|t|cRXP_LOOT_[卷軸：暗影魔]
+Note: |T134914:0|t|cRXP_LOOT_[Leaflet of Deeper Wilds]	注意：|T134914:0|t|cRXP_LOOT_[活頁：野性深遠]
+and |T134914:0|t|cRXP_LOOT_[Leaflet of Revive]	和 |T134914:0|t|cRXP_LOOT_[活頁：起死回生]
 Note: |T133741:0|t|cRXP_LOOT_[Handbook of Commanding Shout]	注意：|T133741:0|t|cRXP_LOOT_[手冊：命令怒吼]
 Note: |T133741:0|t|cRXP_LOOT_[Handbook of Meathook]	注意：|T133741:0|t|cRXP_LOOT_[肉鉤手冊]
 Note: |T133747:0|t|cRXP_LOOT_[Revelation of Shamanistic Rage]	注意：|T133747:0|t|cRXP_LOOT_[啟示：薩滿之怒]
@@ -29622,16 +30998,53 @@ They're found on top of tree stumps	它們位於樹樁的頂部
 These can be found at any of the farms including inside of the barns	這些可以在任何農場找到，包括穀倉內部
 These are found at the Kodo Graveyard	這些可以在科多獸墳場找到
 Make your way onto the Loch Modan Dam wall and carefully drop down onto the ledge in the center of the Dam. Follow the arrow	前往洛克莫丹大壩牆體，小心地掉到大壩中心的突出處，跟隨箭頭
+In order to complete this quest you will need one person with a	為了完成這個任務，你需要隊伍中有一個人的揹包裡有
+in bags. It drops from the elite trolls in Jintha'alor in the Hinterlands. Only get it if no one in your Razorfen Downs party has it	。它掉落自辛特蘭辛薩羅的精英巨魔。只有在你的剃刀高地隊伍中沒有任何人擁有該物品時，才需要去獲取它
+kill any 3 bosses and you will be able to spawn a	擊殺任意3個Boss，你將能夠在
+near the Ghaz'rilla pool	譫妄古魂
+and you will be able to spawn a	後，你將能夠
+in her arena	譫妄古魂
+and complete	並完成
+event. Afterward you will be able to spawn a	事件。之後你將可以在黑鐵大道（通往貝爾加的道路）上召喚一個
+join a 10 man raid	加入一個10人團隊
+repeat Maraudon Princess or Zul'farrak runs	重複運行瑪拉頓公主或祖爾法拉克
+and channel one into four Ley Crystals in various zones in the world to spawn the	並在世界各地的四個地脈水晶處引導卷軸，以召喚出
+from your	派遣任務獲取4個
+expeditions and channel one into four Ley Crystals in various zones in the world to spawn the	並在世界各地的四個地脈水晶處引導碎片，以召喚出
 Use any of the four crystals you collected to combine them and learn	使用你收集到的四個水晶中的任意一個來將它們組合並學會
+to receive	來獲得
+Stand on top of the	站在
+while standing on top of the scroll	站在卷軸上面時使用
+If there's someone nearby ask them to pull	如果附近有人，請他們幫忙把
+away for a while while you safely loot the rune	暫時拉走，這樣你就可以安全地拾取符文了
+If there's no one nearby you can die to	如果附近沒有人，你可以死在
+and then respawn while standing inside the house and outside of his line of sight. Then loot the book from inside the house either by using the interact key or angling your camera so you can click it	手裡，然後站在房子裡面且在他的視線範圍之外復活。接著通過使用交互鍵或者調整你的鏡頭角度來點擊它，從而在房子內部拾取書籍
+If there's no one nearby set your pet to	如果附近沒有人，將你的寵物|T136106:0|t[停留]在距離
+a decent distance away from	較遠的地方
+command to aggro him onto your pet. Once he's targetting your pet set your pet to	這會讓你的寵物返回到它的停留位置。走到書籍旁邊，使用
+this will make your pet return to it's Stay position. Walk next to the book and use |T132293:0|t[Feign Death] to drop combat and loot the rune	來脫離戰鬥並拾取符文
 Getting this rune will require you to fight mobs in an elite area. It's possible to do solo but if you're lower level or not very geared consider looking for someone to help you	獲取這個符文需要你在精英區域擊殺怪物。雖然可以單人完成，但如果你的等級較低或裝備較差，建議尋找其他人來協助你
+You can get this rune at the same time as	如果你先推進那條任務線，你可以在獲取
+if you progress that questline first. Go to the	的同時獲得這個符文。如果你更想同時獲得這兩個符文，請前往
+rune guide if you'd rather get both runes at the same time	符文指南
 keep in mind that this is an elite area	請注意這是精英區域
 Head to the library wing of the building marked on your map and look for a book located on top of a bookshelf. Loot it for the rune. Keep in mind you can't loot it in combat	前往地圖上標記的建築圖書館區域，尋找書架頂部的一本書。拾取它即可獲得符文。請注意，你無法在戰鬥中拾取它。
 You can either clear all mobs in the room or die next to the book and release in a spot thats out of line of sight of mobs to loot the rune without having to kill anything	你可以清光房間裡的所有怪物，或者死在書旁邊，然後在一個怪物視線之外的位置釋放靈魂，這樣就能在不殺任何怪的情況下拾取符文
+Head to the top of the tower marked on your map. Look for a red book laying in a corner next to a bookshelf, it's guarded by a	前往地圖上標記的塔頂。尋找放在書架旁角落裡的一本紅色書籍，它由一位
 Enter the Stronghold and look for a red book laying in the location marked on your map. Loot it for the rune	進入堡壘並尋找一本位於你地圖標記位置的紅色書籍。拾取它以獲取符文
 Enter the tent and look for a red book laying in the location marked on your map. Loot it for the rune	進入帳篷並尋找一本位於你地圖標記位置的紅色書籍。拾取它以獲取符文
 You might have to kill elite mobs standing in your way as you cannot loot the book while in combat	你可能需要擊殺擋在路上的精英怪，因為你在戰鬥狀態下無法拾取書籍
 Look for a red book laying on the ground in this room. It can spawn in multiple locations. Loot it for the rune	尋找放在這個房間地上的一本紅色書籍。它可能在多個位置刷新。拾取它以獲取符文
+Look for a red book in the marked location. It might be guarded by two level 55-56	在標記位置尋找一本紅色的書。它可能由兩隻55-56級的
+Look for a red book on a bench behind	在
+Loot it for the rune. Keep in mind you can't do it while in combat	拾取獲得符文。注意：戰鬥中無法操作
+If you're higher level you can loot it without pulling	如果你等級夠高，可以貼著陽臺邊緣拾取而不引到
+if you hug the very edge of his balcony, if you can't do it try asking someone to pull him away as you loot the book or kill him and his guards	；如果做不到，可以找人把他拉走再拾取書，或者直接擊殺他和他的守衛
+As a Hunter you can pull him away with your pet then cast	作為獵人，你可以用寵物將他拉走，然後施放
+while next to the book to drop combat and loot it. Make sure you pull the Overseer somewhere oustide of your line of sight or he might put you back in combat	，同時靠近書本脫離戰鬥並拾取。確保將監督者拉到你的視野之外，否則他可能會讓你重新進入戰鬥。
 Look for a red book in the marked location. It's shrouded by twilight and might be a bit hard to see	在標記的位置尋找一本紅色書籍。它被暮光所籠罩，可能有點難以看到
+Look for a red book in the marked location. It might be guarded by a couple level 57-58	在標記位置尋找一本紅色的書。它可能由幾隻57-58級的
+Look for a red book in the marked location. It's in a camp next to	在標記位置尋找一本紅色書籍。它位於
 Don't fight any of the red drakes on the way you can make it there without having to kill any of them	沿途不要與紅龍交戰，你可以繞過它們到達那裡
 Go up the path to the gate of Grim Batol. Look for a red book to the right side of the entrance. Loot it for the rune	沿著路徑前往格瑞姆巴託的大門。在入口右側尋找紅書。拾取戰利品以獲得符文
 Look for red book laying on a moonwell inside the temple. Loot it for the rune	在神殿內尋找一本放在月井上的紅書。拾取它以獲得符文
@@ -29639,63 +31052,153 @@ You will have to traverse an elite area with a lot of CC immune high level mobs.
 Look for red book laying on an altar marked on your map. Loot it for the rune	尋找地圖上標記的祭壇上放著的一本紅色書籍。拾取它以獲得符文
 Enter the cave area and look for a red book in the location marked on your map. Loot it for the rune	進入洞穴區域，並在地圖標記的位置尋找一本紅書。拾取戰利品以獲得符文
 Enter the hut and and look for a |cRXP_WARN_gray book	進入小屋並尋找放在裡面架子上的|cRXP_WARN_灰書
+Head to the campfire next to |cRXP_FRIENDLY_Professor Phizzlethorpe	前往|cRXP_FRIENDLY_菲茲爾索普教授
+gray book	灰色書籍
 You MUST be at least level 8 as it is the level requirement of equipping the	你必須至少達到8級，因為這是裝備
+Attack enemies down to low health. Cast	將敵人打至殘血。對其施放
+on them, then kill them whilst they're stunned 10 times to gain the	，並在其處於昏迷狀態下將其擊殺。如此重複10次，以獲得
 Be careful as the |cRXP_ENEMY_Defias Drones	因為|cRXP_ENEMY_迪菲亞苦工
 Avoid the |cRXP_ENEMY_Malformed Defias Drone	避開 |cRXP_ENEMY_醜陋的迪菲亞懶漢
+on 5 unique friendly players (including yourself) to gain the	|T135970:0|t[智慧祝福] 以獲得
 You MUST be at least level 4 as it is the level requirement of training	你必須至少達到4級，因為這是學習
+It is heavily recommended you get the	強烈建議你改為在洛克莫丹獲取
+in Loch Modan instead as it is a LOT easier	，因為這樣簡單得多
+It is NOT recommended to use the	不推薦用
+over the	代替
+or the	或
+Attack the |cRXP_ENEMY_Undying Laborer	不死的勞工|cRXP_ENEMY_。
+such as	例如
+when it falls over (you have 10 seconds to do so). Loot it for the	將其擊殺。然後摸屍體獲取
 The |cRXP_ENEMY_Undying Laborer	|cRXP_ENEMY_不死的勞工
 Be careful as the mobs in this tower are difficult (Level 28-31)	小心這座塔中的小怪很強（28-31級）
+Be careful as the |cRXP_ENEMY_Dark Strand Voidcallers	請務必小心，因為|cRXP_ENEMY_暗灘喚魔師
+(Ranged Cast: Deals around 175 Shadow damage). Be sure to LoS them as much as possible	（遠程法術：造成約175點暗影傷害）。建議儘可能多利用卡視角來躲避它們
+If you don't have	如果你還沒有
+already, it's worth doing now. If you don't want to, skip this step	，建議現在去獲取。如果你不想做，可以跳過此步驟
 He has 3 spawnpoints outside: South-East (Render's Valley), Middle (Camp outside of Stonewatch Tower), and North (Render's Camp). He respawns quickly despite being a "rare"	他在外面有3個刷新點：東南部（撕裂者山谷）、中部（石堡要塞哨塔外的營地）和北部（撕裂者營地）。雖然他是“稀有”怪物，但刷新速度很快
 Ask in General Chat if anyone has seen him to potentially reduce your search time (Type /1 into chat)	為了縮短你的尋找時間，可以在綜合頻道中詢問是否有人見過他（在聊天框中輸入 /1）
 |cRXP_LOOT_Summoner's Salt	|cRXP_LOOT_召喚師之鹽
 |cRXP_LOOT_Motes of Mannoroth	|cRXP_LOOT_瑪諾洛斯微粒
+Be careful as the |cRXP_ENEMY_Searing Infernals	請務必小心，因為 |cRXP_ENEMY_灼熱的地獄火
+(Passive Melee AoE: Deals 27-28 fire damage every 3 seconds), |cRXP_ENEMY_Felguards	（被動近戰範圍傷害：每3秒造成27-28點火焰傷害），|cRXP_ENEMY_惡魔守衛
+(Melee Instant: Deals around 140 damage and stuns for 2 seconds), and |cRXP_ENEMY_Mannoroc Lashers	（瞬發近戰：造成約140點傷害並擊暈2秒），而|cRXP_ENEMY_瑪諾洛克鞭笞者
+(Ranged Instant: Deals around 45 Fire damage, then 12-13 Fire damage every 3 seconds for 21 seconds) and	（瞬發遠程：造成約45點火焰傷害，隨後在21秒內每3秒造成12-13點火焰傷害）和
+(Ranged Cast: Deals about 125 Shadow damage)	（遠程讀條：造成約125點暗影傷害）
 Join a group with another Paladin, Priest, or Druid standing over the |cRXP_FRIENDLY_Adventurer's Remains	與守在|cRXP_FRIENDLY_ 冒險者的殘骸
+Talk to the |cRXP_FRIENDLY_Adventurer's Remains	與地上的|cRXP_FRIENDLY_
+Kite him upstairs, then drop down to cast	把他風箏到樓上，然後跳下來，如有需要就施放
 After defeating |cRXP_ENEMY_Stuart	擊敗|cRXP_ENEMY_斯圖阿特
+If she doesn't give you the	如果他不給你
+, you may need to fight |cRXP_ENEMY_Stuart	，你可能需要再次與|cRXP_ENEMY_斯圖阿特
+Be careful as |cRXP_ENEMY_Defias Night Runners	小心 |cRXP_ENEMY_迪菲亞夜行者
+(Reduces movespeed by 35% for 25 seconds),	（降低移動速度35%，持續25秒），
+(deals double damage from behind. |cRXP_ENEMY_Defias Night Runners	（從背後造成雙倍傷害）。 |cRXP_ENEMY_迪菲亞夜行者
+, and |cRXP_ENEMY_Defias Enchanters	狀態， |cRXP_ENEMY_迪菲亞附魔師
+(deals about 150 fire damage) and have	（造成150點火焰傷害）和
+(slows attack and movespeed on hit)	（被擊中後會降低對方的移動和攻擊速度）
+and then kill them with	然後用
+5 times to gain the	5次來獲得
 Continue killing enemies to receive the	繼續擊殺敵人來獲得
+You must have an active	你必須有一個活躍的
+on a fleeing enemy to receive the	以獲得
 Use the |T133041:0|t[|cRXP_LOOT_Broken Hammer	使用 |T133041:0|t[|cRXP_LOOT_破碎的錘子
 Swim down south, all the way around to Dun Morogh. You will have to kill a level 40 elite shortly. Considering bringing a friend for this part!	向南遊，一路繞行到丹莫羅。你很快就需要擊殺一隻40級的精英怪。建議組個隊友一起完成這一步！
 This will summon a level 40 elite	這會召喚出一隻40級的精英
 Use the |T133471:0|t[|cRXP_LOOT_Orders from the Grand Crusade	使用 |T133471:0|t[|cRXP_LOOT_大十字軍戰士諭令
 You now have to go into Scarlet Monastery and complete a full Cathedral run	你現在必須進入血色修道院並完整打通一次大教堂
+You must train	你必須學習
+to acquire the	才能獲得
+from any Reagent Vendor	購買至少一個
+Have you friend remove the	讓你的朋友移除
+buff and ressurect you	buff並復活你
 You will receive the	你將獲得
+engraving	符文
+on another player 5 times while their movement is impaired. You will gain a stack of	|T135968:0|t[自由祝福] 5次。每次成功施放，你都會獲得一層
+each time you do this	效果
+Once you have 5 stacks of	一旦你有5層
+, you will receive the	，你將獲得
+Complete this just outside of Maraudon. The	在瑪拉頓外完成這個任務。
+there cast	在那裡施放
 (e.g. take the boat from Menethil Harbor to Theramore)	（例如從米奈希爾港乘船前往塞拉摩）
+to get the quest	來獲得任務
 Set the faction Gadgetzan to "At War" in your Reputation window	在聲望窗口中，將加基森陣營設置為“交戰”狀態
 Wait for the |cRXP_ENEMY_Tower Defense Automaton	當|cRXP_ENEMY_塔防自動機
+Heal	治療
+until he stands up	直到他站起來
+to be able to see the	才能看見
 It's recommended to form a group of 5players.	建議組成5人小隊。
 It's recommended to form a group of 5players and you'll need 3 gold.	建議組成5人小隊，還需要3個金幣。
 Unlocking this rune will require killing a boss in Stratholme(undead). Start looking for a group for it if you wish	如果你想解鎖此符文，將需要擊殺斯坦索姆（亡靈區）內的一個首領。現在就可以開始尋找隊伍了
+patrols the area south of the road between the Undercroft and Corin's Crossing	在墓穴與科林路口之間的道路以南區域巡邏
 this is an escort quest	這是一個護送任務
+and kill mobs until he levels up. Once he does he will give you a free turn-in quest	並擊殺小怪直到他升級。升級後他會給你一個免費的交任務
+and keep killing mobs until he levels up again. Once he does he will give you another free turn-in quest and another quest to find a lich named	並繼續擊殺怪物直到他再次升級。他再次升級後，會給你另一個免費的交任務，以及尋找名為
 Head to the Noxious Glade, an area just north of Light's Hope chapel. Once you're there summon your squire again. The quest to find Arkonos should complete and you will get another quest, accept it	前往毒霧林，就在聖光之願禮拜堂北邊。到達後再次召喚你的侍從。尋找阿科諾斯的任務應該會完成，隨後你會接到新任務，接受它
 Type /kneel in your chatbox while inside of Northshire Abbey	在北郡修道院內時，在你的聊天框中輸入 /跪下
+while you have the	使用
 Once you are at the moonwell, type /kneel in your chatbox	到達月井後，在你的聊天框中輸入 /下跪
 Kneel at the Sen'jin graveyard	在森金墓地跪下
 Now you have to find an Undead Priest with a Loa buff. You have to kneel before him and he has to /pray for you to get the |T237569:0|t[Meditation on Undeath] buff.	現在你需要找到一位帶有洛阿神靈增益效果的不死族牧師。你需要在他面前跪下，他必須為你/祈禱，才能獲得|T237569:0|t|T237569:0|t[亡靈之思]buff。
 You can also find an Undead Priest with a Loa buff. You have to kneel before him and he has to /pray for you to get the |T237569:0|t[Meditation on Undeath] buff.	你還可以找到一位帶有洛阿神靈增益效果的不死族牧師。你需要在他面前跪下，他必須為你/祈禱，才能獲得|T237569:0|t|T237569:0|t[亡靈之思]buff。
+Another player (Priest or Shaman) needs to click the portal. Loot the	另一個玩家（牧師或薩滿祭司）需要點擊傳送門。拾取
 You must use a Holy spell in order to finish off the	你必須使用1個神聖法術以擊殺
 Join a group with another Priest or Paladin standing over the |cRXP_FRIENDLY_Adventurer's Remains	與站在|cRXP_FRIENDLY_冒險者遺骸
 An |cRXP_FRIENDLY_Adventurer's Spirit	儀式完成後，一個|cRXP_FRIENDLY_冒險者之魂
 Join a group with another Priest or Druid standing over the |cRXP_FRIENDLY_Adventurer's Remains	與另一位站在|cRXP_FRIENDLY_冒險者的遺骸
 Target the |cRXP_FRIENDLY_Heretic Idol	選中|cRXP_FRIENDLY_異端神像
+(the shrine locations are marked on your map, you can also find any priest with the buff that can copy them to you)	（神龕位置已標記在地圖上，你也可以找任何帶有該增益效果的牧師，讓他們複製給你）
+(the shrine and a graveyard are marked on your map, you can also find any priest with the buff that can copy them to you)	（聖壇和墓地在你的地圖上已標記，你也可以找任何擁有該增益的牧師，讓他們複製給你）
+in front of |cRXP_PICK_Loa Shrine	（位於杜隆塔爾或貧瘠之地）前輸入|cRXP_PICK_ /kneel
+at a graveyard or by kneeling in front of another priest with the buff when they /pray for you	或跪在另一位擁有該增益的牧師面前，當他們對你使用/pray時獲得
 Find a dead player or pet that you can ressurect (with |T135955:0|t[Resurrection]) to get the	找到一個可以復活的死亡玩家或寵物（使用|T135955:0|t[復活術]），以獲得
+You must be at least level 31 in order to cast	你必須至少達到31級
+on a level 33 |cRXP_ENEMY_Slitherblade Tide Priestess	滑刃潮汐女祭司|cRXP_ENEMY_使用|T136206:0|t|T136206:0|t[精神控制]
+While it is under the affects of	在受到
+Press Escape afterwards to cancel the	隨後按下ESC鍵取消
+Find a Rogue with the	找一名帶有
+rune and	符文和
+trinket to	飾品的潛行者，在荊棘谷對任意
+any |cRXP_ENEMY_Bloodscalp Troll	使用|cRXP_ENEMY_|T133644:0|t[搜索]
+. A Mage must then use a	。隨後需要一名法師使用
+to decipher it for it to become a |T134938:0|t[|cRXP_LOOT_Deciphered Troll Scroll	將其解讀，使其變為|T134938:0|t[|cRXP_LOOT_解譯的巨魔卷軸
+Alternatively buy a	或者直接從拍賣行購買
+from the Auction House and have a Mage decipher it, or buy the already |T134938:0|t[|cRXP_LOOT_Deciphered Troll Scroll	，找法師將其破譯，或者直接購買已破譯的 |T134938:0|t|T134938:0|t[|cRXP_LOOT_解譯的巨魔卷軸
 Use the |T134938:0|t[|cRXP_LOOT_Deciphered Troll Scroll	使用|T134938:0|t[|cRXP_LOOT_解譯的巨魔卷軸
 You may also look for a Priest to share the quest with you	你也可以找一名牧師與你分享該任務
+Ensure you have 2 active running	前往該處前，確保身上有2層活躍的
 You may need to kill |cRXP_ENEMY_Lord Sakrasis	你可能需要擊殺守衛在|cRXP_ENEMY_聖泉
 You may need to kill |cRXP_ENEMY_Gan'zulah	你可能需要擊殺|cRXP_ENEMY_甘祖拉恩
 It is highly recommended to form a group of 5 players for this step.	強烈建議組滿5人隊伍來完成此步驟。
 Click here for a picture reference.	點擊此處查看圖片參考。
 It is highly recommended to form a group of 5 players for the next steps.	強烈建議組滿5人隊伍進行後續步驟。
 Enter the crypt and go left. Go downstairs and look for a small wooden chest in a small alcove to your right. Loot it for the	進入地下墓穴並向左走，向下走並在你的右邊小壁龕中尋找一個小木箱。從中拾取戰利品來獲得
+Head to the bottom of the crypt. Loot the	前往地窖底部。從右側的書架上拾取
+from a Bookshelf to the right and	，再從左側的桌子上拾取
 The next quest will require you to loot an item from an elite area. It's possible to do solo but if you're lower level or not very geared consider looking for someone to help you	下一個任務需要你從一個精英區域拾取一件物品。單人完成是可行的，但如果你等級較低或裝備不夠好，建議找人幫忙。
+Enter the Town Hall in Hearthglen and interact with the	進入壁爐谷的市政廳，與講臺上的
+located on the podium. Watch out as the area is filled with elite mobs	互動。注意該區域遍佈精英怪物
+The rune of	符文
+is also located in Tyr's Hand, if you don't want to get it now skip this step	同樣位於提爾之手，如果現在不想獲取可以跳過此步驟
 If you want to get it head to the library wing of the building marked on your map and look for a book located on top of a bookshelf. Loot it for the rune. Keep in mind you can't loot it in combat	如果想要獲得它，前往地圖上標記的建築圖書館區域，尋找書架頂部的一本書。拾取它即可獲得符文。請注意，你無法在戰鬥中拾取它。
 Enter the bell tower and head to the top floor. Interact with the locked box located there	進入鐘樓並前往頂層。與那裡的上鎖箱子互動
 You can skip farming the key and find a rogue with lockpicking of 175+ as they can also open the box for you. Skip this step if you would rather look for a rogue than farm the key	你可以跳過刷鑰匙的步驟，找個開鎖技能175+的潛行者，他們也能幫你打開箱子。如果你更願意找潛行者而不是刷鑰匙，就跳過這一步。
 In order to enter the dungeon you first need a trinket rewarded from a short quest, head to Felwood to begin it	要進入此地下城，你需要先完成一個短任務來獲得飾品，前往費伍德森林來開始該任務
+drops from the last boss of Demon Fall Canyon the new dungeon added in SoD. Start looking for a group for it as you head to Ashenvale	由探索賽季新增地下城惡魔之隕峽谷的最終首領掉落。在你前往灰谷時，就可以開始尋找該副本的隊伍了
 Make sure you loot him for the rune!	記得拾取他身上的符文！
 The extra priest ability is a server-wide unlock. This means that if someone has already done it on your server you can skip the entire questline and go straight to Karazhan to train your new racial ability. If thats not the case you can use the guide below to be the person who unlocks it for your server!	額外的牧師能力是服務器級解鎖，這意味著如果有人已經在你的服務器上完成了，你可以跳過整個任務鏈並直接前往卡拉贊來學習你的新種族能力。如果不是這樣，你可以使用下面的指南成為為你的服務器解鎖它的人！
+To turn in the first quest in this chain you will need 4	要交這個任務鏈的第一個任務，你需要4個
+on top of other materials which can be bought from the auction house. Look for a group to run the Stratholme(undead) dungeon	，此外還需要其他材料，這些材料可以從拍賣行購買。找一個隊伍去刷斯坦索姆（亡靈區）副本
 Once inside look for and loot Supply Crates laying on the ground scattered across the instance. They can contain Holy Water but also be decoys which spawn annoying to deal with enemies	進入副本後，尋找並拾取散落在地面上的補給箱。這些箱子可能裝有聖水，但也可能是陷阱，會生成難以對付的敵人。
 For the next part of the quest you will need to find an opposite faction priest that is also on the questline in order to progress	對於任務的下一部分，你需要找到一個也在此任務鏈中的對立陣營牧師來推進進度
+Travel to the	前往位於東瘟疫之地的
+located in EPL. Damage one another with the opposite faction priest and then use the	。與對立陣營的牧師互相造成傷害，然後使用
+item you received from turning in the previous quest to heal each other	（通過提交上一個任務獲得的物品）來治療彼此
+on you while you're next to the gates of Stormwind. This will make the city guards no longer attack you and let you safely enter the enemy capital	。這樣城市衛兵就不會再攻擊你，讓你安全進入敵方主城
 Keep in mind that opposing faction players can still atack you on a PvP server!	請記住，在PvP服務器上，敵對陣營玩家仍然可以攻擊你！
 The opposing faction priest has to escort you to the quest giver or you will lose the diplomatic immunity buff	敵對陣營的牧師必須護送你去任務給予者，否則你將失去外交豁免權加成
+on you while you're next to the gates of Orgrimmar. This will make the city guards no longer attack you and let you safely enter the enemy capital	。這樣城市衛兵就不會再攻擊你，讓你安全進入敵方主城
+Start looking for a group for the Dire Maul West dungeon, for the next quest you need to kill	開始為厄運之槌西副本尋找隊伍，因為下一個任務需要擊殺
+one of the dungeon bosses	副本中的一個首領
 In order to complete this rune you will need to complete a couple tasks within the Stratholme Dungeon (both living and dead sides). Start looking for a group for it	為了完成這個符文，你需要在斯坦索姆地下城內完成幾個任務（包括生存和死亡的方面）。開始尋找一個隊伍
 READ THIS SECTION CAREFULLY AS THIS RUNE QUEST IS A BIT UNCONVENTIONAL	請仔細閱讀本章節，因為這個符文任務有點不尋常
 RANDOM AND DIFFERENT EVERY DUNGEON ID	每次副本ID隨機且不同
@@ -29705,20 +31208,49 @@ Make your way up the ramp on the Aldrassil tree, and jump onto the rooftop	沿�
 The |cRXP_PICK_Idol	|cRXP_PICK_神像
 If you are having difficulty jumping onto the roof, attempt to jump over the railing while running down the ramp you are on	如果你難以跳上屋頂，可以嘗試沿著你所在的斜坡跑下時跳過欄杆
 Note: This can also come from any other |cRXP_ENEMY_Murloc	註釋：這也可以從在艾爾文森林的任何其他 |cRXP_ENEMY_魚人
+Note: You must have	註釋：你必須從訓練師那裡學習了
+from your trainer to open it	才能打開它
 Make your way onto the Loch Modan dam wall and carefully drop down onto the ledge in the center of the dam. Follow the arrow	前往洛克莫丹大壩牆體，小心地掉到大壩中心的突出處，跟隨箭頭
+Walk around past	繞過
+and jump down to reach the chest	跳下去拿寶箱
 You have to do the next part solo! Grouping up will prevent you from obtaining the keys you need	你必須獨自完成下一部分！組隊會阻止你獲得所需的鑰匙
 She is located in the dining hall on the bottom floor	她位於底層的餐廳內
 He is located above the dining hall on the second floor	他位於二樓餐廳上方
 Enter Undercity. Check your mailbox for the letter from *C*	進入幽暗城。檢查你的郵箱，查看來自*C*的信件
 Enter Ironforge. Check your mailbox for the letter from *C*. Skip this step if you're doing it in another major city	進入鐵爐堡。檢查你的郵箱中來自 *C* 的信件。如果你在另一個主城執行，跳過此步驟
 You'll have to make a small jump to be able to reach the chest	你必須跳躍才能到達寶箱
+inside the stable to get the	以獲得
+Graveyard	墓地
+ALONE	獨自一人
+Make use of	利用
+to avoid being detected	來避免被發現
+Library	圖書館
+to make the NPCs neutral	來使NPC中立
 Go to the outside area inside the dungeon and look for a bench between two statues on the right and left walls	前往地下城內的室外區域，尋找一張在左右兩側牆壁上的兩尊雕像之間的長椅
+You have to learn	你必須學會
+before you can obtain	才能獲得
 You also need	你還需要
+on the tree	施放
+You must level your	你必須將你的
+to at least 125 to obtain the	提升到至少125以獲得
 He has a respawn timer of around 3 minutes	他的刷新時間大約為3分鐘
+Do NOT destroy	請勿摧毀
+as it is used for gather future runes	，後續收集符文時會用到
+to at least 45 to obtain the	升至至少45才能獲得
+to obtain the	來獲得
+You need to train	你需要訓練
+until you receive a	直到你獲得
+to at least 225 to obtain the	升至至少225來獲得
 You need to reach level 45 in order to obtain this rune	你需要達到45級才能獲得此符文
+You must have trained	你必須已經學了
+in order to obtain this rune	才能獲得此符文
+In order to start the quest for this rune you need to have completed "The Manor, Ravenholdt" quest introducing you to the Ravenholdt rogue faction. In order to receive it talk to	為了開啟該符文的任務，你必須先完成“拉文霍德莊園”任務，該任務會向你引入拉文霍德潛行者陣營。要接取該任務，請前往暴風城與
+in Stormwind	對話
 Skip this step when ready	準備好後跳過此步驟
 You can't be in a group to be able to complete the quest for this rune	你不能在隊伍中完成此符文的任務
 They are located in troll tents throughout Zul'Farrak	它們遍佈於祖爾法拉克的巨魔帳篷中
+This will reveal which	這將揭示哪一個
+needs to be looted	需要被搜刮
 While opening the |cRXP_PICK_Wooden Chest	打開 |cRXP_PICK_木箱子
 Frostsaber	霜刃豹
 Owl	貓頭鷹
@@ -29730,30 +31262,70 @@ in Northdale	通訊支柱
 in Terrordale	通訊支柱
 Enter the House	進入房屋
 You MUST be at least level 3 to equip the	你必須至少達到3級才能裝備
+in Mulgore at level 3+	（只需3級以上）
 Look for other Shamans, Warlocks, or Mages near the |cRXP_ENEMY_Frozen Makrura	在|cRXP_ENEMY_冰凍的龍蝦人
+in Mulgore solo	獨自在莫高雷獲取
+NOTE:	注意：
+does NOT apply any	不會疊加任何
+do NOT apply any	不會疊加
 You MUST be at least level 4 as it is the level requirement of starting the questline	你必須至少達到4級，因為這是開始任務線的等級要求
+NOTE: the	注意：
+does NOT work	不起作用
+, now is a good time to do it	，現在正是時候去完成它
 If you don't want to get this Rune, skip this step	如果你不想獲得這個符文，請跳過此步驟
 Join a group with another Shaman, Priest, or Druid standing over the |cRXP_FRIENDLY_Adventurer's Remains	與站在|cRXP_FRIENDLY_冒險者的遺骸
+Kill enemies having dealt damage using a Nature spell (	擊殺敵人前，至少對其使用一次自然法術（
+), a Frost spell (	）、冰霜法術（
+), and a Fire spell (	）和火焰法術（
+) on them at least once. Do this 10 times to gain the	）造成傷害，完成10次以獲得
 Hug the right side of the wall. After going down the ramp (just after the 5th mob), walk into the shallow lava pool on your right	緊貼右側牆壁前進。走下斜坡後（就在第5只怪後面），走進右側的淺岩漿池中
+Damage taken from	來自
+is reduced to 91 whilst the	的傷害降低至91點，同時
+is equipped	裝備時生效
 Take damage from the |T135805:0|t[Lava] |cRXP_WARN_source 5 times	受到來自 |T135805:0|t[熔岩] |cRXP_WARN_的傷害5次
 Move out of the	離開
+Let |cRXP_ENEMY_Scorpid Workers	讓|cRXP_ENEMY_蠍子工人
+on you, then take damage from it 10 times to gain the	，然後承受其傷害10次，以獲得
+Let |cRXP_ENEMY_Bristleback Shamans	讓|cRXP_ENEMY_鬃毛薩滿
+on you and take damage from it 10 times to gain the	承受其傷害10次，以獲得
 You MUST be at least level 3 as it is the level requirement of equipping the	你的角色必須至少達到3級，因為這是裝備
 The |cRXP_PICK_Galvanic Icon	鍍電聖像|cRXP_PICK_至少有15個
+It makes a	如果你在1000碼範圍內，它每5分鐘會發出
+sound every 5 minutes if you're within 1000 yards, and shows a Lightning Strike on its location if you're within 300 yards and facing it	的聲音；如果你在300碼範圍內且面朝它，還會在其位置顯示一道閃電打擊
+Attack enemies down to low health, then cast	將敵人打到低血量，然後對他們施放
+on them to kill them. Do this 10 times to gain the	將其擊殺。重複10次即可獲得
 You MUST be at least level 3 as it is the level requirement of using the	你的角色必須至少達到3級，因為這是裝備
+in Silverpine Forest at level 1+	在銀松森林1級以上時獲取
+to summon the |cRXP_ENEMY_Decayed Elemental	來召喚|cRXP_ENEMY_腐朽的元素生物
+(Ranged Instant: Deals about 50 damage and roots for 8 seconds) and is level 15	（遠程瞬發：造成約50點傷害並定身8秒），且等級為15
+Make sure to check its form (debuffs). If it's in	務必檢查它的形態（減益效果）。如果是
+, deal	，就使用
 Be careful as it casts |T132939:0|t[Knock Away] |cRXP_WARN_(Melee Instant: Knocks target up in the air and deals 80 damage)	小心，它會施放 |T132939:0|t|T132939:0|t[擊退] |cRXP_WARN_（近戰瞬發：將目標擊飛到空中並造成80點傷害）
 It has a 5-8 minute respawn time and drops a random BoE green each time	刷新時間為5-8分鐘，每次掉落一件隨機裝綁綠色裝備
+Alternatively, buy the materials to craft them yourself: 2	或者，你也可以購買材料自己製作：2
+to craft the oil), 1	來製作魚油），1
+, and 2	，以及2
 You need this for a quest later. Do NOT use them before then	你稍後會需要這些物品。不要在那之前使用它們
 Join or create a fresh (0/7) raid (10-man) group for Blackfathom Deeps	加入或創建新的(0/7)團隊(10人)以進入黑暗深淵
 Finish the raid if you want, then leave Blackfathom Deeps	完成這個副本（如果你想的話），然後離開黑暗深淵
-share spawns with	黑色石化蜥蜴
+share spawns with	和
 be careful of dangerous enemies in the area.	小心該區域的危險敵人。
 You do NOT need to wait out the RP	你不需要等待劇情演出
+Be careful as |cRXP_ENEMY_Hirzek	因為 |cRXP_ENEMY_希爾澤克
+(Ranged Cast: Deals about 110 Nature Damage) and is a level 25 elite. He is soloable, but you may want to find someone to assist you	（遠程施法：造成約110點自然傷害）並且是25級精英。它是可以單刷，但是你可能需要找人協助你
 Be careful as the |cRXP_ENEMY_Bound Elemental	小心！如果你擊殺了 |cRXP_ENEMY_希爾澤克
 Be careful as enemies in this area are elite and they can stun.	請小心，因為該區域的敵人是精英怪且會施放昏迷。
 It is highly recommended to form a group of 5 players for this	建議組成5人小隊。
+If you die in the process talk to the	如果在這個過程中死亡，與
+to teleport you to your corpse	對話，將你傳送至屍體處
 |cRXP_WARN_It is highly recommended to form a group of atleast 3 players.	|cRXP_WARN_強烈建議組織一個至少有3名玩家的小隊。
 He will die automatically after 30 seconds so you can kite him instead of killing him	他會在30秒後自動死亡，所以可以風箏他拖時間，不必硬殺
 The Altar is located behind the hut on the most Eastern pinnacle	祭壇位於小屋後面，最東邊的高峰上
+Make sure your	確保你的
+doesn't wear off. It lasts for 30 seconds	不會過期。它持續30秒
+to jump down carefully toward the	來小心地跳向
+Click on the	點擊
+and increases your damage taken by 50%	並使你受到的傷害提高50%
 Run towards the other totem while avoiding mobs.	朝另一個圖騰跑，同時避開小怪。
 Stay near the totem and kill the surrounding |cRXP_ENEMY_Gordunni Ogres	戈杜尼食人魔|cRXP_ENEMY_ 直到
 You must now kill 3 enemies with a single cast of	你現在必須施放單次
@@ -29770,31 +31342,69 @@ You don't have to kill him.	不需要擊殺他。
 Afterwards you have 10 minutes to get to Undercity (look at your debuff)	之後你有10分鐘時間前往幽暗城（查看你的debuff）
 THE ELITE (maybe look for help)	精英怪（可能需要尋求幫助）
 for 1 gold	花1金幣
+inside the cave	鴉爪守護者
 Shadowfang Keep dungeon (go right after |cRXP_ENEMY_Baron Silverlaine	（擊敗 |cRXP_ENEMY_席瓦萊恩男爵
+Kill the |cRXP_ENEMY_Searing Infernal	站在符文內|cRXP_ENEMY_，
+and WHILE STANDING INSIDE THE RUNE	進行擊殺
+You must first acquire the rune for	你必須先獲得
+before you acquiring the	符文才能獲得
+to see	形態下才能看到
 Travel to the arrow location in Ashenvale	前往灰谷的箭頭所在地區
+and head into Bough Shadow with it (the area with all level 60+ elites) and look for a |cRXP_PICK_Bough of Shadows	並控制它前往林蔭墓地（那個全是60級以上精英怪的區域），尋找一棵|cRXP_PICK_ 暗影枝椏
+and look for one of the |cRXP_PICK_Bough of Shadows	並在大樹蔭中尋找一顆 |cRXP_PICK_暗影枝椏
+Before looting the |cRXP_PICK_Bough of Shadows	在拾取|cRXP_PICK_ 暗影枝椏
+. You're about to receive a very high damaging debuff which deals percentage based damage. Be ready to Hearthstone after looting	。你即將獲得一個會造成百分比傷害的極高傷害減益效果。拾取後請做好直接使用爐石回城的準備
+Acquire the following materials and have an Engineer make a	收集以下材料並讓工程學玩家為你製作一個
+for you. Note the	注意，
+can be bought from the Auction House and the	可以從拍賣行購買，而
+Alternatively you can buy a	或者你可以直接從拍賣行購買
+Ensure you are full HP with	確保你處於滿血狀態並激活了
+active as you will receive damage while channeling and throughout the fight	因為你在引導過程中以及整個戰鬥期間都會受到傷害
+on any critter to receive a	|T136163:0|t[吸取靈魂] 來獲得一個
+Ensure he dies while you also have	確保他在你也對他使用
+to receive an	來獲得一個
+at the |cRXP_FRIENDLY_Dead Acolyte's	|T133447:0|t[|cRXP_FRIENDLY_能量耗盡的神器
+debuff	|T136008:0|t[血祭]debuff
+to call forth	來召喚
 Note: In order to break the iceblock you must attack it with multiple fire spells in very fast succession	注意：為了打破冰塊，你必須以極快的速度連續使用多個火焰法術對其進行攻擊
+and use your Imp to also attack it. You will need the assistance of another Warlock or Mage to help break it	並使用你的 小鬼 一起攻擊它。你需要另一個術士或法師的協助來摧毀它
 Enter the large house on the lower level of Stromgarde Keep, and head up to the 2nd floor	進入暴風城要塞下層的大房子，上到二樓
+up stairs next to the floating	使用
+to summon a level 36 elite |cRXP_ENEMY_Void Seeker	，會召喚一隻36級精英|cRXP_ENEMY_虛空探索者
 This is a rare enemy and there's a chance it may not be present	這是一個稀有敵人，有可能不會出現
+to damage yourself below 70% health. Afterwards	將自身生命值降至70%以下。隨後
+will transform into	會轉化為
 It is highly recommended to form a group of atleast 3 players.	強烈建議組建一隻至少3人的小隊。
+Click on the Altar to summon	點擊祭壇以召喚
+but make sure to use	，但請務必提前使用
 Look for |cRXP_PICK_Fel Rifts	尋找 |cRXP_PICK_邪能裂隙
 Talk to the |cRXP_PICK_Rift	與 |cRXP_PICK_裂隙
 You may have to repeat this a few times until it returns with the	你可能需要重複幾次，直到它返回並帶來
 Talk to the |cRXP_PICK_Otherwordly Portal	與 |cRXP_PICK_異界之門
+to turn it into a	將其變成
 Talk to it and send your |cRXP_FRIENDLY_Explorer Imp	與其對話並讓你的 |cRXP_FRIENDLY_探險小鬼
+on |cRXP_ENEMY_Skeletal Flayers	為止，對|cRXP_ENEMY_
 Turn in your |cRXP_LOOT_Plagued Soul Shards	在冰風崗向|cRXP_LOOT_ 普拉吉克·竊碎
 Ensure you have the following abilities trained, and considering bringing a healer as you need to kill a level 56 elite	請確保你已經訓練了以下技能，並考慮組織一個治療者，因為你需要擊殺一個56級精英怪
-for your	你的
+Before clicking the |cRXP_PICK_Altar	在點擊|cRXP_PICK_ 祭壇
+as you are about to take substantial damage upon clicking the |cRXP_PICK_Altar	，因為在點擊|cRXP_PICK_ 祭壇
 Note: The |cRXP_FRIENDLY_Wandering Swordsman	註釋|cRXP_FRIENDLY_：
 After turning in the three |cRXP_LOOT_Severed Heads	交上三顆|cRXP_LOOT_ 砍下來的腦袋
 During combat it'll give you a nice thumpin' which will turn the |cRXP_LOOT_Skull-Shaped Geode	戰鬥中它會給你狠狠一擊，這將把 |cRXP_LOOT_頭骨形晶簇
+You have to burst the	你必須快速擊殺
+since he regains health every few seconds	因為它每幾秒就會恢復生命值
 Alternatively you can kill |cRXP_ENEMY_Crushridge Ogres	或者你也可以在奧特蘭克山脈擊殺|cRXP_ENEMY_
 It is located at the bottom of the sunken ship. Swim through the large hole at the very bottom to get to it	它位於沉船的底部。從最底部的巨大破洞游進去即可找到它
 Stay at maximum range to avoid aggroing	保持在最遠距離以避免引到
 They can be found in the South-Eastern area of Swamp of Sorrows	它們可以在悲傷沼澤的東南區域找到
+You may also buy the	你也可以從拍賣行購買
+at the |cRXP_PICK_Gong	敲擊|cRXP_PICK_銅鑼
 This will spawn a |cRXP_ENEMY_Witherbark Goliath	這會召喚一個|cRXP_ENEMY_枯木巨魔
 Before you head out to Thousand Needles, ensure you have the following (their strength doesn't matter)	在前往千針石林之前，確保你有以下內容（它們的強度無關緊要）
+on the |cRXP_ENEMY_Combat Dummy	|cRXP_ENEMY_施放
 To complete this quest you will need to summon and kill a lvl 50 elite golem with around 12k hp. It's possible to solo however I'd recommend finding a group. In order to summon the golem you need to collect 4 parts from the Slag Pits in Searing Gorge. However you don't need to collect them if you can find someone else to summon the boss for you. In that case you can skip straight to step 13	要完成此任務你需要召喚並擊殺一個擁有約1.2萬生命值的50級精英魔像。雖然可以單刷但建議組隊完成。為了召喚該魔像你需要從灼熱峽谷的熔渣之池收集4個部件。不過如果你能找到其他人幫你召喚該首領則無需收集這些部件。在這種情況下你可以直接跳到第13步
 You will need to kill a hard hitting lvl 46 elite mob. Look for a group if you're not level 50	你需要擊殺一個傷害極高的46級精英怪。如果你還沒到50級建議尋找隊伍
+Kill |cRXP_ENEMY_Blackrock Orcs	在黑石要塞擊殺|cRXP_ENEMY_黑石獸人
 Head to the	前往
 Once there, type "/salute" in your chatbox. This will summon a	到達後，在聊天框輸入"/敬禮"。這將召喚一個
 Look for a |cRXP_FRIENDLY_Wandering Swordsman	在整個希利蘇斯尋找一名|cRXP_FRIENDLY_
@@ -29802,9 +31412,12 @@ Talk to the |cRXP_FRIENDLY_Wandering Swordsman	與 |cRXP_FRIENDLY_漫遊的劍�
 You will be instantly teleported to a small platform and the encounter will begin against	你將被立即傳送至一個小型平臺上，隨後與
 It will cast abilities that look like [Cleave]. When you see those animations quickly move away from them	它將施放看起來像順劈的技能。當你看到那些動畫時快速遠離它們
 When he casts [Thundering Stomp] you MUST move to one of the small edges sticking off the platform, otherwise you'll be knocked off	當他施放雷霆踐踏時，你必須移動到平臺邊緣的小突起處，否則你會被擊飛
+It is also recommended you run the	建議你也使用
+rune as you will be killing adds throughout the fight	符文，因為你將在整個戰鬥中擊殺小怪
 Defeat |cRXP_ENEMY_Khonsu	擊敗 |cRXP_ENEMY_孔蘇
 Once you are successful, accept and turn in the quest	一旦你成功了，接受並交任務
 Head to southern Tanaris along the coastline	沿著海岸線前往塔納利斯南部
+to increase you swim speed for the next 4 min.	來提升游泳速度，持續4分鐘。
 NOTE: THERE IS NO ARROW FOR THIS STEP!	註釋：此步驟沒有箭頭！
 You must now swim south to the remote island and talk to |cRXP_FRIENDLY_Sebastian Jurgens	你現在必須向南游到那座偏遠的小島並與|cRXP_FRIENDLY_ 塞巴斯蒂安·尤爾根斯
 Return to |cRXP_FRIENDLY_Sebastian Jurgens	再次返回南方遠島找 |cRXP_FRIENDLY_塞巴斯迪安·尤根斯
@@ -29812,45 +31425,89 @@ Follow |cRXP_FRIENDLY_Sebastian Jurgens	跟隨 |cRXP_FRIENDLY_塞巴斯迪安·�
 FIND A GROUP TO HELP YOU WITH THIS! YOU MUST HAVE AT LEAST A TANK AND A HEALER HELP YOU!	找一個小隊來幫你！你必須至少有一個坦克和一個治療！
 Buy 3 stacks of	購買3組
 If you fall down, just run out the cave normally to the quest turn in	如果你掉下去了，直接正常跑出洞穴去交任務即可
+for a level 15 quest later. You can unlearn it afterwards	。你可以在完成之後遺忘該專業
 Pick 5 Earthroot off the ground for a level 15 quest later	從地上採集5個地根草用於之後的15級任務
 Once you have 50c worth of vendor trash, buy 10	一旦你攢夠價值50銅的垃圾物品，就去買10瓶
 You don't need to train any spells	你不需要訓練任何法術
 This will allow you to make |T135248:0|t[Rough Sharpening Stones] which increase melee hits by +2 Damage. This is very significant early on	這能讓你製作 |T135248:0|t[劣質磨刀石] 使你的近戰傷害增加 2，在早期非常有用
 This will allow you to make |T135255:0|t[Rough Weightstones] which increase melee hits by +2 Damage. This is very significant early on	這能讓你製作 |T135255:0|t[劣質平衡石] 使你的近戰傷害增加 2，在早期非常有用
-Buy up to 20	購買最多20個
+and equip it	並裝備它
+until you're down to 1 Silver	，直到只剩1銀幣為止
+If you loot any	將任何拾取到的
+turn them into	製作成
+Remember to make	記住將任何拾取到的
+if you picked up a	[劣質的石頭]
 Follow the path through middle to explore Jasperlode Mine	沿中路前進，探察玉石礦洞
 Exit Jasperlode Mine as soon as the objective completes	任務目標完成後立即退出玉石礦洞
+as a minimum. Do not train excess abilities. Save your money	。不必學習多餘技能，省錢為主
+for your Off-Hand	作為副手武器
 Grind until you have 31s 29c+ of vendorables/money. This is for Thrown, 2h Mace and 2h Sword training. It's also for to buy a level 3 Throwing Weapon, and flying to Stormwind soon	刷怪直到你擁有價值 31 銀幣 29 銅幣以上的可出售物品/金幣。這些錢用於學習投擲武器、雙手錘和雙手劍技能，同時還需要購買一把 3 級投擲武器，並且很快要飛往暴風城
+. Equip it	並裝備它
 Train 2h Swords if you have enough money. You must save 20s for later	如果你有多餘的金幣就學習雙手劍。你必須留出20銀備用
 Train 1h Swords as well if you still have money	如果還有餘錢，建議一併學習單手劍技能
+and equip it in your Main-Hand	並裝備在主手
+as your reward. Equip it	作為獎勵。裝備它
 Grind en-route. Try to level your Staff skill for later	沿路殺怪升級。儘量把你的法杖技能練起來，之後會用到
 Get on the Tram once it arrives. Get off on the other side and look for |cRXP_FRIENDLY_Monty	電車到達時上車。到站後下車，去中間平臺找|cRXP_FRIENDLY_
+while waiting	並製作
+as your reward. Equip it in your Off-Hand	作為獎勵。裝備在副手
+. Aim to have about 10	. 目標是湊齊大約 10個
+and 20	和 20個
 Check to see if it's available and buy it if you can. If you can't afford it, then grind money from the nearby |cRXP_ENEMY_Tunnel Rats	檢查是否有貨並在能買的情況下購買。如果你買不起，可以在附近的|cRXP_ENEMY_隧道老鼠
+along with 2	以及2條
+. Equip it when you are 15	，15級時裝備它
 Unequip your Body Armor, Shirt, Pants and Boots en-route. You will vendor them	途中卸下你的護甲、襯衣、褲子和靴子，你會把它們賣給商人
 Equip any Cloth Armor you loot off the	裝備你從
-Buy up to 10	購買最多10個
-Buy up to 15	購買最多15個
-Buy up to 10 more	再買最多10瓶
+if you trained	如果你學習了
+reward. Save it for later	作為獎勵。之後需要
+Choose	選擇
+as your reward. Don't worry if you can't equip it yet, you will train 2H Maces very soon!	作為獎勵。不必擔心現在裝備不了，馬上就能學雙手錘了！
+now if you didn't earlier	裝上
+and equip it in your Main-Hand. Equip the	並裝備在你主手。副手裝備
+from earlier in your Off-Hand	（之前獲得的）
+. Equip it when you're level 11	。在11級時裝備
 patrols the outer ring of Ironforge near the Auction House	在拍賣行附近沿著鐵爐堡外環巡邏
+. Buy any	。購買任何
+If you aren't able to acquire a	如果你無法獲得
+buy a	就購買
+and equip it when you are 15	在15級時裝備
+if you can afford it or something better from the Auction House	或者從拍賣行買更好的裝備
 Buy water if needed	需要的話購買水
 Level |T136065:0|t[Herbalism] to 15. Collect 5 |T134187:0|t[Earthroot] for a future quest	把 |T136065:0|t[草藥學] 升到15級。收集 5 |T134187:0|t[地根草] 供後續任務使用
+as you need	根據需要
 Enter the Moonkin Cave	進入梟獸洞穴
-Buy 40	購買40
 Follow the road to Bashal'Aran	沿路前往巴莎蘭
 Follow the road south and look for nearby	沿路南行並尋找
 Follow the road north and look for nearby	沿路北行並尋找
+You will level	小蛋
+to 10 later using	把
 Be careful of |cRXP_ENEMY_Thistle Bears	小心 |cRXP_ENEMY_薊熊
+and your	和
+to make Herb Baked Eggs. Do this until your Cooking has reached level 10	來製作草藥烘蛋。把烹飪練到10級
+while waiting for the boat to Menethil Harbor	等級
+if in stock	就購買
+. Aim to have about 40	. 目標是湊齊大約 40 個
+and 40	和 40個
+along with 1	以及1條
+. Equip it when you are 15 if you aren't already	。15級時裝備它
 Do NOT sell |T133884:0|t[Murloc Eyes], |T135997:0|t[Goretusk Snouts], |T134341:0|t[Goretusk Livers] or |T133972:0|t[Stringy Vulture Meat]	不要出售|T133884:0|t|T135997:0|t[魚人的眼球]、|T134341:0|t|T133972:0|t[血牙野豬的頭]、|T134341:0|t|T134341:0|t[血牙野豬的肝]或|T133972:0|t|T133972:0|t[禿鷲肉條]
+Level up your	用你之前打到的
+using the	[大塊野豬肉]
+you farmed earlier. Level it to 10 ideally	儘量升到10級
 It will be faster this way so you don't need to swim for a longer time	這樣會更快，你就不用遊那麼久了
 Enter the wrecked Silver Dawning ship through the broken hull on the bottom. Make sure you have a full breath bar before diving down and entering	從破損船底進入 “銀色清晨號”。潛入前確保你的呼吸條已滿
 Enter the wrecked Mist Veil ship through the broken hull on the bottom. Make sure you have a full breath bar before diving down and entering	從破損船底進入 “迷霧之紗號”。潛入前確保你的呼吸條已滿
 patrols Ameth'Aran	在亞米薩蘭巡邏
 patrols Ameth'Aran. She has a long respawn timer and if she isn't up right now, you may skip this step	在亞米薩蘭廢墟巡邏。她的刷新時間很長，如果現在還未出現，可以直接跳過這步
+You need to save 10	你需要保留 10個
+class quest later	職業任務用
 Stay on the upper section. If the |cRXP_LOOT_Death Cap	待在上層區域。如果上側盡頭沒有 |cRXP_LOOT_毒帽蘑菇
 Don't face your back to the center! |cRXP_ENEMY_Stormscale Wave Rider's	不要背對中間！|cRXP_ENEMY_雷鱗御浪者
-Be aware of |cRXP_ENEMY_Raging Reef Crawlers	的|cRXP_ENEMY_ |T132152:0|t[痛擊]
-Be aware of |cRXP_ENEMY_Greymist Oracles	|T136048:0|t[閃電箭] |cRXP_ENEMY_傷害，他們還會使用
 If the |cRXP_ENEMY_Encrusted Tide Crawlers	如果|cRXP_ENEMY_硬殼潮行蟹
+in the Auberdine Moonwell	使用
+can	可以
+you for 6 seconds	你持續6 秒
+and a 3 second	和3秒的
 Move to the Bonfire in the center of the camp to summon	移動到營地中央的篝火處以召喚
 This can be completed INSIDE and OUTSIDE of Wailing Caverns	此任務可以在哀嚎洞穴副本內或副本外完成
 can spawn in a few locations	可能會在幾個地點刷新
@@ -29859,64 +31516,139 @@ Use the |T135229:0|t[|cRXP_LOOT_Glowing Shard	使用 |T135229:0|t[|cRXP_LOOT_發
 is not always inside his cave, and may patrol down the path to the lower grounds	不總是在他的洞穴內，也可能沿著通往下層地面的小路巡邏
 is a level 20 Elite	是一個20級精英
 are only found inside the Caves. It is recommended you don't enter the northeastern cave, and just kill them in the 2 other Mini-Caves	只出現在洞穴內。不建議進東北方那個洞穴，去另外2個小洞裡殺就行
+if it's an upgrade	如果它是裝備升級的話
+in your Mainhand when you are 21 and	，並在副手裝備
 Use |T134269:0|t[|cRXP_LOOT_Captain Sander's Treasure Map	使用 |T134269:0|t[|cRXP_LOOT_杉德爾船長的藏寶圖
 Jump into the Lake. Be aware of the patrolling Elite |cRXP_ENEMY_Lake Thresher	跳進湖裡。注意水中巡邏的精英|cRXP_ENEMY_
 Skip this step if you have something better	如果你有更好的裝備，就跳過此步
+Be careful. He can cast	小心。他能施放
+. Use your	。如果需要的話，使用你的
+cast Rejuvenation (Heal) and	會施放回春術（治療），而
+are tanky	則比較抗打
 These mobs flee. Be careful not to double pull	這些小怪會逃跑，小心不要拉太多隻
+Be very careful. Kill the patrolling	小心。在拉怪之前，先擊殺巡邏的
+you just killed. Otherwise you may bodypull additional burning blade mobs	。否則你可能會引到額外的火刃怪
 Kill the imp first.	先擊殺小鬼
 Jump onto the rock. Perform a Logout Skip by positioning your character until it looks like they're floating, then logging out and back in	跳上岩石。通過調整角色位置使其看起來像在漂浮，然後登出再登入，執行登出跳過
+in the Rogue's Quarter. Buy a	對話。從他那裡
 Perform a jumping Logout Skip by jumping off something in the cave, then pressing your Camp macro	在洞穴裡找個高處跳下，在跳躍過程中按下你的/camp宏，執行跳躍登出跳過
 CLICK HERE for a guide	點擊此處查看指南
 CLICK HERE for the macro	點擊此處查看宏
 To create a macro, type /macro ingame. Click "New", give it a name, then copy paste "/camp" into the box. Drag the new macro onto your Action Bars	要創建宏，在遊戲裡輸入/macro，點“新建”，起個名字，然後把/camp複製粘貼到文本框裡，再把新建的宏拖到動作條上
+Save up your	保存你的
+. This will allow you to create a wand later	。後續製作魔杖需要
+You need	你需要
+for this quest	來完成這個任務
+. They are higher level	。它們的等級更高
+. This will be used to make your wand later	，這些將用於稍後製作你的魔杖
+You can talk to	你可以從外面或碉堡的頂部與
+from outside or on top of the bunker	對話
+for your wand. This is the last chance to get enough before Silverpine Forest	用於製作你的魔杖。這是進入銀松森林前收集足夠數量的最後機會
+as you won't need it	因為你不會再用到它
 Make sure you stay on the road. Otherwise you may aggro high level mobs	務必沿著道路前進，否則可能會引到高等級怪物的仇恨
+Buy a lot of	購買大量
 You won't be able to buy more for a while!	接下來一段時間內將無法繼續購買！
+Go to the southern islands if you're not almost done with this quest at this point. Many	如果任務進度還不夠的話，前往南方島嶼。
+can be found there	龍蝦人
 You can talk to him from outside the hut	你可以站在小屋外面與他對話
 This will start a 45 minute timer for the quest. Do NOT go AFK or log out for the next 15 minutes	這將為該任務開始一個 45 分鐘倒計時。在接下來的 15 分鐘內請不要離開（AFK）或退出遊戲
 This item has a 30 minute timer, so be sure to be quick	這個物品有30分鐘倒計時，務必快速行動
+from the follow-up of this quest, you can skip it if you want	如果你想的話可以跳過
 Make sure you are full health/mana before starting this quest!	確保你在開始任務前滿血滿藍！
+Be careful! Clear the entire front area of the barn and pull the	小心！清空谷倉前的整個區域，將
+outside one by one.	逐個拉到外面。
+Be careful if	小心，如果
+is up, SHE WILL KILL YOU! She has a 130 damage shield on a 15s cooldown, and 110 damage instant shock ability	活躍，她會殺死你！她有一個15秒冷卻、130傷害的盾牌和110傷害的瞬時衝擊能力
+are up to level 16 and have a 5 second melee range stun ability	等級高達16級，擁有5秒冷卻的近戰範圍眩暈能力
 Jump onto the wooden wheel. Perform a Logout Skip by logging out and back in. If you don't manage to do this, run back to The Sepulcher	跳躍到木輪上，通過登出再登入執行返回角色選擇跳過。如果你沒有成功就跑回瑟伯切爾
+.Buy a	對話。
 They are extremely cheap, buy as many as you want	它們非常便宜，想買多少買多少
+from him for your off-hand.	|T135343:0|t[戰士闊劍]作為你的副手武器
+Be careful! His melee hits deal a lot of damage and he is protected by a	注意！他的近戰攻擊傷害非常高，而且他還受到一名
+. They can net you and shoot at you from ranged distance	的保護。他們可以對你施放投網，並在遠程對你進行射擊
 Avoid going into the mine. Mobs are easily double pulled and there is little room for escape	避免進入礦洞。容易一次引到兩隻小怪，幾乎沒有逃脫空間
+can execute. Stay above 20% health	可以斬殺。把血量保持在20% 以上！
+You can also grind until your	你也可以繼續刷怪直到
+is back up	CD轉好
+He has a chance of spawning every time a	每次擊殺一個
+has a chance of spawning every time a	半人馬
 Do NOT set your hearthstone!	不要綁定你的爐石！！
+Be careful! These mobs are tougher than they look and are easily double pulled.	注意！這些怪物實際強度高於外觀，且極易同時引到兩隻。
+which deals a high amount of damage!	造成大量傷害！
 Jump the rock on the right. Perform a Logout Skip by positioning your character until it looks like they're floating, then logging out and back in	跳上右邊的岩石。通過調整角色位置使其看起來像在漂浮，然後登出再登入，執行登出跳過
 Clear out the area befor you pull her. Be careful, she can web you for 10 seconds!	開怪之前先清理乾淨周圍的雜兵。千萬小心，她會把你網住整整 10 秒！
 Jump onto a yellow mushroom. Perform a Logout Skip by jumping into the air and simultaneously logging out and back in. Run back to Sun Rock Retreat if you don't succeed	跳躍到一個黃色蘑菇上，通過登出再登入執行返回角色選擇跳過。如果你沒有成功就跑回烈日石居
 This quest does not need to be completed now	該任務現在不需要完成
 Jump onto the tent. Perform a Logout Skip by logging out and back in. Run back to Orgrimmar if you don't succeed	跳躍到帳篷上，通過登出再登入執行返回角色選擇跳過。如果你沒有成功就跑回奧格瑞瑪
 [RARE] Check for |cRXP_ENEMY_Gug Fatcandle	[稀有] 查看|cRXP_ENEMY_大蠟燭伽格
+Channel	對北郡葡萄園各處的火焰使用
+on the fires throughout the Northshire Vineyards	並引導
 [RARE] Check for |cRXP_ENEMY_Narg the Taskmaster	[稀有] 檢查|cRXP_ENEMY_監工納爾格
 When the 20-second timer expires (20 seconds after accepting the ride), log out and then back on whilst on the |cRXP_FRIENDLY_Stormwind Charger	等20秒計時器結束（接受飛行後的20秒），在乘坐 |cRXP_FRIENDLY_暴風城戰馬
 Use the |T134939:0|t|cRXP_LOOT_[Gold Pickup Schedule]	使用 |T134939:0|t|cRXP_LOOT_[採金日程表]
 This may spawn hostile	這可能會刷新敵對
+Stay near |cRXP_FRIENDLY_Lord Darius Crowley	靠近|cRXP_FRIENDLY_達利烏斯·克羅雷領主
+(Passive Aura: Greatly increases haste, health regeneration, and resource regeneration)	（被動光環：大幅提高急速、生命恢復和資源恢復）
+Use your |cRXP_FRIENDLY_Gilnean Mastiff	如果需要的話，使用你的|cRXP_FRIENDLY_吉爾尼斯巨犬
+spell to help locate |cRXP_ENEMY_Bloodfang Lurkers	技能來幫助定位|cRXP_ENEMY_血牙潛伏者
 If you lose your |cRXP_FRIENDLY_Gilnean Mastiff	如果你丟失了你的|cRXP_FRIENDLY_吉爾尼斯巨犬
 If you fail this, talk to |cRXP_FRIENDLY_King Genn Greymane	如果失敗了，請與 |cRXP_FRIENDLY_吉恩·格雷邁恩國王
+(Passive Aura: Greatly increases haste, health regen, and mana regen)	（被動光環：大幅提高急速、生命恢復和法力恢復）
 Press "Escape" on your keyboard to skip the cinematic	按鍵盤上的"Escape"鍵並可跳過過場動畫
 Herbing Herbs and Mining Veins provides XP. Only gather resources in your direct path	採集草藥和礦脈可以獲得經驗值。只採集你路徑上的資源
 Herbing Herbs provides XP. Only gather resources in your direct path	採集草藥可以獲得經驗值。只採集你路徑上的資源
 Mining Veins provides XP. Only gather resources in your direct path	採集礦脈可以獲得經驗值。只採集你路徑上的資源
 If you cannot do this, type /reload in chat	如果無法完成，請在聊天中輸入 /reload
 Avoid |cRXP_ENEMY_Koroth the Hillbreaker	避開 |cRXP_ENEMY_崩山者克洛斯
+Run into the road to get stuck in a	跑到路上，觸發
+and summon the |cRXP_ENEMY_Dark Scout	並召喚出|cRXP_ENEMY_黑暗斥候
+to distract the	來吸引
+to become	進入
+Whilst	在
+, you can cast most spells. The	狀態下，你可以施放大多數法術。
+breaks upon entering combat	會在進入戰鬥後解除
+NOTE: |cRXP_ENEMY_Mountain Mastiffs	注意：|cRXP_ENEMY_山地獒犬
+detection	偵測能力
 He patrols between the outside of the house and the upstairs inside the house	他在房屋外部與房屋內部的樓上之間巡邏
+(Ranged instant: Stuns for 4 seconds and deals damage)	（遠程瞬發：眩暈4秒並造成傷害）
 He patrols between the doors of his house	他在自家房門之間巡邏
 You won't have an arrow to follow during this as you may be teleported to a random location of Gilneas. Follow |cRXP_FRIENDLY_Prince Liam Greymane	在這個任務中你不會有箭頭可跟隨，因為你可能被傳送到吉爾尼斯的隨機所在地區。請緊跟|cRXP_FRIENDLY_利亞姆·格雷邁恩王子
 Follow |cRXP_FRIENDLY_Prince Liam Greymane	跟隨|cRXP_FRIENDLY_利亞姆·格雷邁恩王子
+on your |cRXP_FRIENDLY_Gilnean Militia	吉爾尼斯徵兵|cRXP_FRIENDLY_
 Enter an |cRXP_FRIENDLY_Emberstone Cannon	進入一輛|cRXP_FRIENDLY_燼石大炮
 Defeat |cRXP_ENEMY_Lady Sylvanas Windrunner	將|cRXP_ENEMY_希爾瓦娜斯·風行者
 Follow |cRXP_FRIENDLY_Tobias Mistmantle	跟緊 |cRXP_FRIENDLY_托比亞斯·密斯特曼託
 Follow him until he hides in the water inside the Cathedral, then Wait out the RP	跟隨他直到他躲進教堂內的水中，然後等待劇情動畫完成
 If |cRXP_FRIENDLY_Tobias Mistmantle	如果|cRXP_FRIENDLY_托比亞斯·密斯特曼託
+to scare away |cRXP_ENEMY_Putrescent Maggots	來驅趕|cRXP_ENEMY_
 Do NOT let the |cRXP_FRIENDLY_Glaive Thrower	千萬不要讓 |cRXP_FRIENDLY_投刃車
 NOTE: This Quest is on an independant timer, meaning you will have to wait up to 5 minutes to be able to enter the	注意：此任務有獨立計時器，您最多需要等待5分鐘才能進入
 After |cRXP_FRIENDLY_Lorna Crowley	在 |cRXP_FRIENDLY_羅娜·克羅雷
+5 times on an |cRXP_FRIENDLY_Injured Draenei	5次，目標為你身旁的|cRXP_FRIENDLY_受傷的德萊尼
 may patrol slightly	可能會稍微巡邏
+. They're scattered all around the starting zone	。他們分散在整個新手區域各處
+on |cRXP_ENEMY_Nestlewood Owlkins	|cRXP_ENEMY_引導
+proc, then cast	觸發，然後施放
+. Repeat this twice	。重複兩次
+on a |cRXP_ENEMY_Training Dummy	施放|cRXP_ENEMY_暗言術：痛
 Swim north up the river	沿著河向北遊
+you see along the way. Skip this step once you get to the top of the river, you'll complete it later	使用。到達河流上游後跳過此步驟，稍後會完成
 Keep an eye out for a	留意一下
+While they are in combat, cast	趁他們戰鬥時，對他們施放
+on them, then accept the quest	，然後接任務
 Ensure to die near the pond close to the mountain side	確保死在靠山一側的池塘附近
 Try to finish near Azure Watch	儘量在碧藍崗哨附近完成
 Skip this step if you are already close to Azure Watch	如果你已經離碧藍崗哨很近了，就跳過這一步
 Carefully drop down the side of the mountain here	沿著山邊小心下落
+Follow	跟隨
+. He will buff you with	。他會為你施加
+which grants 150% increased swim speed and water breathing	，使你的游泳速度提高150%，並獲得水下呼吸效果
+If a |cRXP_ENEMY_Murloc	如果有 |cRXP_ENEMY_魚人
+which grants increased movement speed and invisibility	，使你獲得移動速度提高和隱身效果
 Travel to western Azuremyst Isle	前往秘藍島西部
+at the naga flag	|T132288:0|t[樹偽裝工具包]
+Be aware as |cRXP_ENEMY_Rockjaw Scavengers	注意：|cRXP_ENEMY_石顎拾荒者
+(Deals damage, but gives you a |cRXP_LOOT_Priceless Rockjaw Artifact	（造成傷害，但會給你一個|cRXP_LOOT_無價的石顎穴居人神器
 Stay close to |cRXP_FRIENDLY_Soothsayer Mirim'koa	保持靠近 |cRXP_FRIENDLY_占卜者米里姆庫亞
 Stay close to |cRXP_FRIENDLY_Soothsayer Rikkari	保持靠近 |cRXP_FRIENDLY_占卜者裡卡卡利
 Stay close to |cRXP_FRIENDLY_Soothsayer Shi'kala	保持靠近 |cRXP_FRIENDLY_占卜者史卡拉
@@ -29924,6 +31656,7 @@ When the 26-second timer expires (26 seconds after accepting the ride), log out 
 If you do it before the timer expires you may logout skip to New Tinkertown or back to Coldridge Valley. If this happens, travel to Kharanos normally	如果在計時器過期前執行，你可能會登出跳過到新工匠鎮或回到寒脊山谷。如果發生這種情況，請正常前往卡拉諾斯
 Type /sit in front of the |cRXP_FRIENDLY_Sanitron 500	在 |cRXP_FRIENDLY_淨化者500型
 If your |cRXP_FRIENDLY_GS-9x Multi-bot	如果你的|cRXP_FRIENDLY_GS-9x多功能機器人
+3 times	3次
 You won't aggro the sleeping |cRXP_ENEMY_Rockjaw Fungus-Flingers	這些睡著的|cRXP_ENEMY_石顎真菌投擲者
 [RARE] Check for |cRXP_ENEMY_Great Father Arctikus	[精良] 留意 |cRXP_ENEMY_霜鬃長老
 Make sure you die in a spot that is east/southeast of where |cRXP_FRIENDLY_Mountaineer Valgrum	確保你死在|cRXP_FRIENDLY_巡山人沃格姆
@@ -29931,10 +31664,14 @@ Make sure you die in a spot that is east/southeast of where |cRXP_FRIENDLY_Mount
 Travel up the mountain, then carefully drop down toward	沿山路向上走，然後小心地向下靠近
 This will make |cRXP_ENEMY_Mangeclaw	這會讓 |cRXP_ENEMY_癩爪
 You might have to wait for the train to arrive at the station.	你可能需要等待火車抵達車站。
+5 times on a |cRXP_FRIENDLY_Wounded Sentinel	施放|cRXP_FRIENDLY_快速治療
+5 times on a	施放
+3 times on the	然後
 Enter the Cave then wait for |cRXP_FRIENDLY_Tarindrella	進入洞穴然後等 |cRXP_FRIENDLY_塔琳德拉
 Jump off the Tree. You have a slowfall buff so you won't die	從樹上跳下。你擁有緩落增益效果，不會因墜落而受到傷害
 You will get more opportunities to complete this later	你稍後還會有機會來完成這個任務
 Get low health once almost complete. You will deathskip after	在快完成時把血量壓到很低，之後你會用“死亡傳送”回去
+to kill |cRXP_ENEMY_Grellkin	擊殺洞穴內的|cRXP_ENEMY_
 Kill any type of |cRXP_ENEMY_Furbolg	在前往 |cRXP_ENEMY_奧本·怒爪
 Follow the path deeper into the Ban'ethil Barrow Den. Run across the bridge on the upper floor	沿著小路深入班尼希爾獸穴，然後穿過上層的那座橋
 You can also talk to the |cRXP_FRIENDLY_Sentinel Huntress	你也可以與 |cRXP_FRIENDLY_女獵手哨兵
@@ -29942,25 +31679,43 @@ Go down to the bottom level	前往底層
 Head to the big central room	前往中央大廳
 Go up into the central platform, run across the bridge east	進入中央平臺，然後東行過橋
 Run across the bridge on the other side and wait until the locked door opens itself	跑到另一邊的橋上，等鎖著的門自己打開
+on |cRXP_ENEMY_Rageclaw	怒爪|cRXP_ENEMY_
 Follow the path up the ramp to the cave at the top of the mountain	沿著坡道向上走，前往山頂的洞穴
 is on the bottom level of the cave	在洞穴下層
 patrols throughout Lor'danel	在洛達內爾各處巡邏
+next to the altar then defend it	然後保護它
+Defend the	保護
+against the attackers	並抵抗來襲的敵人
 Escort	護送
+to kill	擊殺
 Mount the	騎上
+to burn Shatterspear buildings	來燒燬碎矛建築
 Swim to the |cRXP_PICK_Devouring Artifact	遊向水下的|cRXP_PICK_
 They look like small plants	它們看起來像小植物
+to transform into a Panther	來變身成黑豹
 Head to |cRXP_ENEMY_Foreman Balsoth	前去找 |cRXP_ENEMY_工頭巴爾索斯
 Note if you take fall damage you will lose the Panther buff	注意：如果你受到墜落傷害，黑豹形態的增益效果就會消失
 If you cannot do this head back and talk to	如果你做不了，返回並與
+to transform into a Panther again	再次變身成黑豹
+Sneak up to	潛行到
+all the way up the scaffolding. Wait out the RP again	身旁，爬上腳手架。再次等待劇情完成
 Avoid |cRXP_ENEMY_Faceless Ones	避開 |cRXP_ENEMY_無面者
+on a |cRXP_ENEMY_Whitetail Stag	白尾鹿|cRXP_ENEMY_、
 Talk to |cRXP_FRIENDLY_Orseus	與|cRXP_FRIENDLY_ 奧修斯
+on |cRXP_ENEMY_Grizzled Thistle Bears	灰斑薊熊|cRXP_ENEMY_、
+at the |cRXP_PICK_Devouring Artifact	使用|cRXP_PICK_ |T133749:0|t[予生者幼苗]
 Exit the cave and head to the terrace above the entrance	出洞後前往入口上方的平臺
 Travel to the The Master's Glaive and use the	並使用
 You must pay them to receive the clues!	你必須付錢才能獲得線索！
+at the back of Jangolode Mine	使用
 Head to the |cRXP_ENEMY_Thugs	到農舍後面找 |cRXP_ENEMY_暴徒
+on a |cRXP_ENEMY_Overloaded Harvest Golem	過載的麥田傀儡|cRXP_ENEMY_
+next to the |cRXP_FRIENDLY_Homeless	無家可歸的暴風城平民|cRXP_FRIENDLY_
+while inside Mortwake's Tower	使用
 Run passed the |cRXP_ENEMY_Mercenary	跑過塔樓前面的 |cRXP_ENEMY_傭兵
 Head to the top of the tower and wait out the RP	前往塔頂，等劇情演出結束
 Head to the center of Moonbrook and wait out the RP	前往月溪鎮中心，等待劇情演出結束
+while inside the Deadmines instance	使用
 Head to the back of the Silver Stream Mine	前往銀溪礦洞深處
 Some |cRXP_ENEMY_Loch Buzzards	有些 |cRXP_ENEMY_洛克鷲
 Travel toward the	前去找
@@ -29969,6 +31724,7 @@ Remain at the Caravan and protect |cRXP_FRIENDLY_Huldar	留在車隊，保護|cR
 Explore the Artifacts of the Excavation Site	探索挖掘場中的文物
 Clear your way to the back of the Cave	前往洞穴深處，一路清怪
 Skip this step if you are not being offered this quest	如果你沒有接到這個任務，請跳過此步驟
+from her. Equip when you are level 21	從她那裡。在達到21級時裝備上
 Travel to the Lakeshire graveyard	前往湖畔鎮的墓地
 Use the |T134944:0|t|cRXP_LOOT_[Dirt-Stained Scroll]	使用 |T134944:0|t|cRXP_LOOT_[覆泥的卷軸]
 Avoid pulling the |cRXP_ENEMY_Canyon Ettins	避免引到在該區域巡邏的|cRXP_ENEMY_峽谷雙頭魔
@@ -29979,17 +31735,21 @@ Avoid the |cRXP_ENEMY_Blackrock Worg Captain	避開|cRXP_ENEMY_黑石狼騎首�
 Make sure your Guardians teleport down when you jump down	確保你跳下去時，你的守護者也會傳送下來
 Click the |cRXP_PICK_Chain Lever	點擊內部地面上的 |cRXP_PICK_鐵鏈控制桿
 Manually leave the boat when the timer completes	計時結束後手動離開船隻
-Avoid	避開
 Press "Shift+P" to open your Mount tab	按下"Shift+P"打開坐騎標籤頁
+Drag the	將
+onto your Action Bars	拖到你的動作條上
 You can mount normally with the item, but cannot be	你持有物品時可以正常騎乘，但無法處於
+You can mount normally with the item and fly in	下飛行，同時保持
+whilst	狀態
+Click off the	點擊取消
 Avoid |cRXP_ENEMY_Blackrock Wardens	避開|cRXP_ENEMY_黑石典獄官
 Be careful as |cRXP_ENEMY_Shadowhide Assassins	注意|cRXP_ENEMY_暗皮刺客
-Whilst in the |cRXP_FRIENDLY_Bravo Company Siege Tank	乘坐|cRXP_FRIENDLY_B連圍攻坦克
 This will immediately phase you out of the phase with |cRXP_ENEMY_Blackrock Invaders	這會立即將你從|cRXP_ENEMY_黑石入侵者
 Wait out |cRXP_ENEMY_Grand Magus Doane	等待|cRXP_ENEMY_大魔導師杜內
 Defeat |cRXP_ENEMY_Darkblaze	在劇情結束後|cRXP_ENEMY_擊敗
 If you fail, use the |cRXP_PICK_Horn of Summoning	如果失敗，使用地上的|cRXP_PICK_ 召喚號角
 Head inside of the Barn Stable	走進穀倉馬廄
+Damage the |cRXP_ENEMY_Lurking Worgen	將|cRXP_ENEMY_ 潛藏狼人
 If you didn't get credit after the timer expires, abandon "Cry For The Moon" and accept the quest again	若計時結束後未獲得進度，放棄「異想天開」並重新接受任務
 They sometimes vanish for 1-2s in combat	它們在戰鬥中有時會消失1–2秒
 Check for a |cRXP_PICK_Chest	檢查房屋內外是否有|cRXP_PICK_寶箱
@@ -29998,25 +31758,44 @@ Exit the Town Hall	離開議政廳
 patrols the Raven Hill Cemetery	在烏鴉嶺墓地巡邏
 Travel down into the Catacombs. Avoid running over any graves as it will spawn	向下進入地下墓穴。注意避開任何墳墓，否則會刷新出
 Travel through the hole in the wall	穿過牆上的洞
+to weaken him	使用以削弱他
 Exit the Catacombs	離開地下墓穴
 They are stealthed	他們處於潛行狀態
 Make sure you die near the waypoint arrow	確保你在路點箭頭附近死亡
 He spawns next to you and then runs counter-clockwise around the island	他在你身邊刷新，然後逆時針繞島嶼奔跑
 You may have to wait for more to respawn	你可能需要等待更多怪物刷新
+when	施放
+This has a 15 second cooldown. Pull multiple	該技能冷卻時間為15秒。可同時拉取多隻
+simultaneously time to expedite the process	以加快進度
 Take the ride to Razor Hill	乘坐飛行前往剃刀嶺
 Make sure you die near the waypoint or further North of the keep	確保在路點附近或城堡的北面死亡
+to find	來尋找
 You cannot skip this cinematic	你無法跳過這個過場動畫
 Travel to the the waypoint. Do not die until you are there	前往該路徑點。在到達之前不要死亡。
 Use the |T132884:0|t[|cRXP_LOOT_Tainted Arcane Sliver	使用 |T132884:0|t[|cRXP_LOOT_被汙染的奧術薄片
 Use the |T133464:0|t[|cRXP_LOOT_Incriminating Documents	使用|T133464:0|t[|cRXP_LOOT_秘密文件
 Use |T134939:0|t[|cRXP_LOOT_Captain Kelisendra's Lost Rutters	使用 |T134939:0|t[|cRXP_LOOT_凱莉森德拉船長的航海圖
+to interrupt the	打斷
 He patrols around slightly	他會在附近稍微巡邏
+to interrupt	打斷
+(increased damage and attack speed) at low health	(增加傷害和攻擊速度)
 You can keybind the "Active Items" window in RestedXP by pressing escape, then going under Options->Keybindings->RestedXP Guides.	你可以通過按ESC，然後進入選項→快捷鍵→RestedXP指南，來為RestedXP的“激活物品”窗口綁定快捷鍵。
+to increase your speed	來增加你的速度
+Make sure to use your	記得使用你的
+. While in the vehicle you are immune to fall damage	，乘車時免疫摔落傷害
 Follow the instructions shown in the center of your screen	按照屏幕中央顯示的指示操作
 Wait for the short roleplay	等待劇情演出結束
+to see them	來看清它們
 You can ignore the	你可以忽略這些
 Aim for the smaller boats	瞄準那些更小的船
+to heal if needed	來治療
 Wait for the spawn animation (purple circle). He will jump down shortly after	等待刷新動畫（紫色護盾）結束。他很快就會跳下來
+. They can kill you very easily	，他們很容易將你擊殺
+on cooldown and spam	並狂按
+on the corpse of	殘酷主人“裂影”
+next to the first trough	使用
+next to the second trough	使用
+next to the third trough	使用
 He runs in circles around Bloodhoof Village	他在血蹄村周圍不停地跑圈
 Kill them if they resist and attack you	如果它們抵抗並攻擊你，就擊殺它們
 The quest will complete once he is at 90% health	當他的生命值降至90%時任務完成
@@ -30024,28 +31803,84 @@ She might be upstairs. Do not wait for the RP	她可能在樓上。不要等待�
 outside the mine	小夜行蜘蛛
 inside the mine	夜行蜘蛛
 Skip this step if you did not take Enhancement specialization!	如果你沒有選擇增強專精，請跳過此步驟！
+Buy one or two	購買1把或者2把
 can jump you as you're killing	可能會在你擊殺
+attack you	攻擊你
+If you lost your Shredder, mount a	如果你失去了你的伐木機，騎乘1臺
+if your |cRXP_FRIENDLY_Shredder	如果你的|cRXP_FRIENDLY_切割機
 Skip this step if you're not almost done at this point	如果你此時尚未接近完成，請跳過此步驟
 You cannot mount or shapeshift as you do this!	注意執行此操作時無法騎乘或變身！
+Be careful of the	小心
+. You will get launched away if stepped on	。踩到會被彈飛
+to kill an	來擊殺
+to become invisible	來變為隱形
+to summon a new	召喚一個新的
+near	靠近
+Let her give you the	接受她給予的
+at fires and	瞄準火焰和
+(red raptor). He can oneshot you	（紅色迅猛龍），它可以一擊秒殺你。
+whenever he's on fire	時，在他身上著火時使用
+Take the elevator to the upper floor of the building where	乘坐電梯前往
+is located	所在的建築上層
+to increase your movement speed	來提高你的移動速度
+Click	點擊在平臺頂部的
+on top of the platform to weaken her	來削弱她
+at the Northern Vista	使用
+who will assist you with the upcoming quests	，它們將協助你完成後續任務
 will set explosives at the Runestones. Defend him from incoming	會在符文石處安放炸藥。防禦
 You can walk on water for the next 5 minutes	你可以在接下來的5分鐘內在水面行走
 die instantly when in close proximity	在靠近時會立即死亡。
-Use your	使用你的
+again to ride the Turtle if this did not happen automatically	再次對話以乘坐海龜，如果這沒有自動發生
+Looting them will give you the	拾取
+buff for 60 seconds (+20% damage dealt and taken, stacks up to 5 times)	buff，持續60 秒
+and have him run into it	的前面，使其跑進去
+There are multiple	該區域有多個
+in the area. The	。只有
+looking one contains the	那本包含
 Move onto the white circles to move upward	移動到白色圓圈以向上移動
 Move onto the white circle to move upward	移動到白色圓圈以向上移動
+Avoid the rotating ice blasts and the blue circles on the ground. You lose a stack of	避免旋轉冰爆和地上的藍色圓圈。你會失去一層
+when hit each time	當每次被擊中時
+The easiest way to do this is by mimicking	做到這一點的最簡單方法是模仿
+movements	的移動
+Avoid getting hit by the	避免被
+. You lose stacks when they attack you	擊中。當它們攻擊你時，你會失去層數
 can also drop	也有幾率掉落
 This will kill them almost instantly	這會幾乎瞬間殺死他們
+Ignore	別管
+. He will get killed by	，他之後會被
+afterwards	殺掉
+to destroy	摧毀
+to destroy the	摧毀
+from him. Equip it once you are level 21	從他那裡。在21級時裝備它
+instead if you have Assasination or Subtlety specialization	（如果你有刺殺或竊密專精）
+Follow and protect them from	跟隨並保護他們免受
+as they start cutting wood. Loot the	的攻擊。當苦工開始砍木頭時，
+on the ground as it appears	會出現在地上，請立即拾取
 Make sure you are not mounted!	確保你沒有騎乘坐騎！
 This quest may be bugged! Skip this step if this is the case	這任務可能會出bug！卡住的話就跳過這步
+on the green fires	使用
 They are stealthed near the trees	他們潛行在樹叢附近
+at the centre of the cave	使用
+Climb the tower and aim the	爬上塔樓，用
+to chop down	砍倒
 He is located across from the first bridge you run into after entering the cave	他就在進入洞穴後遇到的第一座橋的對面
+at the Smoldering Brazier to summon	來召喚
 Many can be found along the road toward Splintertree Post	沿著通往碎木崗哨的道路走，可以找到很多
+comes out, he hits hard	出現，要小心，他攻擊力很高
 You need to be at the forge in Zoram'Gar Outpost to do this	你需要到佐拉姆加前哨站的熔爐才能進行這個操作
 He patrols around	他會在周圍巡邏
+at the broken wagon	使用
+to fly back to Hellscream's Watch	飛回地獄咆哮崗哨
+when inflicted with	來解除它
+on the Totem Mound and protect it from incoming	並保護它免受來襲的
+They are stealthed! Use	它們處於潛行狀態！使用
+to detect them	來發現它們
 Vendor all your gear and your staff	向商人出售你的所有裝備和法杖
 Vendor your trash	向商人出售你的垃圾裝備
 Buy up to 25	購買最多25個
 to not reset your swing timer!	以免重置你的近戰平砍計時條！
+sit still for 1 minute	原地坐下保持1分鐘
 If you don't get the quest credit for sitting down abandon the quest and pick it up again!	如果你坐下後沒有獲得任務獎勵，放棄任務再重新接一次！
 Remember to reapply this food buff when it expires	記得在buff過期後重新吃食物補上
 Try to finish	儘量從熊怪旁的貓頭鷹身上
@@ -30054,36 +31889,73 @@ Skip this step if you already trained level 8 spells	如果你已經學會了8�
 Avoid fighting them as much as you can	儘量避免與他們戰鬥
 Avoid fighting the Matriarchs as much as you can	儘量避免與女族長戰鬥
 Sell your vendor trash	把你揹包裡的垃圾賣店
+Skip this step if you'd rather buy the	如果你想直接從拍賣行購買
+from the Auction House	購買三個
 Buy the following materials from him:	從他那裡購買以下材料：
 profession tab	附魔
+will provide a high DPS increase in early levels	可以在低等級時提供很高的DPS
+Also check for any high DPS	順便看看有沒有當前或稍後可用的高DPS的
+upgrades that you can use now/soon	升級裝備
 you get as a reward are an instant heal item that doesn't share cooldown with HP potions!	是一個順發的回血物品，而且不與生命藥水共享CD
+It is important to turn in this quest as soon as you get the	重要:在你獲得
+drop	掉落後立即交任務
 Travel toward |cRXP_FRIENDLY_Brother Paxton	前往北郡修道院的 |cRXP_FRIENDLY_帕克斯頓修士
 Don't go out of your way to loot all |cRXP_LOOT_Stolen Books	暫時不用特意去拾取所有的|cRXP_LOOT_
 If there are no |cRXP_ENEMY_Defias	如果附近沒有|cRXP_ENEMY_ 迪菲亞敵人
 Grind to 1110+/1400xp	刷怪升級至1110+/1400經驗值
+to see the |cRXP_PICK_Kobold Tracks	在小地圖上查看 |cRXP_PICK_狗頭人蹤跡
+to track them on your minimap	在你的小地圖上追蹤他們
 Type "/sit" in chat and wait for one minute around the campfire	在聊天框中輸入 "/坐下"，並在營火旁等待一分鐘
+If you are unable to loot these due to too many |cRXP_ENEMY_Murlocs	如果你因為 |cRXP_ENEMY_魚人
+While waiting for the Boat on the dock:	在碼頭等待船隻期間：
+(in your Profession Book)	（在你的專業技能書中）
 Ensure your subzone is Coldridge Valley when you die! Otherwise you will be sent to the Kharanos graveyard	確保當你死亡時，你所在的子區域是寒脊山谷！否則你將被傳送到卡拉諾斯墓地
+at the |cRXP_PICK_Spirit Stone	處使用|cRXP_PICK_ |T134743:0|t[大地靈契]
+on |cRXP_FRIENDLY_Mountaineer Dolf	在外面的 |cRXP_FRIENDLY_巡山人多爾夫
 Skip this step if you don't have 1 silver, or if you wish to do it later	如果你沒有1銀幣，或者想稍後再做，就跳過這一步
+. If you can't afford it, skip this step	。如果買不起就跳過這一步
 Be careful of the higher level |cRXP_ENEMY_Wendigos	小心洞穴深處等級更高的 |cRXP_ENEMY_雪怪
 Enter Frostmane Hold cave. Stay on the left side as you go further in the cave to explore it	進入霜鬃巨魔要塞洞穴。向洞穴深處走時靠左側探索
 NOTE: This item has a low drop rate. Skip this step if you do not find it	注意：該物品掉率很低。如果打不出來，請跳過此步驟
 You can cancel the Farsight once the objective completes	目標完成後你可以取消視界術
 Press ESCAPE to cancel the Farsight	按ESC鍵取消視界術
 NOTE: This item has a low drop rate. Skip this step if you do not find it by the time you are done with the	註釋：這個物品掉落率很低。如果你在完成了
+while waiting for Boats to level your	|T135805:0|t[基礎營火]，以便在不浪費時間的情況下提升你的
 Buy the following if you can afford it:	如果你錢夠的話，購買以下物品：
-and	和
 These will provide a high DPS increase in early levels. If you don't want to or can't do this, skip this step	這些物品能在前期帶來大幅DPS提升。如果你不想做或不能做，就跳過這一步
 Make sure you save 10s for training later	確保為之後的訓練保留10銀幣
+repeatedly until you have <10% health then jump down the ledge (NOT into the water) next to the flight master and die intentionally	直到你的生命值低於10%，然後沿著飛行管理員旁的懸崖旁跳下（不要跳進水裡）故意死掉
 He is a level 11 elite. Skip this step if you are unable to kill him	他是一個11級的精英怪。如果你無法擊殺他，跳過此步驟
 Buy the following items for faster turn ins at Westfall:	購買以下物品以便在西部荒野快速交任務：
+Die and respawn at the Spirit Healer by using	通過使用
+and standing on the Bonfire next to you	減少血量並站在你旁邊的營火上自殺，然後在靈魂醫者處復活
+while standing on the snowy patch to collect the	來收集
 are only found inside the mine	坑道鼠地卜師
+on Boats to level your	|T135805:0|t[基礎營火]，以便在不浪費時間的情況下提升你的
 If you're planning on running the Hall of Thanes dungeon in Ironforge later, skip this step	如果你計劃稍後在鐵爐堡打領主大廳地下城，請跳過此步驟
 Continue up the trail	沿著小路繼續往上走
+next to the rock statue to summon the	來召喚
 NOTE: This can spawn in one of many different locations. Swim around until you see the exclamation point on your minimap	注意：該目標會在多個不同位置隨機刷新。在水下四處遊動尋找，直到在小地圖上看到感嘆號標記
 Be careful of high level	小心高等級的
-While waiting for the Boat on the dock:	在碼頭等待船隻期間：
+Buy one	從她那裡購買一個
+and three	和三個
+from her. This is for a 900xp quest	。這是一個900點經驗值的任務
 Buy the following items for faster turn ins at Westfall shortly:	購買以下物品以便在西部荒野快速交任務：
 Work on completing the other quest objectives as you move there	跑圖前往該位置的途中，順便做完其他任務的目標
+Even if some of these are gray, still complete the quest as it is part of a chain	即使其中某些是灰色任務，還是要完成它，因為這是任務鏈的一部分
+Don't go out of your way to farm this now. Just remember to hold onto the eggs and start thinking how many skillups you still need to reach 50 cooking	現在不要特意去刷這個。只需記住把雞蛋留好，並計算一下還需要多少點才能把烹飪升到50級
+from him. You will need them for a quest in Stormwind soon	。你很快就會在暴風城的一個任務中用到它們
+Skip this step once you've made all	就跳過這一步
+Alternatively you could run the Hall of Thanes dungeon and skip the Loch section	你也可以打領主大廳地下城，跳過洛克莫丹這一段
+while waiting for the boat	技能
+UPSTAIRS	樓上
+on the Ironforge side!	注意是在鐵爐堡這一側！
+Try to avoid getting close to him or he will cast	儘量避免靠近他，否則他會施放
+which stuns you for 3 seconds	這會眩暈你3秒
+Make sure you deal at least 50% damage to him	確保你至少對他造成50%的傷害
+might be patrolling along the shore	可能沿著海岸巡邏
+Be careful as they can cast	小心！他們可以施放
+an instant attack dealing 30-55 damage	。這是順發攻擊，能造成30-55點傷害
 Make sure you are on the waypoint arrow when you die!	確保你在路點箭頭上死掉！
 He patrols a little	他會小範圍巡邏
 This will unlock a quest. Skip this step if you already have 2 professions	這會解鎖一個任務。如果你已經有2個專業技能，跳過此步驟
@@ -30104,15 +31976,22 @@ can also be looted on the ground	也可以從地上拾取
 Be careful! These mobs hit hard. |cRXP_ENEMY_Dark Enforcers	小心！這些小怪傷害很高。|cRXP_ENEMY_黑暗執行者
 This is a pre-quest for "The Wrath of Rath'mael"	這是"憤怒的拉斯瑪爾"的前置任務
 (level 13 elite)	（13級精英）
+Buy Three	從拍賣行
 He may be patrolling around the graveyard	他可能在墓地的周圍巡邏
+from her as you can	購買儘可能多的
 Select "I need a report for Executor Zygand"	選擇“我需要一份給執行官塞加德的報告”
 Select "I need a report for Executor Zygand	選擇“我需要一份給執行官塞加德的報告”
 Be careful!. At the top of the tower you can easily aggro 3 |cRXP_ENEMY_Scarlet Warriors	小心！在塔頂你可以輕易同時激怒3個 |cRXP_ENEMY_血色戰士
 He patrols around the graveyard	他在墓地的周圍巡邏
+Destroy the	摧毀
+as it's no longed needed for anything	，因為你已經不再需要它了
 do NOT drop	不會掉落
 They can patrol around	他們會在周圍巡邏
+Save 10	保留10塊
+for a quest later. Make sure you do not sell it	以備後續任務使用。切記一定不要賣掉
 He patrols the road	他在路上巡邏
 This is hard! Group up if possible. It has 700 health but his damage is manageable. Skip this step if you can't kill it	這個任務很難！如果可能的話請組隊。它有700點生命值，但它的傷害是可控的。如果你無法擊殺它，請跳過這一步
+Make sure you have 10	確保你的揹包裡有10張
 Feel free to skip this for now and come back later if you wish	如果你想的話，你可以隨時跳過這個任務，之後再回來做
 If he is not there, skip this quest for now	如果他不在，暫時跳過這個任務
 Do NOT sell your	不要賣掉你的
@@ -30134,6 +32013,9 @@ You don't actually need to assist |cRXP_FRIENDLY_Walton	你實際上不需要協
 Completing this will give 4100xp. The entrance to the cave where he is located is marked on your map (|cRXP_ENEMY_Razormane	完成此任務將獲得4100點經驗值。他所在的洞穴入口在你的地圖上有標記（|cRXP_ENEMY_鋼鬃
 Skip this step if you can't find him or can't kill him. You can come back for him later	如果找不到他或無法擊殺他，可以跳過此步驟。你稍後可以回來
 Skip it if you can't do this quest. You will have another opportunity to complete it at higher level	如果你無法完成這個任務，就跳過它。你稍後會有另一個機會在更高等級完成它
+Be careful! He is strong and is guarded by at least two	小心！他是一個強力精英，並且至少有兩個
+Delete any	摧毀任何
+you have left	你剩餘的
 Try to kite him to Ratchet to guards who will help, but make sure to deal at least 50% damage!	嘗試把他引到棘齒城的守衛那裡，他們會幫助你，但確保你要造成至少50%的傷害！
 starts a 45-minute timed quest	會開啟一個 45 分鐘的限時任務
 It patrols the northern side of the river	它在河的北邊巡邏
@@ -30142,39 +32024,31 @@ Run to the main road as the |cRXP_FRIENDLY_Eye of Kilrogg	當 |cRXP_FRIENDLY_基
 Pay attention! You need to go through his dialogue first, after which you will accept the quest automatically	請注意！你需要先聽完他的對話，之後會自動接受任務
 at the top of the tower	在塔頂
 while walking towards the questgiver	在前去找任務NPC的途中使用
-atop the temple	馬爾杜科·碎雲::256935
-near an Elemental Convergence	在一個元素交匯附近
-near a ley line	在魔網附近
-must finish before yours can start	必須結束後你的對話才能開始
-Wait for quest credit before the deathskip	請先等待獲得任務進度之後再進行死亡跳怪
-(level 8 elite)	(8級精英)
-from afar	從遠處
-atop the tower	他在塔頂
+especially around trees	種子
+Buy enough	購買足夠的
+to have at least 5	，使包內至少擁有 5 個
+if you can	購買一個
 Do not move or jump until the quest is complete	在任務完成前，不要移動或跳躍
-Buy and equip	購買並裝備
-near the ley line	在魔網附近
+(level 8 elite)	(8級精英)
+Buy up to three	如有需要，
+as needed	購買最多三個
+from afar	從遠處
 inside the cave on the bottom floor	構造體零件
 (stealthed)	（潛行狀態）
 in midair	在半空中
+on a |cRXP_ENEMY_Windsong Crawler::254588	施放|cRXP_ENEMY_ |T132164:0|t[馴服野獸]
 lower (not the one you're on)	較低的那座山（不是你所在的這座）
 Vendor trash and repair	出售垃圾物品並修理
-on the second floor inside the house	他在房屋的二樓
 lower mountain	矮山
-especially around trees	種子
 on trees	貴婦之淚苔蘚
-at the entrance of the cave	瓦恩·月眼::254151
-Another player may have already started the event. If it is in progress, skip this step	可能有其他的玩家已經開始了該事件。如果事件正在進行，就跳過這一步
 Do not jump off the zeppelin early, as you may be pushed off the platform	不要提前跳離飛艇，否則你可能會被推離平臺
 Buy the following items for faster turn-ins at Westfall and Darkshore shortly:	購買以下物品，以便在西部荒野和黑海岸更快交任務：
-inside the Keep	伯瓦爾·弗塔根公爵::1748
-Blue Rift	藍色裂隙
-Make sure you deal at least 50% damage to him	確保你至少對他造成50%的傷害
-You won't complete this quest in this guide	你不會在本指南中完成這個任務
-If there is too much competition and you cannot complete this quest quickly, feel free to skip this step	如果競爭太激烈且你無法快速完成此任務，可以跳過這一步
+Be careful! These mobs hit hard. |cRXP_ENEMY_Dark Enforcers::275437	小心！這些小怪傷害很高。|cRXP_ENEMY_黑暗執行者::275437
+Buy three	從拍賣行
 If possible, have party members share the following quest	如果可能，讓隊友共享以下任務
-If needed, ask someone in Undercity for a share	如果需要，在幽暗城裡找人分享任務
-If needed, ask someone in Thunder Bluff for a share	如果需要，在雷霆崖裡找人分享任務
+If needed, ask someone in Undercity for a share	如果需要，在雷霆崖裡找人分享任務
 Take the shortcut to the top floor by jumping through the gap under the second set of stairs	從第二段樓梯下方的缺口跳上去，抄近路直達頂層
+at the Shrine to summon a	以召喚一個
 Dodge the fire geysers en-route	沿途躲避火焰噴泉
 Defeat |cRXP_ENEMY_Master Li Fei	擊敗|cRXP_ENEMY_李飛大師
 Temple of Five Dawns	五晨寺
@@ -30185,6 +32059,7 @@ If for some reason you can't find the quest giver, head back to his house west	�
 This will allow you to jump toward the pool	這將允許你朝水池方向跳躍
 Move on top of the spouting water next to him	移動到他旁邊噴水處的頂部
 The |cRXP_PICK_Delivery Cart	運輸車|cRXP_PICK_比手動奔跑要慢
+You can also loot the	你也可以拾取地上的
 You don't have to kill |cRXP_ENEMY_Raggis	無需擊殺 |cRXP_ENEMY_拉吉斯
 Morning Breeze Village	晨息村
 Sell and repair if you need to	如果需要，出售物品並修理裝備
@@ -30203,6 +32078,7 @@ Take a break if you wish	如果你想，可以休息一下
 the Temple of Five Dawns	五晨寺
 If you run out of |cRXP_ENEMY_Rabid Thistle Bears| to kill, skip this step. You will complete it later	狂暴薊熊|cRXP_ENEMY_ 可擊殺，請跳過此步驟，稍後會完成。
 Be aware that she has a 7-8 minute spawn time and 4 different spawn locations in Ameth'Aran	注意她在阿梅斯阿蘭有 7–8 分鐘的刷新時間，並且有 4 個不同的刷新位置
+while waiting for the boat to Azuremyst Isle	技能
 Buy the following items for faster turn ins in Bloodmyst Isle shortly:	購買以下物品，以便稍後在秘血島更快地交任務：
 Follow the arrow closely! Ensure you do not cross the bridge otherwise you will be dismounted!	緊跟箭頭前進！務必不要穿過橋樑，否則你會被強制下坐騎！
 Do not engage any mobs, attack, or cast any spells as doing so will dismount you! You will also be dismounted if dazed by an attack from behind!	不要與任何怪物交戰、攻擊或施放任何法術，否則你會被強制下坐騎！如果被身後攻擊觸發迷惑，同樣也會被強制下坐騎！
@@ -30223,15 +32099,21 @@ Prioritize |cRXP_ENEMY_Mutated Constrictors	優先擊殺 |cRXP_ENEMY_變異的�
 These can be difficult to see and are normally found around the small camps	這些目標不太容易發現，通常位於小型營地周圍
 Look out for these as you head to The Cyro-Core	前往冷卻核心的途中注意留意這些目標
 Avoid trying to kill many |cRXP_ENEMY_Sunhawk Reclaimers	前往 |cRXP_ENEMY_加萊恩的屍體
+Use the pillars and structures to LoS if needed to avoid their	必要時利用柱子和建築物卡視角以躲避他們的
+casts	施放
 Look out for these as you head to Blood Watch	前往秘血崗哨的途中注意留意這些目標
 Look out for these as you complete other objectives	在完成其他目標的過程中注意留意這些目標
 patrols a large section of the road. His patrol path is marked on your map	在道路上巡邏很大一段區域。他的巡邏路線已在你的地圖上標記
 You must kill the |cRXP_ENEMY_Void Anomalies	你必須擊殺 |cRXP_ENEMY_虛空畸能
+at the base of the waterfall	在瀑布底部
 These look like small green mushrooms	這些看起來像小型的綠色蘑菇
 is a level 20 Elite. It takes roughly 35 seconds for him to land	是一名20級精英怪，大約需要35秒才會降落
 This quest is VERY difficult. Find a group for him if needed. Skip this step if you're unable to find a group or solo him	這個任務非常困難。如有需要請組隊完成。如果你找不到隊伍或無法單刷，就跳過這一步
+Remember to cast	記得在需要時對自己或隊友施放
 Complete this only if you are less than 90% through level 19. It is important you hit level 20 before leaving Bloodmyst Isle	僅當你在 19 級進度未超過 90% 時才完成此步驟。務必在離開秘血島前升到 20 級
 Equip it later once you've trained Bows	等你學會弓類武器技能後再裝備它
+from him or check the Auction House for a better one	從他那裡，或者查看拍賣行尋找更好的
+. Equip it at level 21	，在21級時裝備
 Click here for the unstuck link for US servers	點擊此處查看美服角色卡住（脫困）鏈接
 Click here for the unstuck link for EU servers	點擊此處查看歐服角色卡住（脫困）鏈接
 If you cannot accept this quest, skip this step	如果你無法接取該任務，請跳過此步驟
@@ -30241,6 +32123,7 @@ This will begin an escort. Skip this step if she is not there	這將開始一個
 Skip this step and abandon "Fruit of the Sea" if you are unlucky with the drop rates	如果掉率運氣不佳，請跳過此步驟並放棄任務"海中的水果"
 This will begin an escort. Clear the |cRXP_ENEMY_Furbolgs	這將開始一個護送任務。在與他對話前，先清理洞穴附近的 |cRXP_ENEMY_熊怪
 patrols Thistlefur Village	在薊皮村巡邏
+which is a 5 second long cast and will summon 2 |cRXP_ENEMY_Voidwalkers	施法時間為 5 秒，並會召喚 2 個 |cRXP_ENEMY_虛空行者
 You may also loot |cRXP_LOOT_Corrupted Brain Stems	進入副本後，你也可以拾取 |cRXP_LOOT_腐化的腦莖
 See if anyone in your group can share the quest "Knowledge in the Deeps" from Ironforge with you	看看你的小隊中是否有人可以從鐵爐堡與你共享任務"深淵中的知識"
 If you do not have the flight path yet for Teldrassil, take the boat from the dock there	如果你還沒有泰達希爾的飛行點，請從那裡的碼頭乘船前往
@@ -30258,6 +32141,9 @@ This quest is HARD as the mobs are much higher level than you but the wand you g
 It is recommended to use the spot from the video linked below to abuse mob pathing which will make completing the quest significantly easier. If you are unable to complete it, skip this step	建議使用下方視頻中展示的位置來利用怪物的尋路機制，這會讓任務完成起來輕鬆許多。如果無法完成，請跳過這一步
 He is usually on the hill above the main excavation site but can sometimes patrol down	他通常在主挖掘場上方的山坡上，但有時會巡邏下來
 This quest is VERY HARD as he is level 29. Use the pathing spot from the previous quest to be able to kite him indefinitely	這個任務非常困難，因為他是 29 級。使用上一個任務中的卡位/尋路點，可以無限風箏他
+Be aware the |cRXP_ENEMY_Dragonmaw Raiders	注意 |cRXP_ENEMY_龍喉襲擊者
+on you	在你身上
+if |cRXP_FRIENDLY_Kixxle	如果 |cRXP_FRIENDLY_吉克斯勒
 These are limited supply items. Skip this step if |cRXP_FRIENDLY_Kixxle	這是限量供應物品。如果 |cRXP_FRIENDLY_吉克斯勒
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Kixxle	這是限量供應物品。如果 |cRXP_FRIENDLY_吉克斯勒
 You will need to get to Ironforge soon. You can either run there through the Loch Modan tunnel (slower and simpler) or use Blizzards character unstuck website after hearthing back to Menethil Harbor (faster and more advanced)	你很快需要前往鐵爐堡。你可以選擇通過洛克莫丹隧道跑過去 (更慢但簡單) 或者爐石回到米奈希爾港後使用暴雪的角色卡死/脫困網頁 (更快但操作更復雜)
@@ -30269,12 +32155,20 @@ Travel through the Dun Algaz tunnel to Loch Modan if you wish to travel to Ironf
 Begin taking off your gear as you run to Dun Morogh	在跑向丹莫羅的途中，開始脫下你的裝備
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Loslor Rudge	這是限量供應物品。如果 |cRXP_FRIENDLY_羅斯洛·魯治
 If you did not run Deadmines and do not have the Ironforge flight path, skip this step	如果你沒有打過死亡礦井，且還沒有鐵爐堡的飛行點，請跳過這一步
+deals significant damage whereas the	輸出傷害很高，而
+provides more survivability	則提供更強的生存能力
+Note: You should also level your	注意：你也應該將
+to 50 for an easy 2,000XP quest in Duskwood. Buy as many	練到 50 級，以便在暮色森林完成一個輕鬆獲得 2000 經驗的任務。購買儘可能多的
+as you need to level it to 50. You can cook them once you get to the Inn at Duskwood	，以便將烹飪練到 50。到達暮色森林的旅店後即可將它們烹飪
 Alternate between killing |cRXP_ENEMY_Orcs	在地圖西南方向標記的位置輪流擊殺 |cRXP_ENEMY_獸人
 You need 50 skill in cooking to accept this quest	你需要至少 50 點烹飪技能才能接取該任務
 This is a limited supply item. Skip this step if |cRXP_FRIENDLY_Herble Baubbletump	這是限量供應物品。如果 |cRXP_FRIENDLY_赫爾伯
 If you loot |T133741:0|t[|cRXP_LOOT_An Old History Book	如果你拾取到 |T133741:0|t[|cRXP_LOOT_一本破舊的歷史書
 apply	會施放
+and also snare with	減速你
 The |cRXP_ENEMY_Insane Ghoul	|cRXP_ENEMY_瘋狂的食屍鬼
+to combine it with the	將其與
+at the Shrine of Remulos	在雷姆洛斯神殿合併
 This will save you time from running back	這樣可以節省你跑回去的時間
 is a level 30 Elite which hits very hard but moves quite slow. Try to kite him around any large trees if required	是一名 30 級精英，攻擊力很高，但移動速度較慢。如有需要，儘量繞著大型樹木風箏他
 This quest is VERY difficult. Find a group for him if needed. Skip this step if you're unable to find a group or solo him, you will get another chance later	這個任務非常困難。如有需要請組隊完成。如果你無法找到隊伍或無法單刷，請跳過這一步，之後還會有機會再做
@@ -30287,27 +32181,44 @@ Skip this step if he is not there	如果他不在，就跳過這一步
 Be careful to not pull too many mobs right after you leave the cave	小心，離開洞穴後不要拉太多怪
 Enter the Dawning Wood Catacombs for the	進入晨光之林墓穴尋找
 patrols in Old Town	在舊城區巡邏
+Ensure you have 3	請確保你有 3 塊
+for the follow up of this quest chain	用於該任務鏈的後續
 If you found |T133741:0|t[|cRXP_LOOT_An Old History Book	如果你找到了 |T133741:0|t[|cRXP_LOOT_一本破舊的歷史書
+If you still need	如果你還需要
+buy some from the Auction House	，就從拍賣行買一些
 Ensure your party has all turned in Items of Some Consequence before you accept The Attack!	在你接取 進攻 之前，確保你的小隊成員都已經交付了事關重大的物品
 Automatic quest accept has been turned off for this step. Note you may not be able to accept the quest if someone else is in the process of doing it	此步驟已關閉自動接取任務。注意：如果有其他人正在進行該任務，你可能無法接取
 Wait in the center of the courtyard for |cRXP_ENEMY_Lord Gregor Lescovar	在庭院中央等待 |cRXP_ENEMY_葛瑞格·萊斯科瓦公爵
+on a |cRXP_ENEMY_Irradiated Invader	對 |cRXP_ENEMY_輻射入侵者
 The |cRXP_ENEMY_Irradiated Invader	使用時，|cRXP_ENEMY_輻射入侵者
 This quest is completed while OUTSIDE of the dungeon	這個任務是在副本外完成的
 You will get a follow up for when you go inside the dungeon	當你進入副本時，會接到一個後續任務
 This will start an escort quest. |cRXP_FRIENDLY_Kernobee	這將觸發護送任務。|cRXP_FRIENDLY_克努比
+on a |cRXP_ENEMY_Irradiated Slime	或者|cRXP_ENEMY_
 The |cRXP_ENEMY_Irradiated Slime	在你使用它的時候 |cRXP_ENEMY_輻射泥漿怪
 Note: You must turn this quest in within 2 hours of acquiring the	|T136006:0|t[高強度放射性殘留物] 後的 2 小時內交付該任務
+Take the	將
+to |cRXP_PICK_The Sparklematic 5200	交給 |cRXP_PICK_閃光機5200
+If you are able to obtain a	如果你能夠獲得
+finish this quest. If not, abandon it	就完成這個任務。如果沒有，就放棄它
 The |cRXP_LOOT_Fragments	|cRXP_LOOT_碎片
 Be sure to check behind the Large Tree marked on your map as well	別忘了檢查地圖上標記的大樹後面
+are in	在
+along the river streams	狀態下沿著河流巡邏
+as they die which deals Fire damage in close proximity	，對附近單位造成火焰傷害
+will continously throw	會持續從遠處投擲
 Jump down onto the invisible chain first, then onto the broken beam on the bridge. All classes are able to do this jump. If you are unable to do it, skip this step	先跳到隱形鏈上，然後跳到橋上的斷梁。所有職業都可以完成這個跳躍。如果你跳不過，就跳過這一步
 Use the |T133469:0|t[|cRXP_LOOT_Waterlogged Envelope	使用 |T133469:0|t[|cRXP_LOOT_浸水的信封
 If you fail this timed quest, abandon it and skip this step	如果你未能在限定時間內完成此任務，請放棄任務並跳過這一步
+on a |cRXP_ENEMY_Elder Moss Creeper	|cRXP_ENEMY_施放 |T132164:0|t[馴服野獸]
 You may need to swim out in the water for them	你可能需要游到水裡去找它們
 You don't need to collect all |cRXP_LOOT_Turtle Meat	你現在不需要收集所有 |cRXP_LOOT_海龜肉
 Travel to Kharanos and buy your	前往卡拉諾斯併購買你的
 Travel to Amberstill Ranch and buy your	前往琥珀崗牧場併購買你的
 walks around through the Cathedral	在大教堂內四處走動
 Skip this step if you haven't found a bronze tube	如果你還沒找到青銅管，請跳過這一步
+She may be dead or busy fighting	她可能已經死亡或正在與
+if he attacks Darkshire. If that happens consider grinding mobs near the town until she respawns or changing your layer (if possible)	如果他攻擊夜色鎮。如果發生這種情況，可以考慮在城鎮附近刷怪直到她復活，或者更換你的位面(如果可能)
 can hit quite hard. Kite him back to town and get help from the |cRXP_FRIENDLY_Watchers	攻擊力很高。如有需要，將他引回城鎮，並向 |cRXP_FRIENDLY_凝視者
 Other |cRXP_ENEMY_Ghouls	其他 |cRXP_ENEMY_食屍鬼
 has 2 spawn points inside the Cave	在洞穴內有 2 個刷新點
@@ -30318,14 +32229,25 @@ Keep an eye out for the special |cRXP_FRIENDLY_Private Thorsen	注意特殊事�
 will be attacked by 2 of |cRXP_ENEMY_Kurzen's Agents	會被 2 個 |cRXP_ENEMY_庫爾森的密探
 Don't accept the follow ups yet	先不要接取後續任務
 Don't accept the follow up yet	先不要接取後續任務
+along with summoning multiple	，並召喚多個
 will become hostile after accepting the follow up quest. Defeat him	在接取後續任務後會變為敵對。擊敗他
 will also attack with 2 |cRXP_ENEMY_Old Town Thugs	還會與 2 個 |cRXP_ENEMY_舊城區暴徒
 Skip this step if you picked up the same quest from Ironforge earlier	如果你之前在鐵爐堡接過相同的任務，請跳過這一步
+Accepting this quest will make |cRXP_ENEMY_Tapoke "Slim" Jahn	接取此任務會使 |cRXP_ENEMY_"乾柴"塔伯克·賈恩
+and run away outside	並跑到外面
 Quickly run outside!	迅速跑到外面!
 Defeat |cRXP_ENEMY_Tapoke "Slim" Jahn	擊敗 |cRXP_ENEMY_"乾柴"塔伯克·賈恩
 Use any Crowd Control (CC) on |cRXP_ENEMY_Slim's Friend	如有需要，對 |cRXP_ENEMY_塔伯克的夥伴
+You will gain the	完成此任務後，你將獲得
+buff for 1 hour after turning in this quest, increasing your movement speed by 40% and attack speed by 30%	增益，持續 1 小時，使你的移動速度提高 40%，攻擊速度提高 30%
 Be sure not to AFK while you have this buff!	確保在擁有這個增益時不要掛機!
+to start collecting	開始收集
+If your pet has no abilities other than	如果你的寵物沒有其他技能除了
+, ditch your pet and tame a level 58 |cRXP_ENEMY_Bat	, 扔掉你的寵物然後去馴服一隻58級的 |cRXP_ENEMY_蝙蝠
+to feed your new pet	餵你的寵物
+next to the Tower entrance	在塔樓入口旁
 may spawn as you approach the	可能會刷新，當你接近
+. This ability stuns for 5 seconds. Avoid aggroing multiple at the same time	該技能會讓玩家昏迷5秒 避免同時引到多隻
 share spawns with |cRXP_ENEMY_Carrion Lurkers	和共享刷新 |cRXP_ENEMY_腐蟲潛伏者
 Enter the Dalson's Tears Barn	進入達爾松之淚的穀倉
 The |cRXP_LOOT_Wandering Skeleton	那些 |cRXP_LOOT_遊蕩的骷髏
@@ -30334,6 +32256,11 @@ and |cRXP_ENEMY_Scarlet Knights	和 |cRXP_ENEMY_血色騎士
 He may be patrolling up and down the tower	他可能在塔裡樓上樓下來回巡邏
 You may either run straight to the top and jump down or clear your way up	你要麼選擇直接衝到塔頂然後跳下去要麼一路清怪清上去
 Avoid |cRXP_ENEMY_High Protector Lorik	躲避 |cRXP_ENEMY_保衛者洛瑞克
+at the silos to make them spawn. If the silo isn't pulsing blue then it cannot spawn any	在倉庫附近讓蟲子刷新 只有閃爍藍光的倉庫才能刷新
+Multiple |cRXP_ENEMY_Temporal Parasites	多隻 |cRXP_ENEMY_時光寄生蟲
+on you severely reducing your movement and attack speed	大幅降低你的移動和攻擊速度
+The |cRXP_ENEMY_Parasites	這些 |cRXP_ENEMY_寄生蟲
+to evade them	讓它們脫戰
 share spawns with |cRXP_ENEMY_Plague Lurkers	和|cRXP_ENEMY_天災潛伏者
 They all spawn randomly in any of the 3 buildings in Darrowshire	它們會在達隆郡的任何3個建築物裡面刷新
 These are found inside of the burnt-down houses	它們在燒燬的房子中被找到
@@ -30343,9 +32270,14 @@ Click here for video reference on how to identify the correct	點擊這個參考
 Kill 2-3 |cRXP_ENEMY_Vale Moths	獵殺 2-3只 |cRXP_ENEMY_峽谷蛾
 Vendor trash at |cRXP_FRIENDLY_Aurok	在裡面的 |cRXP_FRIENDLY_歐洛克
 Prioritize |cRXP_ENEMY_Volatile Mutations	優先擊殺 |cRXP_ENEMY_暴躁的變異體
+on a |cRXP_FRIENDLY_Draenei Survivor	，對其施放|cRXP_FRIENDLY_ |T135923:0|t[納魯的祝福]
 Vendor trash while waiting for the RP to finish	劇情播放期間，出售垃圾物品
+Buy more stacks of	在等待劇情結束時，向他購買更多組
+on a |cRXP_ENEMY_Barbed Crawler	對水中的 |cRXP_ENEMY_帶刺的螃蟹
 Buy 6 stacks of	購買6組
+to tame it	施放以馴服它
 Avoid killing |cRXP_ENEMY_The Kurken	儘量避免擊殺 |cRXP_ENEMY_庫肯
+to teleport back to Emberglade	傳送回灰燼林地
 Grind until you are 2000xp away from level 12 (6800/8800)	練怪直到距離 12 級還有2000 經驗 (6800/8800)
 Once you have reached the xp needed, continue with the guide	滿足經驗要求後，請繼續跟隨指南
 They can be hard to spot, check around trees	它們不易被發現，查看樹周圍
@@ -30353,22 +32285,32 @@ NOTE: Do not engage any mobs, attack or cast any spells as doing so will dismoun
 Continue following the road south to Azure Watch	繼續沿路南行，前往碧藍崗哨
 Continue following the road south to Odesyus' Landing	繼續沿路南行，前往奧德修斯營地
 Vendor and Repair	出售物品並修理裝備
+and restock on	|T132382:0|t[鋒利的箭]
 patrols throughout Blood Watch	會在秘血崗哨各處巡邏
+is level 19. Be ready to use a Healing Potion or	為 19 級。
+if required. Skip this step if you are unable to kill him	|T135923:0|t[納魯的恩賜]。如果你無法擊殺他，可跳過此步驟
+from him or check the Auction House for a	從他那裡 或者查看拍賣行購買
 This is a limited supply item. Skip this step if she doesn't have one	這是限量供應物品，如果他沒有出售，請跳過此步驟
+if you can afford it or check the Auction House for a better one	|T135489:0|t[重型彎弓]，或者在拍賣行尋找更好的弓
 This will start an escort. You may have to wait for him to respawn or for others to finish the escort	這將開始一個護送任務。你可能需要等待他重新刷新，或等其他玩家完成護送
+at the Ruins of Stardust small fountain	使用
 Skip this step once you reach level 4. You'll complete it shortly	升級4級之後跳過此步驟，你會盡快回來完成它
+from her if you can afford it. If not, you can buy it later	如果錢不夠，可以今後再來買
 Vendor Trash	出售垃圾物品
 Exit Ironforge	離開鐵爐堡
 Buy the following items for a faster turn ins at Darkshore shortly	購買以下物品，以便稍後在黑海岸更快交任務
 Buy the following items for faster turn ins at Darkshore shortly:	購買以下物品，以便稍後在黑海岸更快交任務
+in your mainhand	裝備在主手
 Buy the following items for a faster turn ins at Loch Modan and Darkshore shortly	購買以下物品，以便稍後在洛克莫丹與黑海岸更快交任務
 Buy the following items for faster turn ins in Loch Modan and Darkshore shortly:	購買以下物品，以便稍後在洛克莫丹與黑海岸更快交任務
 Some mobs may turn gray during this quest. Still finish it as you need to complete this quest to unlock the follow up's	任務中部分怪物可能會變為灰色。即便如此，請務必完成任務，以便解鎖後續任務
 You can kite him back to the guard tower, ensure you deal at least 51% damage to him	你可以風箏他到守衛塔。確保對他造成 51% 以上的傷害
+reward from Hogger	選擇
+reward. This is an incredibly valuable item all the way through to level 70	這個任務獎勵是一件非常有價值的道具，一直到 70 級都很有用
+Ensure you have at least 2	確保在到達赤脊山前至少擁有 2 個
 Buy the following items for faster turn ins at Loch Modan and Darkshore shortly:	購買以下物品，以便稍後在洛克莫丹與黑海岸更快交任務
 Skip this step once you've met the XP threshold. You'll complete it later	達到經驗值要求之後可跳過此步驟，你會盡快回來完成它
 Prioritize |cRXP_ENEMY_Boars	優先擊殺 |cRXP_ENEMY_野豬
-Buy 5 stacks of	購買5組
 It isn't important which one you tame as you'll tame a new pet shortly in Darkshore. Skip this step once you've tamed a pet	不必在意當前馴服哪隻寵物，你很快將在黑海岸馴服新寵。完成後跳過此步驟。
 Don't go out of your way to complete this quest now. You will finish it later	現在不必特意完成此任務。你稍後會完成它
 This quest will be gray. It is required to unlock a quest chain in Bloodmyst Isle	這個任務將顯示為灰色。這是解鎖秘血島中的任務鏈所必需的
@@ -30376,28 +32318,45 @@ Avoid wasting time killing the |cRXP_ENEMY_Goblins	避免浪費時間擊殺 |cRX
 Depending how much money you have, buy any of the following items:	根據你擁有的金錢購買以下任何物品：
 Ideally run 2 x	最好使用 2 x
 Alternatively, check the Auction House for better/cheaper weapons	或者檢查拍賣行中是否有更好或更便宜的武器
+(Frontal cone) and	（前方扇形） 和
+(5 second duration fear)	（5秒恐懼）
 Do NOT attempt this quest unless you also have a healer in your group	除非你的隊伍中還有治療者，否則請勿嘗試此任務
 Skip this step if you are already level 20	如果你已經是20級，跳過此步驟
+from him or check the Auction House for a better/cheaper one	從他那裡，或者查看拍賣行尋找更好/更便宜的
+from him or check the Auction House for a better/cheaper weapon	或去拍賣行找一把更好/更便宜的武器
 Skip the Stonetalon Mountains section if you are already level 24	如果你已經達到24級，請跳過 石爪山脈 部分
 Skip this step if you are already level 24	如果你已經達到24級，請跳過此步驟
 Skip this step if you didn't do WC earlier	如果你之前沒有完成 WC，請跳過此步驟
 FOLLOW THE ARROW TO AVOID |cRXP_ENEMY_BARRENS GUARDS	緊跟箭頭，避開|cRXP_ENEMY_貧瘠之地守衛
 You'll need this for your Incubus quest shortly	你很快會需要這個為了你的夜魔任務
 He patrols around the northern parts of Thistlefur Village	他會在薊皮村北部一帶巡邏
+to create a	來創建一個
 If you are unable to do this here, head west to |cRXP_FRIENDLY_Talen	如果你在這裡無法做到，向西前往 |cRXP_FRIENDLY_塔爾倫
 Head west to |cRXP_FRIENDLY_Talen	向西前往 |cRXP_FRIENDLY_塔爾倫
+hitting you 3 times at once	同時擊中你3次
 You will kill the rest after finishing the Elemental Bracers quest	完成元素護腕任務後，再解決剩下的敵人
 Follow the arrow to get to Forest Song. You will run around |cRXP_ENEMY_Splintertree Post	跟隨箭頭前往林歌神殿。你將繞過 |cRXP_ENEMY_碎木崗哨
+You can buy these from the Auction House, trade players for them or use	你可以從拍賣行購買，與其他玩家交易，或者如果你學了
+if you have it to make them	也可以自己製作
 If you are unable to acquire them, skip this step	如果無法獲得它們，可以跳過此步驟
 You can buy these from the Auction House or trade players for them	你可以從拍賣行購買這些物品，或者與其他玩家交易
+profession to craft them if possible	專業，儘量自己做
 can spawn throughout all of Westfall. Their spawn locations are marked on the map	它們可能出現在整個西部荒野。具體刷新位置已在地圖上標出
+to try and find them	嘗試找到他們
 You will have another chance later to complete this step if you're unable to find a group now	如果現在找不到隊伍，稍後還有機會完成這一步
 Approach |cRXP_ENEMY_Chieftain Nek'rosh	從後方接近 |cRXP_ENEMY_納克羅什酋長
 Stay at Direforge Hill to the east. Avoid killing them at Dun Modr if possible	停留在惡鐵嶺東邊。如果可能的話，避免在丹莫德擊殺他們
+to begin the quest	來激發任務
 This item has a very low drop rate, don't go out of your way to get it	這個物品掉落率很低，不要費力去獲取它
 Be cautious as the |cRXP_ENEMY_Forsaken	小心處於|cRXP_ENEMY_ |T132320:0|t|T132320:0|t [潛行]狀態的
+You will learn it soon once you've trained	一旦你學習了
+which is required for a quest in Darkshore later	你很快就會學會它，這是黑海岸稍後任務所需的
+to learn the	來學習
+recipe	配方
 Once you get to Blood Watch or if you become dismounted, abandon the quest "The Kessel Run"	一旦到達秘血崗哨或被卸下坐騎，放棄任務"凱希爾的信使"
 Do NOT attempt this quest if you are solo	如果你是單人，不要嘗試此任務
+too from him if needed	如果需要也可以從他那裡獲得
+from him or check the Auction House for a better weapon	或在拍賣行查找更好的武器
 Skip the turn in for now if you don't have enough [|cRXP_LOOT_Chunks of Boar Meat	如果你還沒有足夠的 [|cRXP_LOOT_Chunks of 野豬 肉
 You need 10 for an upcoming Paladin class quest	你需要10個，用於即將到來的 迪菲亞兄弟會 職業任務
 Don't accept the other quests	不要接受其他任務
@@ -30406,14 +32365,21 @@ Skip this step if you are already level 12	如果你已經是12級，跳過此�
 This will start an escort quest. Skip this quest if the NPC is not there	這將開啟一個護送任務。如果該 NPC 不在場，請跳過這個任務
 Keep in mind this is a timed quest, you need to turn it in within 9 minutes of accepting	請注意這是一個限時任務，你需要在接受後的 9 分鐘內完成並交付
 Head down into the Cenarion Enclave	前往塞納里奧區內部
+or check the Auction House for something better/cheaper	或者去拍賣行看看是否有更好/更便宜的選擇
+or check the Auction House for something better/cheaper. Equip it at level 11	或者去拍賣行尋找更好/更便宜的. 11時裝備它
 You will need it to feed your |cRXP_FRIENDLY_Owl	你需要用它來餵養你的 |cRXP_FRIENDLY_貓頭鷹
 You don't have to complete this step now. Skip this step if you wish as you will be back here again shortly	你現在不必完成這一步。如果願意可以跳過，稍後你還會再次回到這裡
 Don't worry if you don't have a second weapon yet, you'll get one very soon	如果你現在還沒有第二把武器也不用擔心，很快就會拿到一把
+Do NOT train	暫時不要學習
+yet, you need to save some of your money for further training shortly	，你需要把一部分金幣留著，很快還要進行其他訓練
 Grind until you have 26 silver of vendorables/money. This is for Thrown, 2h Mace and 2h Sword training. It's also for to buy a level 3 Throwing Weapon, and flying to Stormwind soon	刷怪直到你擁有價值 26 銀幣的可出售物品/金幣。這些錢用於學習投擲武器、雙手錘和雙手劍技能，同時還需要購買一把 3 級投擲武器，並且很快要飛往暴風城
 Manually skip this step once you have enough money	當你有足夠金幣後，手動跳過此步驟
+as your reward. You will get a 2H Mace very soon	作為獎勵。你很快就會獲得一把雙手錘
 You must save 20s for 2H Mace training and Thrown training in Ironforge!	你必須預留 20 銀幣，用於在鐵爐堡學習雙手錘和投擲武器技能！
 If you don't have enough money it's not a big deal	如果你的錢不夠也沒關係
 Buy the following items for faster turn ins in Loch Modan shortly:	購買以下物品，以便稍後在洛克莫丹更快完成交付任務：
+if it costs less than 30s 6c	，如果價格低於 30銀6銅
+while standing in the	地下池塘
 Head back the way you came from to exit the Master's Cellar. You will shortly enter another entrance into the Master's Callar again	沿原路返回，離開大師級的地窖。你很快會再次從另一個入口進入大師級的地窖
 Find a group for the Shadow Labyrinth dungeon in Terokkar Forest. Once you have found a group, zone into the Shadow Labyrinth	在泰羅卡森林尋找一個暗影迷宮地下城隊伍。找到隊伍後，進入暗影迷宮
 After you kill |cRXP_ENEMY_Murmur	擊殺|cRXP_ENEMY_Murmur
@@ -30422,11 +32388,19 @@ Ensure you are standing beside |cRXP_FRIENDLY_Medivh	在你擊殺 |cRXP_FRIENDLY
 Find a group for HEROIC: Slave Pens in Zangarmarsh. Once you have found a group, zone into the Slave Pens	在贊加沼澤尋找一個英雄難度：奴隸圍欄的隊伍。找到隊伍後，進入奴隸圍欄
 Find raids for both Gruul the Dragonkiller and Karazhan	尋找屠龍者格魯爾和卡拉讚的團隊副本
 Return to |cRXP_FRIENDLY_Skar'this the Heretic	返回 |cRXP_FRIENDLY_異教徒斯卡希斯
+and kill	擊殺
 Ensure you kill them while they are beside the	確保在
+Stand on top of the small plants on the ground and use	站在地面的小植物上使用
+to have a nearby Domesticated Felboars dig out	讓附近的馴養的地獄野豬挖出
 It is very important you do NOT kill any Domesticated Felboars	切記千萬不要擊殺任何馴養的地獄野豬
+Be aware of the elite	小心精英怪
+that patrols the area	在附近巡邏
 Head southeast while the |cRXP_FRIENDLY_Spirit of Ar'tor	帶著 |cRXP_FRIENDLY_阿托爾的靈魂
 Be careful because they can damage you upon looting	小心，因為在拾取時它們會對你造成傷害
+at the end of the bridge	使用
+Ensure you have the	確保你
 hits very hard. It is recommended you complete this with a full group including a tank and healer	的攻擊力極高。建議組隊完成任務，最好是包含坦克和治療的完整隊伍
+for 20 seconds to summon	20 秒來召喚
 has 369k HP. It is recommended you complete this with a full group including a tank and healer. The NPCs will also assist you	擁有 36.9 萬生命值。建議組隊完成任務，最好是包含坦克和治療的完整隊伍。會有NPC 協助你
 You now have the 3 Trial quests. These quests all require to be completed while running the dungeons on HEROIC difficulty	你現在已經接到了 3 個試煉任務。這些任務都必須在英雄難度的地下城中完成
 The dungeons you must complete are: Shattered Halls, Steamvaults, Arcatraz and the Shadow Labyrinth	你必須完成的地下城有：破碎大廳、蒸汽地窟、禁魔監獄和暗影迷宮
@@ -30438,38 +32412,66 @@ It is recommended you complete this with a full group including a tank and heale
 Enter the Serpentshrine Cavern raid. You must defeat the boss |cRXP_ENEMY_Fathom-Lord Karathress	進入毒蛇神殿團隊副本。你必須擊敗首領 |cRXP_ENEMY_深水領主卡拉瑟雷斯
 If you are in a group, ensure other party members have turned in before accepting the next quest. Auto accept has been turned off for this step	如果你在隊伍中，確保其他隊員已經交付任務後再接受下一個任務。本步驟已關閉自動接受
 Talk to |cRXP_FRIENDLY_Xi'ri	與 |cRXP_FRIENDLY_克希利
+He sells potions and	他出售藥水
 This is important, due to the next 3 quests being quite hard	這一點很重要，因為接下來的 3 個任務都相當困難
 Skip this quest if you can't find him	如果找不到他，請跳過此任務
 Use |T133723:0|t[|cRXP_LOOT_Owatanka's Tailspike	使用|T133723:0|t[|cRXP_LOOT_奧瓦坦卡的尾刺
 He is stealthed and has multiple spawn locations	他處於潛行狀態，並且有多個刷新位置
 This quest can be skipped if there is too much competition	如果競爭過於激烈，可以跳過該任務
 There is a high risk of dying when solo and not familiar with this quest	如果你是單人進行且不熟悉該任務，死亡風險會很高
+get some aggro before attacking |cRXP_ENEMY_Vorsha	|cRXP_ENEMY_穆格拉什
+get some aggro before fighting him!	引怪！
 Be ready to use cooldowns and potions as |cRXP_ENEMY_Vorsha	準備好使用冷卻技能和藥水，因為|cRXP_ENEMY_沃爾沙
 Target |cRXP_FRIENDLY_Shenthul	選中 |cRXP_FRIENDLY_申蘇爾
 He patrols the terraces, so you may have to look around for him	他在臺地附近巡邏，所以你可能需要四處尋找他
+as they're no longer needed	，因為已經不再需要了
 Perform a 'Ghetto Hearth' in Wailing Caverns	在哀嚎洞穴中退隊卡爐石回城
 Copy paste this macro inside Wailing Caverns to ghetto Hearth back to Ratchet	在哀嚎洞穴中粘貼此宏以使用簡易爐石返回棘齒城
 Alternatively you can check the Auction House if something better is available	或者你也可以查看拍賣行，看看是否有更好的選擇
+to cure yourself of the	|T136230:0|t[贊吉爾之觸]
 Craft	製作
+from him if it's up and you don't have it yet	如果有貨且你還沒有的話
+on a |cRXP_ENEMY_Gray Bear	|cRXP_ENEMY_施放
+on a |cRXP_ENEMY_Forest Moss Creeper	|cRXP_ENEMY_施放
+as they're high level and not worth killing	，因為它們等級較高，不值得擊殺
 He can be found in front of |cRXP_FRIENDLY_Tog'thar	他可以在|cRXP_FRIENDLY_ 託格薩
 More of them can be found at the tower just southwest of the keep	在要塞西南方的塔樓處還能找到更多
+you	施放 |T132343:0|t[繳械]
 He has three different spawn locations. In the house, barn, or field	他有三個不同的刷新位置：房屋內、穀倉中或田地裡
 He can spawn outside under the grapevine or in the 1st or 2nd floor of the house	他可能在屋外葡萄藤下刷新，或在房屋的1層或2層
 Wait out the RP, then kill	等待劇情結束後，再擊殺
 gives a full quest's worth of experience	會提供完整任務的經驗值
 He patrols around the roads of the town	他會在城鎮的道路周圍巡邏
+Be careful of |cRXP_ENEMY_Hillsbrad Councilman	小心 |cRXP_ENEMY_希爾斯布萊德議員
+which makes escape difficult	會讓你很難逃脫
 Combine the two pendants at the Shrine of Remulos for the	在雷姆洛斯神殿合併這兩枚項鍊以獲得
+from the Auction House if they're available	（如果有貨的話）
 Go through his dialogue to accept this quest	通過對話接受該任務
 You may encounter a few level 29-30 mobs, avoid them if possible	你可能會遇到一些 29-30 級的怪物，儘量避開它們
 Skip this step if you do not have (all the) pages	如果你沒湊齊全部的手冊書頁，請直接跳過這一步
+is level 31 and patrols around. You can kite him back to Splintertree Post or the Forsaken Camp if you're struggling to kill him. If you do this, make sure you do 50%+ damage to get credit. You can also do this quest later	是 31 級，會在周圍巡邏。如果你難以擊殺，可以將它引回 碎木崗哨或 亡靈營地。如果採用這種方法，確保對它造成 50%以上傷害才能獲得任務進度。你也可以稍後再完成此任務
+to find the |cRXP_ENEMY_Ashenvale Outrunners	以更容易找到 |cRXP_ENEMY_灰谷先驅者
+Be careful! A level 35	小心！一名 35 級的
+(PVP elite) might patrol the area!	（PVP 精英）可能會在該區域巡邏！
+Be careful! All the Felmusk cast	小心！所有魔草怪都會施放
+, an instant-cast 6 second silence	，這是一個瞬發的 6 秒沉默效果
 Make sure to avoid Astranaar guards en route	途中務必避開阿斯特蘭納的守衛
+Be careful! 3	小心！當你走到洞穴一半時會刷新 3 個
+will spawn once you are halfway through the cave and another 3 outside the gate of Thistlefur Village	，並且在薊皮村莊大門外還會再刷新 3 個
+under the Gazebo	在露臺下方使用
 patrols around the island and underwater	會在島周圍及水下巡邏
+is level 31 and patrols around. You can kite him back to Splintertree Post or the Forsaken Camp if you're struggling to kill him. If you do this, make sure you do 50%+ damage to get credit	是31級並會在周圍巡邏。如果你很難擊殺它，可以將它風箏回碎木哨崗或被遺忘者營地。如果你這樣做，確保對它造成 50% 以上傷害才能獲得任務進度
 requires 120 skill in Poisons!	需要 120 點製毒技能！
+until your skill is 115	直到你的技能達到 115
+until your skill is 150	直到你的技能達到 150
 Skip this step if you did not have enough Wool Cloth to reach 150 skill	如果你沒有足夠的毛料將技能提升到 150，請跳過此步驟
+from her if it's available	如果有的話，從她那裡
 NOTE: The |T133027:0|t[Twitching Antenna] only have a 15 minute duration, do not AFK or logout during this quest	注意: |T133027:0|t[顫抖的觸角] 僅持續 15 分鐘，完成此任務時不要離開或登出遊戲
 Skip the follow-up	跳過後續任務
 patrols north and south on the road	沿道路南北巡邏
 The |cRXP_ENEMY_Razormane Stalkers	這些 |cRXP_ENEMY_鋼鬢捕獵者
+Be Careful!	小心！
+have a 50% increased parry chance for 8 seconds after they do their defense stance animation	在完成防禦姿態動作後 8 秒內 閃避幾率增加 50%
 Be careful! It is very easy overpull in |cRXP_ENEMY_General Twinbraid	小心！在 |cRXP_ENEMY_雙辮將軍
 This has a 50 yard range	該技能範圍為 50 碼
 He has 4 different spawn locations, skip this step if you cannot find him	他有4個不同的刷新位置，如果找不到他，請跳過此步驟
@@ -30478,6 +32480,8 @@ This will start an escort	這將開始護送任務
 Ensure you stay close to |cRXP_FRIENDLY_Willix	確保你靠近 |cRXP_FRIENDLY_威利克斯
 Don't fall off! You'll DIE!	小心別掉下去！你會死亡！
 He spawns at Splithoof Crag (the eastern Centaur camp)	他在裂蹄峭壁（東部半人馬營地）刷新
+Kill every	擊殺你看到的每一個
+that you see as they are more rare	，因為它們比較稀有
 Be careful! The brazier is defended by two level 30	小心！該火盆由兩名 30 級
 He patrols. He spawns at Splithoof Crag (the eastern Centaur camp)	他會巡邏，並在裂蹄峭壁（東部半人馬營地）刷新
 Jump off the end of the wooden platform. You'll get teleported instead of dying from fall damage	從木質平臺末端跳下。你會被傳送，而不會因墜落傷害而死亡
@@ -30485,1505 +32489,59 @@ It has 3 different spawn locations. They are marked on the map	它有3個不同�
 Be careful, has two |cRXP_ENEMY_Hyenas	小心，有兩隻 |cRXP_ENEMY_土狼
 Be careful if |cRXP_ENEMY_Heartrazor	如果 |cRXP_ENEMY_哈特拉斯
 Three Highperch Wyverns will spawn once |cRXP_FRIENDLY_Pao'ka	當|cRXP_FRIENDLY_ 波卡
+Be careful! Turning this in will summon three |cRXP_ENEMY_Galak Assassins	小心！交任務時會召喚三隻 |cRXP_ENEMY_加拉克刺客
+that you have to protect |cRXP_FRIENDLY_Kanati	，你必須保護 |cRXP_FRIENDLY_卡納提
 Group up if you need to. This quest is HARD	如果需要可以組隊。這個任務很難
+Scout for him with	如果你已經學會了
+if you have trained it	，可以用它來偵查他的位置
+As you are controlling the	在你控制
+, enter the Moonwell and use the	時，進入月亮井並使用
+ability to collect	技能收集
 He patrols counter-clockwise	他會逆時針方向巡邏
+, reducing your chance to hit by 30% for 10 seconds	，使你的命中率降低 30%，持續 10 秒
+, instantly dealing 150 fire damage and stunning you for 4 seconds	，瞬間造成 150 點火焰傷害並使你眩暈 4 秒
 Alternatively you can also buy a	或者你也可以購買一把
+or check the Auction House if something better is available	，或者查看拍賣行是否有更好的選擇
 Be careful! There are level 36-38 mobs in the area. Follow the waypoint arrow for safety	小心！該區域有 36-38 級的怪物。為安全起見請跟隨路線箭頭
+from him if it's up	如果有貨的話從他那裡
 He patrols a large portion of the northern/western part of the zone	他會在該區域北部和西部的大範圍內巡邏
+will spawn every time she reaches a new platform. Try and stay ahead of her to clear the platforms if you have respawns behind	。如果你背後有刷新怪，儘量走在她前面清理平臺
 Be careful as this quest is HARD. Don't be afraid to escape by running behind you and failing the escort	小心，這個任務很難。不要害怕通過向後逃跑並讓護送任務失敗來脫身
 Skip this quest if you cannot find him	如果找不到他，請跳過此任務
 Skip this step for now if it does not drop	如果沒有掉落，請暫時跳過此步驟
 Be careful! Stay on the road to avoid high level mobs	小心！沿著道路行走以避開高等級怪物
+from him if it's up and fill your quiver with arrows	]，並用箭填滿你的箭袋
 Make sure you get the	確保你獲取 |T134754:0|t [
 He has four different spawn locations alongside the coast	他在沿海地區有四個不同的刷新位置
 This will teach you Berserker Stance	這會教你狂暴姿態
+. Buy two or more	對話。購買兩枚或更多
 Buy 2 stacks of food	買2組食物
 Buy 2 stacks of food and water	買2組水
-These mobs are relatively difficult and can chain-pull each other, so be careful	這些怪物比較難打，而且容易引到周圍的怪，小心點
+Equip your	裝備
+trinket	飾品
 You can click it through the hallway wall if you want to skip the mobs inside	如果你想跳過裡面的怪，可以隔著走廊的牆直接點擊它
 Temporal Parasites spam Slow and can spawn more parasites upon death. Be ready to run to the water if they begin overwhelming you; they cannot swim	時光寄生蟲移動緩慢，死後還會分裂出更多寄生蟲。如果怪太多扛不住了，準備往水裡跑；它們不會游泳。
+Grind	如果
+if the |cRXP_ENEMY_Wandering Skeleton	遊蕩的骷髏|cRXP_ENEMY_
+share respawns. If necessary, kill extra mobs to reset the area	共享刷新點。如有必要，多殺些怪來重置刷新
+can be found in the camps. If necessary, kill extra mobs to reset the area	可以在營地裡找到。如有必要，多殺些怪來重置刷新
 The mobs around her can chain pull easily. The Spellbinders cast Frost Nova	她周圍的怪很容易連鎖拉怪。縛法者會施放冰霜新星
 This encounter is much more safe if you wait for him to patrol out of the tower before pulling. He has a 5 second, instant cast stun	等他巡邏出塔後再開怪會讓整個戰鬥安全得多。他有一個瞬發的5秒昏迷技能
 The |cRXP_ENEMY_Scarlet High Clerist	那個 |cRXP_ENEMY_血色高階牧師
 Be mindful that mobs have no Z axis range. They can hit you from the bottom of the tower if they're directly below you	注意，怪物的攻擊判定沒有Z軸限制。如果它們站在你的正下方，依然能打到你
+if your health drops <20%	你
+at Uther's Tomb	在烏瑟爾之墓
 have a 5-second long, instant cast AoE stun	有一個持續5秒的瞬發群暈技能
+Clicking the doll pieces can spawn a few	點擊洋娃娃的身體部件會刷新一些
+which have ice armor and frost shock	他們會釋放冰甲術和冰霜震擊
+to combine the three pieces	把三個部分組合起來
+before the |cRXP_LOOT_Living Rot	過期之前|cRXP_LOOT_
 You should be able to avoid all the mobs en route up the mountain. Run past them all then run up the mountains to the east. Do not go near the graves	上山途中你應該能避開所有小怪，直接繞過它們，然後往東上山，不要靠近那些墳墓
 These mobs share spawns with a few mob types, so kill everything after all the ghouls have died	這些怪跟好幾種怪共享刷新點，所以食屍鬼殺完後，把其他怪也都殺光
 Many books are fake and spawn mobs when opened. The real books have entirely white pages, no gray/dark coloration. You may have to click fake books in order to spawn a real one	很多書都是假的，打開還會刷出怪。真書的書頁是純白的，沒有灰色或深色的陰影。你可能得去開假書，才能把真書刷出來
 This mob has a 10-second silencing disease	這個怪會釋放一個持續10秒的沉默疾病
 This mob has a 10-second silencing disease; pre-cast Abolish Disease and keep it up	這個怪會施放一個持續10秒的沉默疾病，預讀驅除疾病並且要一直保持
 Go up the Zeppelin Tower	登上飛艇塔
-DON'T Kill any	不要擊殺任何
-Use the |T134946:0|t[|cRXP_LOOT_Amani Invasion Plans	使用 |T134946:0|t[|cRXP_LOOT_阿曼尼入侵計劃
-Do NOT click the |cRXP_PICK_Orb of Translocation	暫時不要點擊 |cRXP_PICK_傳送法球
-Jump onto one of the benches below to avoid walking up the stairs	跳到下面的長椅上，以避免走樓梯
-If they're all too expensive, skip this step	如果價格都太貴，可以跳過此步驟
-Use |T133280:0|t[|cRXP_LOOT_Old Whitebark's Pendant	使用 |T133280:0|t[|cRXP_LOOT_懷特巴克的墜飾
-has a 7 minute 30 second respawn time	的重生時間為7分30秒
-Find a group for him if needed	如有需要，為他尋找一個隊伍
-He has elite-level health and deals frost damage	他擁有精英級生命值，並造成冰霜傷害
-He is immune to	他免疫
-He patrols around, his path is marked on your map	它在附近巡邏，其路線已在你的地圖上標出
-DON'T kill the	不要擊殺
-'s phasing can be buggy. If he's not there, then swim to Eversong Woods and back	的位面狀態可能會有問題。如果他不在原地，就游到永歌森林再游回來
-If you aggro her, run away and reset her	如果你引到她的仇恨，就跑開並重置她
-Move out of their melee range to avoid it	移出它們的近戰範圍以躲避該技能
-Be careful of their	注意它們的
-Don't focus on this yet	暫時不用關注這個
-and |cRXP_ENEMY_Risen Hungerers	和 |cRXP_ENEMY_復生的飢餓者
-Jump down the hole behind	從
-Be careful as these mobs may be difficult due to the level difference	注意，由於等級差距，這些怪物可能比較難對付
-Use |T133303:0|t[|cRXP_LOOT_The Lady's Necklace	使用 |T133303:0|t[|cRXP_LOOT_女王的項鍊
-Be careful as these mobs are difficult	注意，這些怪物比較難對付
-Check the main room if the Bonfire room has no remains left	如果篝火房間裡已經沒有遺骸了，就檢查主房間
-MAKE SURE you finish this before leaving the Catacombs	務必在離開地下墓穴之前完成這一步
-A |cRXP_ENEMY_Shadowpine Oracle	離開地下墓穴後，大約 60 碼處，|cRXP_ENEMY_Lilatha
-Find a group for him if needed. Skip this step if you're unable to find a group or solo him	需要的話還是找個隊伍吧，找不到隊伍的話就跳過這一步或者單刷它
-spawns at the Bleeding (western) Ziggurat, patrols down the Dead Scar, then back up until he reaches the river	會在流血(西側)金字塔刷新，沿死亡之痕巡邏，然後返回，直到到達河邊
-Skip this step if you cannot get him	如果無法擊殺他，請跳過此步
-Make sure to turn off any autocomplete functions from addons such as Questie or Leatrix Plus for this!	務必關閉 Questie 或 Leatrix Plus 等插件的自動完成任務功能！
-Skip this quest if you can't find him. This mob is very rare!	如果找不到他就直接跳過這個任務。這隻怪非常稀有！
-patrols North and South on the road	在道路上沿南北方向巡邏
-Perform a 'Ghetto Hearth' in Blackfathom Deeps	在黑暗深淵中退隊卡爐石回城
-He patrols in the Cleft of Shadows	他會在暗影裂口巡邏
-Skip this step if you do not wish to get it	如果你不想獲得它，請跳過此步驟
-Be very careful! It is easy too overpull in this mine and escape is difficult	務必小心！這個礦洞裡很容易引到過多敵人，而且脫身非常困難
-He patrols clockwise around northern Mulgore	他會沿順時針方向在莫高雷北部巡邏
-Travel south alongside the river toward Far Watch Post	沿著河流向南前往遠望崗哨
-Skip this quest for now if it won't drop	如果任務物品沒有掉落，暫時跳過這個任務
-This quest is VERY difficult to solo. Skip it if you can't find a group	這個任務單人完成非常困難，如果找不到隊伍就跳過
-Be careful as the	小心，
-move very fast!	移動速度非常快！
-if you run past them while in combat with one	身邊跑過，它們也會加入戰鬥
-until your Quiver is full	直到箭袋裝滿為止
-if you can afford it (5s 36c), if not skip this step	如果錢夠(5銀36銅), 如果不夠跳過此步
-if you can afford it (4s 1c), if not skip this step	如果錢夠 (4銀 1銅), 如果錢不夠跳過此步
-if you can afford it (5s 4c), if not skip this step	如果錢夠(5銀 4銅),如果錢不夠跳過此步
-If you would rather purchase 5	如果你更願意稍後從拍賣行購買 5 個
-from the Auction House later, skip this step	，可跳過此步驟
-to 15 to be able to gather 5	提升至 15，以便採集 5 個
-at the Starbreeze Village Moonwell	在星風村的月泉處
-if you can afford it (2s 85c), if not skip this step	如果去錢夠 (2銀85銅), 如果錢不夠跳過此步
-Be careful as he can	小心，他會施放
-hitting you up to three times at once	，一次最多可連續攻擊你三次
-Buy 4 stacks of	購買4組
-. Equip them as soon as you reach level 10	。達到10級後立即裝備它們
-on a |cRXP_ENEMY_Strigid Hunter	在|cRXP_ENEMY_巨翼獵梟
-Head north along the river and check the easternmost spawn point first. Work on the	沿河向北前進，先檢查最東邊的刷新點。在途中完成
-quest as you go	任務
-If she's not east of the river complete the	如果她不在河的東側，則在前往西側之前完成
-quest before heading west	任務
-You must be in	你必須處於
-Avoid fighting |cRXP_ENEMY_Sethir the Ancient	避免與 |cRXP_ENEMY_遠古的塞希爾
-. Equip it at level 15	.在15級時裝備
-. Equip it at level 11	.在11級時裝備
-to learn	來學習
-You will train	你會學習
-which increases early leveling speeds	從而加快前期升級速度
-Buy 10 more	從他那裡
-NOTE: You will be unable to train	注意：你無法在此處學習
-here as you can only get a	，因為你只能在種族出生區域獲得
-10 times to gain the	10次以獲得
-Equip a pair of	裝備一對
-if you have some or when you loot some	如果你有或拾取到的話
-Engrave the	銘刻
-This will allow you to make	這能讓你製作
-which increase your melee damage by 2	使你的近戰傷害增加 2
-from her if you can afford it. If not you can buy it later	如果錢不夠，可以今後再來買
-from him until you're down to 1 Silver	從他那裡。直到你的錢剩下 1 銀幣為止
-You need 10	你需要10點
-for a quest in Auberdine later	後續在奧伯丁完成一個任務
-You need 50	你需要50點
-for a quest in Darkshire later.	後續在夜色鎮完成一個任務
-on your current weapon	使用
-as you can afford	就買多少
-This is one of three items you need to unlock your	這是解鎖
-for when you get to Stormwind later	所需的三件物品之一，供你後續抵達暴風城時使用
-You must be	你必須處於
-buff by typing /kneel in a holy area such as Northshire Abbey or Stormwind Cathedral	增益效果
-Do NOT vendor the	不要出售
-reward. This is an incredibly valuable item all the way through to level 60	這個任務獎勵是一件非常有價值的道具，一直到 60 級都很有用
-type /kneel, then have the other priest type /pray on you whilst you're kneeling for you to gain their	輸入 /kneel，然後讓另一位牧師在你跪下時對你輸入 /pray，即可獲得他們的
-buffs which you can use later	增益效果，你可以在之後使用
-in order to acquire	以儘快獲得
-soon	儘快
-for when you get to Stormwind at level 10	所需的三個物品之一，在你10級到達暴風城時使用
-on the |cRXP_FRIENDLY_Wounded Adventurer	在|cRXP_FRIENDLY_受傷的冒險者
-Talk to the |cRXP_FRIENDLY_Wounded Adventurer	對|cRXP_FRIENDLY_受傷的冒險者
-on him to be given the	後與他對話，即可獲得
-Run on top of |cRXP_PICK_Rolf's corpse	站到|cRXP_PICK_羅爾夫的屍體
-and then immediately click	並立刻點擊
-Be careful as |cRXP_ENEMY_Murloc Foragers	小心，|cRXP_ENEMY_魚人強盜
-which heals themselves for 61-68 health	，為自己回覆 61-68 點生命值
-Pull the 2	將小屋前的 2 個
-in front of the huts, move away and nuke one of them down fast. Use	，拉開距離後快速集火秒掉一隻。必要時使用
-and your Heals as required. This is a good opportunity to use	和治療技能。這裡很適合用
-Remember during	記住，在
-you are unable to attack	期間你無法攻擊
-then get full mana. Pull the 2 |cRXP_ENEMY_Murlocs	然後恢復滿法力。拉開小屋前的 2 個 |cRXP_ENEMY_魚人
-in front of the huts, move away and	引到你面前，拉開距離，並使用
-one whilst killing the other. Kill the	控制其中一個，同時擊殺另一個。之後再擊殺被
-one after	的那個
-Pool 100 Rage. Pull the 2	積攢 100 點怒氣。將小屋前的 2 個
-in front of the huts, move away and keep	拉到你面前，拉開距離，對其中一個持續使用
-on one whilst killing the other. Also use	，同時擊殺另一個。在你擊殺的目標上使用
-on the one you're killing. Run away and reset the one being kited with	。擊殺一個後，遠離並用
-after you've killed one	重置被風箏的那個
-in front of the huts, move away and focus killing one of them. Use	引到你面前，拉開距離，集中擊殺其中一個。當兩者同時攻擊你時，使用
-once they're both attacking you. This is a good opportunity to use	。這是使用
-in front of the huts, move away and cast	，遠離後持續對其中一個施放
-on one of them constantly, and try to keep DoTs on both	，並儘量在兩者身上保持 DoT 效果
-The	這個
-will also cast	還會施放
-which deals heavy damage	，造成高額傷害
-Use any of the	使用任意
-to combine them into the	將其組合成
-at the arrow location. This will cause a |cRXP_PICK_Buried Treasure	。這會觸發一個|cRXP_PICK_埋藏的寶藏
-We choose the	我們選擇的獎勵是
-as the reward. It deals decent damage, and can be used for "Split pulling" which is incredibly useful	它能造成不錯的傷害，還可以用於"仇恨分離"，非常實用
-. Do not train other spells to save your money for later	。不要學習其他技能，把金幣留到後面使用
-on |cRXP_ENEMY_Hogger	施放 |cRXP_ENEMY_|T136183:0|t[恐懼]
-from her. They are very cheap level 5 food	。這是非常便宜的5級食物
-There is a very high chance that the	由於你等級不足，
-will fail because your are underleved. If it does, skip this step and fly to Stormwind. You will complete it in Loch Modan shortly	極有可能失敗。若失敗，跳過此步驟，飛往暴風城。稍後在洛克莫丹即可完成
-DO NOT aggro THE |cRXP_ENEMY_Defias Scout	不要引怪|cRXP_ENEMY_迪菲亞斯考特
-AND DESPAWN FOR 3-5 MINUTES. ENSURE TO GO IN	並消失3-5分鐘。務必提前進入
-EARLY!	狀態！
-Choose the	選擇
-Grind en-route. Try to level your	沿途刷怪升級。嘗試提升你的
-skill	技能等級
-on |cRXP_ENEMY_Morgan the Collector	施放 |cRXP_ENEMY_|T136183:0|t[恐懼]
-by using	——通過
-You'll train	你之後會學習
-for a quest in Duskwood later	，以便之後在暮色森林完成一個任務
-while waiting for the Tram to Ironforge if needed	技能
-to be 80 for a quest at level 24	提升至 80，以完成 24 級的一個任務
-on |cRXP_ENEMY_Deeprun Rats	使用 |cRXP_ENEMY_|T133942:0|t[捕鼠者長笛]
-Be careful as he casts	小心，他會施放
-(stuns you for 2 seconds)	（擊暈你2秒）
-Remember to pre-cast	記得預讀
-on him	對他
-Kite him upstairs to the balcony, then drop down outside the inn and use	將他風箏到樓上的陽臺，然後從旅店外跳下，如果有/需要的話使用
-onto your action bars	放到你的動作條上
-and/or	或
-to level your	，以便稍後提升你的
-with later	技能
-for a quest in Darkshire later	後續在夜色鎮完成一個任務
-Buy the following items for a faster turn in at Loch Modan shortly and to level your	購買以下物品，以便稍後在洛克莫丹快速交任務並提升你的
-skill with:	技能：
-in your offhand	裝備在副手
-This is used in conjunction with	該物品用於
-to increase your weapon damage	用來提高你的武器傷害
-OR the	或
-Ensure you have 10	確保你身上有10個
-for your upcoming Paladin class quest	用於後續的聖騎士職業任務
-This is used to make	這個是用來
-on Boats or Trams to level your	|T135805:0|t[烹飪用火]，以便在不浪費時間的情況下提升你的
-skill without losing time	技能
-from her or check the Auction House for a	從她那裡 或者查看拍賣行購買
-if you can afford them. If not you can buy them later	如果買得起的話。如果不行，可以之後再買
-if it costs less than 33s 40c	，如果價格低於 33 銀 40 銅
-NOTE: You're doing the slower deathless skip as you have the	注意：你正在執行較慢的無死亡跳過，因為你擁有
-world buff	世界增益效果
-Unequip your	卸下你的
-, and	和
-so you can vendor them for 4 copper	你即可出售它們並獲得 4 枚銅幣
-so you can vendor them for 3 copper	你即可出售它們並獲得3枚銅幣
-Buy 600	從他那裡
-Target the |cRXP_FRIENDLY_Altar of the Light	對內部的|cRXP_FRIENDLY_聖光祭壇
-You have 5 minutes to return to Anvilmar before	你有5分鐘時間返回安威瑪爾，在
-expires	失效之前
-if you have a pair or you loot a pair	如果你有或拾取到一對
-as you'll need them for a class quest soon	你很快會在職業任務中用到它們
-you get for Stocking Jetsteam and then for leveling your	你稍後會在升級
-from |cRXP_FRIENDLY_Loslor Rudge	從 |cRXP_FRIENDLY_羅斯洛·魯治
-Remember to keep an eye out for	記得留意
-which yield	它可產出
-so you can craft	並讓你製造出
-(Self Instant: Increases movespeed for 3 seconds, dealing 35-80 melee damage on hit. Only castable at range)	（自身瞬發：提高移動速度3秒，命中後造成35-80點近戰傷害。僅可在遠程距離施放）
-NOTE: The	注意：
-from him if needed	和
-under the small bridge. This will cause a |cRXP_PICK_Buried Treasure	，這將觸發一個|cRXP_PICK_埋藏的寶物
-too from her if needed	購買一個
-Kite him upstairs to the balcony, then drop down outside the inn cast	將他風箏到樓上的陽臺，然後從旅店外跳下，必要時施放
-while waiting for the Tram to Stormwind City if needed	技能等級
-on her	對她
-(instantly deals 45 shadow damage. Costs her 75 mana. You should kill her quick enough for her to only cast it 3 times)	（立即造成45點暗影傷害，消耗她75點法力值。你應儘快擊殺她，讓她最多隻能施放3次）
-onto your action bars. It is better than both	放到你的動作條上。它比
-(until you get	都要好（直到你獲得
-will cast	會施放
-which heals themselves for 61-68	為自己恢復61-68點生命值
-if you can afford it, or buy something cheaper/better from the Auction House	如果買得起，或者從拍賣行買更便宜/更好的替代品
-Be careful as |cRXP_ENEMY_Stonesplinter Scouts	小心 |cRXP_ENEMY_碎石怪斥候
-(Ranged Cast: Deals 14-20 damage)	(遠程攻擊：造成14-20點傷害)
-on |cRXP_FRIENDLY_Narm Faulk	對地上的|cRXP_FRIENDLY_
-from her if you can afford it or something better from the Auction House	如果你買得起，或者從拍賣行買更好的裝備
-from him if you can afford it or buy something better from the Auction House	如果你買得起，或者從拍賣行買更好的裝備
-. Skip this step if you can't afford it	. 如果你負擔不起，可跳過此步驟
-if needed while waiting for the Tram	技能
-that are available	有庫存的話
-Vendor trash	垃圾賣店
-Do NOT sell	不要出售
-from her or something better from the Auction House and equip it your off-hand	或者從拍賣行購買更好的裝備，然後裝備到你的副手
-from him. Sell all your other level 5 or below food	。出售你的所有5級或以下的食物
-on a |cRXP_ENEMY_Thistle Bear	施放|cRXP_ENEMY_ |T132164:0|t[馴服野獸]
-Be careful as they	小心它們會在低於30% 生命值時
-to 15 to be able to herb	提升至15點，以便稍後能為重要的職業任務採集
-.It can be used from any range as long as you're targeting the bear	。只要你的目標是熊，就可以在任何距離使用
-from him until your Quiver/Ammo Pouch is full	直到你的箭袋/彈藥滿為止
-to 10 later	提升至 10 級
-from her. Sell all your other level 5 or below water	。出售你所有其他5級或以下的物品
-Buy up to 2000	從他那裡購買最多2000個
-from him. You will need them for a grinding section soon	。你很快會在刷怪階段用到它們
-Be careful as they cast	小心，它們會施放
-if you dont kill them fast enough (Instant Melee: Reduces ALL health regen by 50% for 10 Minutes)	如果你沒有足夠快擊殺它們（瞬發近戰：在 10 分鐘內減少所有生命恢復 50%）
-This is a hyperspawn area	這是一個超快刷新區域
-EXTREMELY efficient grinding spot	極度高效的刷怪點
-from him until you have	，直到你擁有的
-equal or more than the amount of	數量等於或多於你當前擁有的
-that you currently have	數量
-Continue leveling your	繼續提升你的
-until you run out of	技能，直到你用完
-There is a quest in Duskwood later requiring your	之後在暮色森林有一個任務需要你的
-to be 50 or higher. You can also cook this when you get on the boat soon	達到 50 或更高。你也可以在稍後上船時烹飪這些
-Be careful	注意
-at <30% health	會在生命值低於 30% 時觸發
-Consider skipping some of the level 17	如果獲得不錯的掉落
-if you get decent drops.	暗礁蟹
-at the base of the Cliffspring River	在峭壁之泉河的河底使用
-in the water at the entrance of the Cliffspring River Cave	在峭壁之泉河洞入口處的水中使用
-Be careful as |cRXP_ENEMY_Stormscale Wave Riders	小心 |cRXP_ENEMY_雷鱗御浪者
-(Ranged Instant: Deals damage to nearby enemies and knocks them back) - make sure you're not in a position to get knocked off the upper level of the cave	（遠程瞬發：對附近敵人造成傷害並將其擊退）——確保你站在不會被擊退到洞穴下層的位置
-as you should try to save a	以便稍後完成你的
-quest later	任務
-at the Shrine of Remulos tree	使用
-if you can afford it. If not then buy a	如果你能負擔的話。如果不能，那就購買
-if you dont kill them fast enough (Instant Melee: Reduces all health regeneration by 50% for 10 minutes)	如果你沒有足夠快擊殺它們（瞬發近戰：在 10 分鐘內減少所有生命恢復 50%）
-and place it on the ground	並將其放置在地面上
-damage, they can also heal with	傷害，他們還會使用
-Be careful as the |cRXP_ENEMY_Thistle Cubs	小心 |cRXP_ENEMY_薊熊幼崽
-, a melee instant attack which stuns you for 2 seconds	，一個近戰即時攻擊，會將你眩暈2 秒
-at the |cRXP_PICK_Bonfire	在 |cRXP_PICK_篝火
-ability. You can take 200 damage instantly from their melee hits	技能。它們的近戰攻擊可能會瞬間造成200點傷害
-damage and they can also heal with	傷害，他們還會使用
-You can LoS (Line of Sight) the |cRXP_ENEMY_Greymist Oracles	你可以在沉船周圍卡視角（LoS）來躲避 |cRXP_ENEMY_灰霧智者
-around the sunken ship to avoid taking its damage	傷害
-Try to do this quest if you can as it'll save you time later as it rewards	水下呼吸藥劑
-for underwater quests later	能為後續的水下任務節省時間
-on him when he turns hostile then create distance and kite using instant cast spells	在他變成敵對時，然後拉開距離並使用即時施放的咒語來風箏
-This is for leveling up your	烹飪
-while on the boat soon	技能等級
-If you equip the	如果你裝備了
-, make sure you save your current cloak for later as the	，記得把當前穿的斗篷留好，因為後續交任務時這件
-is lost upon a later turn in	會被收走
-If it's better than your current Cloak	裝備
-while waiting for the boat to Menethil Harbor if needed	等級，如有需要可在等候前往米奈希爾港的船時進行
-from him (if its up and you can afford it)	向他購買一把
-If there isn't one, buy a	如果沒有而且你買得起的話，購買一把
-Buy up to 4	從她那裡購買最多4個
-to be 80+ for a quest later	達到80點以上
-from him (if its up)	買一個
-if you have spare money and a	，可以學習
-equipped or in your bags. It'll save you time later	。這在以後會為你節省時間
-Make sure you train	確保你學習了
-as you'll need them later	，因為你之後會需要它們
-as you'll need it later	，因為之後會用到
-You MUST do this for your	你必須完成這一步，才能進行之後的
-You need a |cRXP_LOOT_Small Venom Sac	你需要一個|cRXP_LOOT_小毒囊
-later to remove the	，後面用來解除
-debuff later	的debuff
-friend you can skip this step and ask them to remove it for you later	朋友，可以直接跳過這步，之後請他們幫你解掉就行
-Be careful as he deals a LOT of damage. If your	小心，他傷害很高。如果你的
-breaks, quickly use	被打破，立刻使用
-and run away	並逃離
-Travel up to 2nd top floor of the tower. Whilst in	前往塔樓的第2層頂樓。在
-and the |cRXP_ENEMY_Defias Tower Sentries	狀態下，並且 |cRXP_ENEMY_迪菲亞哨兵
-Manually	手動
-, then press your "Interact with Target" keybind to open the |cRXP_PICK_Duskwood Chest	，然後按下你的 "與目標互動" 快捷鍵來打開 |cRXP_PICK_暮色森林寶箱
-NOTE: Your	注意：你的
-will temporarily stop working after looting	在拾取
-in your bags or equipped, you can cast	，你可以施放
-on the |cRXP_ENEMY_Defias Tower Patrollers	對付裡面的 |cRXP_ENEMY_迪菲亞巡塔員
-friend, ask them to remove the	朋友，建議讓他們幫你移除
-for you instead	，而不是自己處理
-Remember to re-equip your main weapon if you switched to a	如果你之前切換成了
-earlier	，記得重新裝備你的主武器
-from him or check the Auction House for something better/cheaper	，或在拍賣行查找更好或更便宜的
-if needed while waiting for the tram	技能
-Ensure you train	確保你訓練
-as well as you will need it for your Rogue class quest soon	，因為你很快需要它來完成你的潛行者職業任務
-or something better from the Auction House	或從拍賣行購買更好的裝備
-and equip it at 21	，21級時裝備上
-if you have enough money. Equip it at 21	在21級時裝備上
-has has limited supply items such as	也有一些限量供應物品，例如
-as well, which you should buy if available	，如果有庫存應當購買
-you loot as well as you can use them to level	因為你可以用它們將
-to 50 which is required for Duskwood later	提升到50級，這是稍後去暮色森林所必需的
-friend you can skip this step and ask them to remove it for you	朋友，這步可以直接跳過，之後請他們幫你解掉就行
-which is a 5 second long cast and will summon 2 Voidwalkers. Stop this cast if you're able to	。如果可以的話，請中斷此施法
-you can also use them to split pull	，也可以用它們來分拉
-Make sure you have	確保你的
-enabled to see them on the minimap	已啟用，以便在小地圖上看到它們
-down to 2 silver	，直到身上只剩2個銀幣
-Be careful as |cRXP_ENEMY_Kobold Geomancers	小心，|cRXP_ENEMY_狗頭人地卜師
-(Ranged Cast: Deals about 30 damage)	（遠程施法：造成約30點傷害）
-(Melee Instant: Deals double damage from behind) and |cRXP_ENEMY_Murloc Foragers	（近戰攻擊，瞬發：從背後造成雙倍傷害）|cRXP_ENEMY_，
-(Self Cast: Heals for about 65 damage)	（自我施法：治療約65點傷害）
-(Melee Instant: Stuns for 2 seconds)	（瞬發近戰攻擊：昏迷2秒）
-(Range Instant: Deals 10 Frost damage and slows movespeed by 50% for 8 seconds)	（徘徊 瞬發：造成10點冰霜傷害，並使移動速度降低50%，持續8秒）
-(Melee Cast: Deals 6-10 Frost damage) and have increased	（近戰攻擊：造成6-10點冰霜傷害）並且擁有更高的
-Be careful as |cRXP_ENEMY_Crag Boars	小心，因為 |cRXP_ENEMY_峭壁野豬
-Be careful as |cRXP_ENEMY_Large Crag Boars	注意|cRXP_ENEMY_大型石鬃野豬
-Buy up to 5 more	從他那裡購買最多5杯
-Be careful as |cRXP_ENEMY_Ice Claw Bears	小心，|cRXP_ENEMY_冰爪熊
-(Melee Instant: Deals an additional 4 melee damage), and |cRXP_ENEMY_Elder Crag Boars	瞬發近戰攻擊：（額外造成4點近戰傷害），而 |cRXP_ENEMY_老峭壁野豬
-Be careful as |cRXP_ENEMY_Snow Tracker Wolves	注意|cRXP_ENEMY_雪蹤狼
-(Aggro range is increased by about 8 yards)	（仇恨範圍增加約8碼）
-(Ranged Cast: Deals 8-15 damage)	（遠程讀條：造成8-15傷害）
-(Ranged Cast: Deals 15-30 Nature damage)	（遠程施法：造成15-30點自然傷害）
-(Self Instant: Increases movespeed for 3 seconds, dealing 25-85 melee damage on hit. Only castable at range)	（自身瞬發：提高移動速度，持續3秒，並在擊中時造成25-85點近戰傷害。僅可在遠程施放）
-(Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range), and |cRXP_ENEMY_Ice Claw Bears	（自身瞬發：提升移動速度3秒，命中時造成40-100點近戰傷害。僅可在遠程施放），而|cRXP_ENEMY_寒冰爪熊
-as you need/can	按需/按能力購買
-(Instant Melee: Reduces ALL health regen by 50% for 10 Minutes)	（瞬發近戰：使所有生命恢復速度降低50%，持續10分鐘）
-He casts	他施放
-(Ranged Cast: Deals 55-70 Shadow damage)	（遠程施法：造成55-70點暗影傷害）
-Be careful as the |cRXP_ENEMY_Vile Sprites	小心，|cRXP_ENEMY_邪惡小精靈
-(Melee Instant: Deals 3 damage every 3 seconds for 15 seconds) and |cRXP_ENEMY_Wild Grells	（近戰瞬發：每3秒造成3點傷害，持續15秒），而|cRXP_ENEMY_狂熱地精
-(Self Instant: Increases attack speed by 20% at <20% health)	（自身瞬發：生命值低於20%時，攻擊速度提高20%）
-(Ranged Cast: Deals 15-25 damage)	（遠程讀條：造成15-25傷害）
-you loot from the |cRXP_ENEMY_Greymist Coastrunners	你從 |cRXP_ENEMY_灰霧灘行者
-If you find a |cRXP_ENEMY_Rabid Thistle Bear	如果遇到|cRXP_ENEMY_狂暴薊熊
-then aggro it	再將其引向自己
-(Ranged Cast: Deals 30-45 Nature damage),	（遠程施法：造成30-45點自然傷害），
-(Ranged Instant: Deals 20-30 Nature damage, then 44 Nature damage over 12 seconds), and	（遠程瞬發：立即造成20-30點自然傷害，並在12秒內額外造成44點自然傷害），以及
-(Self Cast: Heals for about 150 damage. Rare, but run if this happens)	（自我施法：治療約150點傷害。較少出現，但如果發生請立即逃跑）
-behind the rocks inside the mouth of the cave	技能
-Be careful as |cRXP_ENEMY_Mountain Boars	注意|cRXP_ENEMY_雕像 - 野豬之王
-Be careful as the |cRXP_ENEMY_Tunnel Rat Geomancers	小心，|cRXP_ENEMY_鑽地鼠地卜師
-(Self Cast: Gives 10-second fire immunity) and	（自我施法：提供10秒火焰免疫）以及
-Be careful as |cRXP_ENEMY_Tunnel Rat Kobolds	小心，|cRXP_ENEMY_鑽地鼠狗頭人
-Be careful as |cRXP_ENEMY_Blackwood Pathfinders	小心|cRXP_ENEMY_黑木探路者
-(Charges 2 extra attacks every 10 seconds), and |cRXP_ENEMY_Blackwood Windtalkers	（每10秒額外增加2次攻擊衝鋒），以及|cRXP_ENEMY_黑木風語者
-(melee-range aoe stun)	（近戰範圍AOE眩暈）
-, loot the |cRXP_LOOT_Blackwood Grain Sample	，拾取|cRXP_LOOT_黑木穀物
-Be careful as |cRXP_ENEMY_Den Mother	小心|cRXP_ENEMY_雌薊熊
-(2 second stun)	（2秒眩暈）
-, loot the |cRXP_LOOT_Blackwood Nut Sample	，拾取|cRXP_LOOT_黑木堅果
-Remember to	銘記
-AoE now	現在進行AOE
-Be careful as the |cRXP_ENEMY_Defias Highwaymen	小心|cRXP_ENEMY_迪菲亞路霸
-(deals double damage from behind)	（從背後造成雙倍傷害）
-Be careful as the |cRXP_ENEMY_Defias Trappers	小心|cRXP_ENEMY_迪菲亞捕獸者
-(deals double damage from behind) and	（從背後造成雙倍傷害）和
-(Immobilizes for 9 seconds)	（定身9秒）
-NOTE: You need 12 stacks of each cloth (	注意：每種布料需要準備12組（
-) to do the cloth turnins later. You'll get these naturally as you level	），用於後續的布料捐獻任務。這些布料在升級過程中會自然獲得
-on |cRXP_FRIENDLY_Kerlonian	在|cRXP_FRIENDLY_喚醒克羅尼亞
-, and a	，以及一個
-Buy two	購買2把
-from him (if they're up, and if needed)	（如果有貨且需要的話）
-Be careful as |cRXP_ENEMY_Blackrock Outrunners	小心，|cRXP_ENEMY_黑石騎兵
-, |cRXP_ENEMY_Dire Condors	，|cRXP_ENEMY_兇猛禿鷲
-are elite. Group up if needed	都是精英怪。如有需要請組隊
-If your group does not have a Rogue you may need to kill	如果你的隊伍中沒有盜賊，你可能需要擊殺
-to open the doors	以打開牢門
-The quest chain will stop here until you find	直到你在黑石深淵裡找到
-at BRD	該任務鏈將在此中斷
-to start the quest	來開始任務
-This will allow you to find	這將使你能夠從礦點中獲得
-from nodes in order to craft	，從而製作
-(+2 Weapon Damage for 30 minutes)	(使武器傷害 +2，持續 30 分鐘)
-Start collecting 3 stacks of	開始收集3組
-as you quest throughout Durotar. This will be used to make your wand later	，這些將用於稍後製作你的魔杖
-Talk to |cRXP_FRIENDLY_Ghrawt	與|cRXP_FRIENDLY_ 格勞特
-him	他
-Save your	保留你的
-for when he casts	，在他施放 |T136052:0|t[治療波] 時使用
-Don't kill the	不要殺掉你看到的
-you see. You'll need them later	，你之後還會用到它們
-You will use this to feed your pet later	你之後會用它來餵你的寵物
-Be careful. Kill the patrolling	小心。在拉怪之前，先擊殺巡邏的
-and the	和
-Pull him backwards towards the	將他向後拉向你剛剛擊殺的
-you just killed. Otherwise you may bodypull additional Burning Blade mobs	。否則你可能會引到額外的火刃怪
-when he casts	時使用
-You can cast	你可以對
-if you have it and your	，並在需要時使用你的
-and then jump into Thunder Ridge	然後跳入雷霆山脊
-as you loot the mushrooms. They are level 12-14	保持最大距離。他們的等級為 12-14 級
-The follow-up of this quest has the powerful |cRXP_FRIENDLY_Cauldron Stirrer	此任務的後續獎勵是強力的 |cRXP_FRIENDLY_鍋爐攪拌器
-as a reward. You can skip this quest for now if you do not intend to use it	。如果你暫時不打算使用它，可以先跳過此任務
-in the area. They are level 12-14	保持最大距離。他們的等級為 12-14 級
-Be careful as |cRXP_ENEMY_Bael'dun Appraisers	小心|cRXP_ENEMY_ 巴爾丹鑑定官
-(Ranged Cast: Heals themselves or a nearby mob below 50% health for about 75 health)	(遠程施法:當自身或附近生命值低於 50% 的單位時，為其恢復約 75 點生命值)
-Kill enemies having dealt damage using	擊殺敵人時，確保至少對其使用過一次
-on them at least once. Do this 10 times to gain the	並造成傷害。重複此操作10次以獲得
-Attach the	將
-to your	裝在你的
-to avoid being hit, and	以避免被擊中，然後使用
-to restore health. Use LoS (line of sight) to avoid	以恢復生命值。利用卡視角（LoS）來躲避
-his Shadow Bolts	的暗影箭
-You can run to bodies of water found within the cave to evade the	在擊殺
-after killing	虛空行者
-Skip the	如果掉落運氣不好，可以跳過
-next to	雅克塞羅斯
-. This item has a 30 minute timer, so be sure to be quick	。該物品有 30 分鐘的計時器，所以要儘快操作
-Buy Six	從拍賣行購買六個
-Click the	點擊
-Mausoleum Trigger	陵墓觸發器
-on the ground. This will summon	。這將召喚出
-Kill him	擊殺他
-You will receive	你將在此任務的後續中獲得
-Collect 3 stacks of	收集3組
-for your Lesser Magic Wand. This is the last chance to get enough before Silverpine Forest	用於製作你的次級魔法魔杖。這是進入銀松森林前收集足夠數量的最後機會
-Be careful!	小心！
-Turn all your	將你所有的
-Create as many	創建儘可能多的
-Disenchant all the	分解你製作的所有
-that you made and create a	並製作一根
-If you did not get a	如果你還沒有
-then buy one from	，可以從
-if there is one available. Otherwise finish this step later	處購買（如果有貨的話）。否則稍後再完成這一步
-Vendor Trash. Buy a	垃圾賣店。購買一件
-from him to engrave a rune on	以便對其銘刻符文
-Vendor Trash. Buy a pair of	垃圾賣店。從他那裡購買一副
-drops	掉落
-. Equip them and engrave the respective runes	。裝備它們並銘刻相應的符文
-Buy and use the	購買並使用
-Destroy	摧毀
-Try to avoid |cRXP_ENEMY_Scarlet Initiates	如果可以的話，儘量避免 |cRXP_ENEMY_血色新兵
-(slows your attack speed)	(會降低你的攻擊速度)
-This together with	結合
-will allow you to create a wand later	，你之後就能製作魔杖了
-. This will be used to make a	。這些將用於稍後製作一個
-below the bridge	橋下
-Click on the skull on the ground. This will summon	點擊地面上的骷髏頭。這將召喚出
-If you do this and were gathering	如果你之前這樣做並收集了
-earlier, you can sell your	，現在可以將
-on the Auction House	在拍賣行出售
-If you see	如果你看到
-, talk to him and kill him. Loot him for the letter. He patrols the road between Brill and The Sepulcher	，就與他對話並將其擊殺。從他身上拾取信件。他在布瑞爾和瑟伯切爾之間的道路上巡邏。
-Ivar is protected by two	伊瓦爾受到穀倉內兩名
-inside the barn. You can solopull one of them as he patrols forward	的保護。你可以在他向前巡邏時單獨拉出一名
-Be careful of	小心
-as it's impossibly difficult to kill her!	因為她極難擊殺！
-as it's difficult but doable. She has a 130 damage shield on a 15s cooldown, and 110 damage instant shock ability	雖然困難但可以擊殺，她擁有130點傷害的護盾，15秒冷卻，以及110點瞬間衝擊傷害
-enrage when they are below 25% health. Kill them quickly when they are low	在生命值低於25%時會狂暴。當它們血量較低時，請迅速擊殺
-Be careful! These mobs cast	小心！這些小怪會施放
-and flee at low health. Pull them back and kill them one by one until you can safely click on the crate	並在低生命值時逃離。把它們拉回來，一個一個擊殺，直到你能安全地點擊箱子為止
-and then jump from the bridge toward the chest	，然後從橋上跳向寶箱
-drop. Equip them and engrave	掉落。裝備後，在上面銘刻
-Buy 6	從拍賣行購買6個
-on the three	月石
-. A chest will appear in between the stones	。寶箱會出現在石頭之間
-(Level 9 rare). He's too difficult to kill.	(9 級稀有)。他過於強大，建議不要嘗試擊殺
-at the Forge	在熔爐處
-at max range	使用
-at max range and re-cast it immediately if they knock you down	進行馴服，如果它將你擊倒，立即重新施放
-Be careful! |cRXP_ENEMY_Lunaclaw	小心！|cRXP_ENEMY_月爪梟獸
-Steer clear of the	避開該區域內的
-Buy Twelve	從拍賣行購買12個
-from her to feed your pet	來餵食你的寵物
-and buy the |T134920:0|t[|cRXP_FRIENDLY_Kajaric Icon	|T134920:0|t[|cRXP_FRIENDLY_卡亞聖像
-and buy the following runes:	併購買以下符文：
-Buy a pair of	購買一對
-to engrave a rune on	來銘刻符文
-on a |cRXP_ENEMY_Prairie Wolf Alpha	|cRXP_ENEMY_施放
-Drag	將
-onto your Action Bars. Teach skills to your pet	拖到動作條上，並教會你的寵物技能
-Make sure you have a	請確保你身上帶有
-(30 minute duration) on you	（30 分鐘時限）
-Check if	檢查
-is in the Crossroads. He sells potions and	是否在十字路口。他出售藥水和
-which is a limited supply item	該物品為限量供應
-Delete the	從你的揹包中刪除
-from him if it's available and stock up on arrows	] 。同時補充箭矢庫存
-instead	作為替代
-If |cRXP_ENEMY_Echeyakee	如果使用 |cRXP_ENEMY_|T134227:0|t[埃其亞基的號角]
-or you didn't get the tag when it did spawn, skip this step	沒有刷新，或者它刷新時你沒有獲得任務標記，請跳過此步驟
-or you didn't get the tag when it did spawn, abandon Echeyakee, then return to town and accept it again	沒有刷新，或者它刷新時你沒有獲得任務標記，請放棄 埃其亞基 任務，然後返回城鎮重新接取
-sells	出售
-will spawn when the shredder moves onto the higher ground. Kill them then wait for his RP event at the end	。擊殺他們後，等待他在終點的劇情事件
-Create	製造
-until your skill is 40 or higher	直到你的急救技能達到 40 或更高
-Skip this step if you did not have enough	如果你沒有足夠的
-to reach 40 skill	將技能提升到40，請跳過此步驟
-until your skill is 50 or higher	直至你的技能達到50或更高
-to reach 50 skill	將技能提升到50，請跳過此步驟
-to obtain a rune later	來獲取後續的符文
-Make sure you have trained	確保你已經訓練了
-as it will be needed to obtain a rune later	，因為之後獲取符文時會用到
-to open	打開
-in the Inn. Use his key to open	，使用他的鑰匙打開
-You will need this to obtain	你需要這個來獲得
-Obtain an	獲取一個
-Once you've learned	學會
-Deal 20 instances of bleeding damage from	對人型生物造成 20 次來自
-to humanoids, then use the	的流血傷害，然後再次使用
-again to learn	以學習
-Delete any leftover	刪除你可能仍然留著的任何
-Be careful! He is a strong elite and is guarded by at least two	小心！他是一個強力精英，並且至少有兩個
-mobs	怪物守衛
-Be careful as |cRXP_ENEMY_Witchwing Slayers	小心，|cRXP_ENEMY_巫翼殺戮者
-(deals a LOT of damage when you're at <20% health), and |cRXP_ENEMY_Witchwing Ambushers	（當你的生命值低於 20% 時會造成大量傷害），而 |cRXP_ENEMY_巫翼伏擊者
-and patrol around	狀態，並在周圍巡邏
-Watch out for	注意
-. They are stealthed and patrol in the area	。它們處於潛行狀態，並在區域內巡邏
-on 10 different friendly Beasts such as Hunter Pets/Druids in Bear Form/Shamans in Ghost Wolf	在10個不同的友方野獸身上，例如獵人的寵物/熊形態下的德魯伊/幽魂之狼下的薩滿
-Make sure you kill all six	務必在開始洞內任務之前，先擊殺全部6 名
-will spawn when you reach the bonfire in Camp Aparaje	敵人
-Be careful! The	小心！
-have a chance of summoning a level 22	有幾率召喚一隻 22 級的
-. Be careful as she webs you. Keep her permanently feared with dots	周圍的區域。小心她的蛛網束縛。用持續傷害技能保持她處於恐懼狀態
-If you have |cRXP_LOOT_3 gold	如果你有額外的|cRXP_LOOT_3金幣
-in the Ratchet inn. Judge for yourself if you can afford it and if the rune is useful for your class. You can always buy it later	處購買一枚符文。自行衡量你是否能負擔得起，以及該符文對你的職業是否有用。你隨時都可以以後再來買
-from the Auction House if possible	如果可能的話，從拍賣行購買
-Fill your	在布瑞恩的小屋下方的水坑中填滿你的
-If you have 10	如果你剩餘 10 個
-left, use them to obtain	，可用它們從
-until your skill is 80 or higher	直至你的技能達到80或更高
-to reach 80 skill	將技能提升到 80，請跳過此步驟
-if you found any	如果你找到了任何
-It is recommended that maximum 3 players attempt to complete this quest if you're doing only 1 run. There aren't enough	建議最多3名玩家嘗試完成此任務，如果只做一次的話。因為
-to see them on your minimap	以便在小地圖上顯示草藥位置
-. Be careful as she webs you	周圍的區域，小心她會給你纏絲
-There will be waves of	將會刷新一波波的
-that spawn. Be careful once	。一旦
-comes out, he hits very hard	出現，要小心，他攻擊力非常高
-You can let	在與他戰鬥之前，
-get some aggro before fighting him	引怪！
-Kill	擊殺
-first if you wish. This is the last boss of the dungeon	。這是副本的最終首領
-at the Summoning Circle	|T133290:0|t[多格蘭的吊墜]
-from him if you do not have a dagger	如果你還沒有匕首的話
-to reduce his HP to half. Use	將他的生命值降至一半。使用
-to restore energy and use	恢復能量，並使用
-Remember to use a Potion and	記得根據需要使用藥水和
-, use one to cure yourself of	，使用一個來解除 |T136230:0|t[贊吉爾之觸]
-Delete	將
-to learn how to summon an	學習如何召喚
-for	用於
-until your skill in First Aid is 80 or higher	直至你的急救技能達到80或更高
-Race	冠軍
-Aim towards the water and cast	瞄準水面，施放
-on their corpses	使用
-to transform into the	來變身成
-ability near |cRXP_FRIENDLY_Alpine Songbirds	, |cRXP_FRIENDLY_森林貓頭鷹
-to exit the tree	來離開樹冠
-to also remove the	移除
-debuff off yourself which |cRXP_ENEMY_Pyrachnis	派拉齊尼斯|cRXP_ENEMY_
-at the |cRXP_PICK_Pile of Ash	上使用|cRXP_PICK_ |T135139:0|t[守護者之杖]
-near the western flame portal to summon	來召喚
-Stand under |cRXP_FRIENDLY_Tooga's	站在 |cRXP_FRIENDLY_圖加
-Follow him closely and jump up the	緊跟他，
-alongside him	並與他一起跳上
-Head back to the large opening where you dropped down. Stand in the	回到你之前跳下來的那個大洞口。站在
-, then jump to return to the Molten Front surface	上，然後往上跳，就能回到熔火前線的地面了
-to kill |cRXP_ENEMY_Flamewakers	來擊殺|cRXP_ENEMY_
-to return	來返回
-Use the Stepping Stones to get onto Fireplume Ridge. You should aim to use an airvent at the end of the Stepping Stones as in doing so will grant the	使用踏腳石登上火羽峰。最好在踏腳石盡頭使用一個通風口，這樣可以獲得
-buff which Increases your attack speed and haste by 100% and allows you to jump much higher and farther than normal	增益，使你的攻擊速度和急速提高 100 %，並讓你跳得更高更遠
-at the Fireplume Peak	岩漿池
-Jump up using the	使用分佈於火羽峰各處的
-located through out Fireplume Peak to make your way to the top	來向上跳，一路登上山頂
-Continue completing the (	繼續完成 (
-) guide until you have enough	) 指南直到你擁有足夠的
-on a |cRXP_ENEMY_Emberspit Scorpion	使用|cRXP_ENEMY_ |T135834:0|t[冰凍陷阱]
-continously while your |cRXP_FRIENDLY_Crimson Lasher	，你的 |cRXP_FRIENDLY_火紅鞭笞者
-The |cRXP_ENEMY_Emberspit Scorpions	熔焰蠍蟲|cRXP_ENEMY_
-which your |cRXP_FRIENDLY_Crimson Lasher	，你的 |cRXP_FRIENDLY_火紅鞭笞者
-on |cRXP_ENEMY_Druids of the Flame	烈焰德魯伊|cRXP_ENEMY_
-to destroy the Supply Boats in the water	來摧毀水中的補給船
-while at the Restless Front. This will cause |cRXP_LOOT_Siege Engine Scraps	，可使 |cRXP_LOOT_攻城坦克廢料
-Note the	注意
-doesn't always reveal	並非每次都能顯現
-Buy four	從他那裡購買四個
-on the New Avalon Forge	在新阿瓦隆熔爐上
-at all cost. Casting	。施放
-can also provide a small distraction	也能提供些許干擾
-on Scarlet Hold	在血色城堡
-on the New Avalon Town Hall	在新阿瓦隆市政廳
-on the Chapel of the Crimson Flame	在赤色烈焰禮拜堂
-Press Escape or	按下Escape或
-to return to The Ebon Hold	來返回黑鋒要塞
-to increase movement speed	來增加移動速度
-once at	在
-once at Death's Breach. Wait out the short RP	在死亡裂口處使用一次。等待短暫的劇情動畫結束
-You now have your	你現在已經擁有
-. Be sure to added it to your action bars from your Mounts panel (Default: Shift+P)	。記得從坐騎面板（默認快捷鍵：Shift+P）將它添加到你的動作條上
-on |cRXP_ENEMY_Scarlet Miners	用於|cRXP_ENEMY_血色礦工
-if any |cRXP_ENEMY_Scarlet Fleet Defender	如果任何 |cRXP_ENEMY_血色艦隊防禦者
-to return to Death's Breach	回到死亡裂口
-Open the	打開
-for 2	以獲取2個
-in your Main Hand	在你的主手
-in your Off Hand	在你的副手
-You must have	你必須先學會
-equiped to complete the objective	才能完成目標
-Stand in the	站在
-to reduce spell damage	以減少法術傷害
-at the Scarlet Overlook	在血色懸崖
-to mount the	以騎乘
-to kill |cRXP_ENEMY_Scarlet Soldiers	擊殺|cRXP_ENEMY_血色士兵
-on a |cRXP_ENEMY_Scarlet Crusader	於一名|cRXP_ENEMY_血色十字軍
-Engrave your new weapon with	在
-can’t	無法
-Face the forge	面對熔爐
-(from far way)	（從遠處）
-Face the Castle	面對城堡
-Face the Town Hall	面對議政廳
-Face the chapel	面對教堂
-If you picked up a Crystal	如果你拿到了水晶
-spam	狂按
-to move	來移動
-hold it	按住技能蓄力
-Empowerment 1-3	強化1-3級
-They are	它們已
-(but easily visible)	（但很容易被發現）
-Dogs will take care of her	獵犬會解決她
-on a |cRXP_ENEMY_Young Reef Crawler	使用 |cRXP_ENEMY_螃蟹點心
-While in	在
-, maintain 50 or more Rage for 60 seconds	中維持50或更多怒氣60秒
-and buy the |T135975:0|t[|cRXP_FRIENDLY_Prophecy of a Desecrated Citadel	，然後從他那裡購買|T135975:0|t|T135975:0|t[|cRXP_FRIENDLY_遭瀆城堡的預言
-and buy the |T133745:0|t[|cRXP_FRIENDLY_Testament of Martyrdom	，然後從他那裡購買|T133745:0|t|T133745:0|t[|cRXP_FRIENDLY_論述：殉道
-and buy the |T133733:0|t[|cRXP_FRIENDLY_Grimoire of Fel Armor	，並從他那裡購買 |T133733:0|t[|cRXP_FRIENDLY_魔典：邪甲術
-and buy the |T134939:0|t[|cRXP_FRIENDLY_Spell Notes: Living Flame	，並從他那裡購買 |T134939:0|t[|cRXP_FRIENDLY_法術筆記：活化烈焰
-and buy the |T134419:0|t[|cRXP_FRIENDLY_Rune of Kill Command	，然後從他那裡購買|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_殺戮命令符文
-you can equip	裝備
-, you will need them to engrave a rune on soon	，你很快需要用到它們來銘刻符文
-Consider buying missing gear pieces from |cRXP_FRIENDLY_Durnan Furcutter	考慮從安威瑪爾內的|cRXP_FRIENDLY_杜南·法卡特
-[Runes]	[符文]
-If you havent found any	如果你還沒找到
-yet, buy them from the vendor inside Anvilmar instead of spending money on training spells. Runes are stronger than spells you can buy	，就去安威瑪爾裡的商人那裡買，別把錢花在訓練技能上。符文比你能買到的技能更強
-drop.	掉落。
-Engrave them with	為其銘刻
-If you have extra money you can spend it on	如果有多餘的錢，可以花在
-if you're still missing them. I'd recommend prioritizing the chestpiece	上（如果還沒學會的話）。建議優先購買胸甲
-All of the	所有
-steps are for unlocking the	步驟都是為了解鎖
-rune.	符文。
-It's useful but not mandatory for leveling and becomes obsolete around level 22 after unlocking your poisons. Feel free to skip all of those steps if you aren't interested in getting the rune ASAP and want to save some time in the short term.	該符文在升級過程中有用但非必需，解鎖毒藥後（約22級）便會過時。如果你不急於獲得該符文，想節省短期時間，可以跳過所有這些步驟。
-as hogger is about to die. If he dies while under the effect of it you will receive a	。如果他在該效果影響下死亡，你將獲得一個
-which is used for unlocking the rune of	，用於解鎖
-Pick the	選擇
-Try to kite him around using	嘗試使用
-and buy the |T134419:0|t[|cRXP_FRIENDLY_Rune of Shadowstrike	，然後購買|T134419:0|t|T134419:0|t[|cRXP_FRIENDLY_暗影打擊符文
-Make sure to equip all pieces of gear that you can if they drop. You will need them to engrave	確保裝備所有掉落的可用裝備。你需要它們來銘刻
-. You will need them to engrave runes on	。你需要它們來銘刻符文
-Don't buy the bow if you won't be able to afford training later	如果後續沒錢學技能，就別買這把弓
-Buy if you haven't already got it	如果還沒有的話就買下它
-until you have 2 silver left or you have 3 stacks	，直到剩餘2銀幣或擁有3組為止
-on all 3	月石
-on the branch, then loot the chest at the arrow location which spawns after	，然後拾取在箭頭所在位置生成的寶箱
-You can solo him with thrown kiting. Try slowing him using	你可以通過投擲風箏流單挑他。嘗試用
-then run and	減速他，然後跑開並在遠程距離使用
-at him from range.	攻擊他。
-if you have spare money	如果你有額外的金幣
-inside the tree trunk at Rut'theran Village. This will cause a |cRXP_PICK_Buried Treasure	，這將觸發一個|cRXP_PICK_埋藏的寶物
-Look for the	尋找
-He can be anywhere in the small area marked on your map	他可能出現在地圖上標記的小區域內的任何位置
-on the |cRXP_ENEMY_Frozen Trogg	在|cRXP_ENEMY_冰凍的石顎怪
-. Apply 5 stacks at once together to kill the |cRXP_ENEMY_Frozen Trogg	。一次性疊加5層以擊殺|cRXP_ENEMY_冰凍的石顎怪
-If there is no one there to help you, walk into melee range of the Trogg and use	如果沒人幫你，就走進石顎怪的近戰範圍，對他使用
-on him. Stay in melee range to keep yourself in combat and keep using	。保持在近戰範圍內讓自己進入戰鬥，並在冷卻時持續使用
-on cooldown. It will kill the trogg after 5-6 casts.	。大約5-6次施法就能殺死石顎怪。
-to eat it. Once the	吃掉它。一旦
-debuff drops off you, you will receive the	減益效果消失，你將獲得
-Vendor trash, buy up to four	商人垃圾物品，購買最多四個
-if you still need	如果你還需要
-Buy at least 2	購買至少2個
-DON'T BUY THE	不要購買
-is not there. You'll get a better weapon in stormwind shortly	不在那裡。你很快會在暴風城獲得更好的武器
-Once you have both	一旦你擁有兩個
-buffs use the	增益，使用
-Take the boat to Menethil Harbor. You will now go and get the	乘船前往米奈希爾港。接下來你要去溼地獲取
-rune in Wetlands which is incredibly powerful at this level	符文，這個符文在當前等級下非常強大
-to eat it	來食用它
-This is for your	這是為了你稍後的
-rune later. If you don't want to do this, skip this step	符文。如果不想做，可以跳過此步驟
-at the Shatterspear Idol underwater to receive the	，即可獲得
-Don't forget to keep waking	做這個任務時別忘了繼續喚醒
-while doing this quest. He will help you with the mobs	，他會幫你對付怪物
-on 10 different friendly Beasts such as Hunter Pets or Druids in Bear/Cat Form	在10個不同的友方野獸身上，例如獵人的寵物或處於熊/獵豹形態的德魯伊
-from her if you can afford it (35s)	，如果你買得起（35銀）
-If you were using maces up to this point you can buy a	如果你之前一直使用錘類武器，可以購買一把
-to avoid weapon skill issues for now	暫時避免武器技能問題
-Make sure you train |T132331:0|t[Vanish].	確保你訓練了|T132331:0|t|T132331:0|t[消失]。
-You will need it to unlock a rune soon	你很快需要用它來解鎖一個符文
-they will see through your disguise!	它們會看穿你的偽裝!
-Kill a foe 6 times while they are afflicted with	影響時將其擊殺 6 次，以獲得
-to gain stacks of	層數
-Once you have the	一旦你在擊殺 6 次後獲得了
-buff after 6 kills, use the	buff，再次使用你剛剛裝備的
-to combine them into a	來組合成
-on the |cRXP_ENEMY_Wooden Effigy	|cRXP_ENEMY_使用
-on a |cRXP_ENEMY_Young Threshadon	使用|cRXP_ENEMY_ |T237270:0|t[彩鰭魚食] r
-Another players needs to click the portal. Loot the	另一名玩家需要點擊傳送門。隨後從
-trained in order to acquire the	才能獲得
-rune	符文
-Stand next to the |cRXP_PICK_Beastly Effigy	站在|cRXP_PICK_野蠻塑像
-Go into	進入
-and cast	並施放
-(lvl 28 elite)	（28級精英）
-to taunt at least 2 enemies and kill one of them while they have the	嘲諷至少 2 個敵人，並在它們帶有
-debuff. This will give you a stack of the	debuff 時擊殺其中一個。這將使你獲得一層
-buff. Repeat this 5 times until you gain the	buff。重複此操作 5 次，直到你獲得
-Wait until they use	等待他們對你施放
-to remove the	來移除
-Click on/Run to the	點擊或跑向
-to summon the |cRXP_ENEMY_Treant Avatar	來召喚|cRXP_ENEMY_
-to summon the	來召喚
-to combine the samples into the	將樣本混合成
-on the |cRXP_ENEMY_Thunderhead Hippogryph	|cRXP_ENEMY_使用
-Once they are 5-10% HP, cast	一旦它們的血量降至 5-10%，施放
-then switch into	，然後變形為
-to kill them to gain a stack of	將其擊殺，以此獲得一層
-Talk to a	與費伍德森林北部的
-in northern Felwood, then follow it through Jadefire Run and kill any |cRXP_ENEMY_Satyrs	對話，然後跟隨它穿過碧火小徑，並擊殺它所經過路上的所有|cRXP_ENEMY_
-on |cRXP_ENEMY_Paxnozz	帕克斯諾茲|cRXP_ENEMY_
-on a |cRXP_ENEMY_Arbor Tarantula	（小動物）使用|cRXP_ENEMY_|T132599:0|t[空的誘餌籠]
-Run around the spot marked on your map until you see the ground moving. When you do, use the	在地圖上標記的地點附近跑動，直到你看到地面開始震動。此時，使用
-to summon a |cRXP_ENEMY_Sandworm	來召喚一隻|cRXP_ENEMY_沙蟲
-from him if you want.	，如果你想要的話。
-. Be careful as he has a massive health pool, casts	。小心，他擁有極高的生命值，會施放
-and summons	並召喚
-adds	小怪
-A green dragon flying above the farm	它是一隻在農場上空飛行的綠龍
-. He has a massive health pool, is immune to nature spells, has a	。他擁有極高的生命值，免疫自然系法術，擁有
-add that casts a frontal breath which does enormous damage	，它可以施放造成巨大傷害的正面吐息
-Be careful as the boss	小心，因為boss
-is standing right next to the NPC	就站在NPC旁邊
-inside the barn. Be careful as he has a massive health pool and casts an AoE	。小心他擁有巨大的生命值並施放範圍
-from her if you want	可以從她那裡最多購買5瓶
-Be careful.	小心。
-are lvl 41 elites	是41級精英怪
-. She has a massive health pool, is immune to nature spells, has a	。她有巨大的生命池，免疫自然法術，有一個
-The entrance is blocked by a	入口被一個
-(lvl 41 elite). Crowd control or kill it while you run inside	（41級精英怪）阻擋。控制或擊殺它，然後跑進去
-boss. Try to quickly get the intelligence and run away, don't fight the boss	首領旁邊潛行。想辦法快速獲取情報後立刻撤離，不要與首領交戰
-You are likely to die doing this quest due to the	執行此任務時你很可能會因為
-high damage but the runback is very short	的高傷害而死亡，但復活跑屍距離很短
-dealing high damage and has an AoE	造成高傷害並有範圍
-are elite and cast	是精英怪並會施放
-which hits for upwards of 500 damage. Skip this quest if you can't solo them	造成500以上的傷害。如果你無法單刷它們就跳過這個任務
-Be careful as He has a massive health pool, is immune to nature spells, has a	小心，他有巨大的生命池，免疫自然法術，有一個
-an attack that will hit you 3 times in a quick succession.	這是一種會快速連續攻擊你3次的技能。
-can hit you from range as well	也可以在遠程擊中你。
-are elite. They can be difficult to solo	是精英，單刷可能比較困難
-Look for	尋找
-Alondrius	阿隆迪烏斯
-, a boss elite that patrols the road. Kill him	，一個在道路上巡邏的精英首領。擊殺他
-This is looted instantly.	拾取是瞬間完成的。
-may attack you, have an escape path cleared	可能會攻擊你，請提前清理好逃跑路線
-a 10 second cyclone, and	一個持續10秒的颶風控制，以及
-a circle that does damage if you don't move out of it	一個如果不躲開就會持續造成傷害的圓圈
-on the |cRXP_ENEMY_Frozen Murloc	在|cRXP_ENEMY_冰凍漁人
-. Apply 5 stacks at once together to kill the |cRXP_ENEMY_Frozen Murloc	。一次性疊加5層以擊殺|cRXP_ENEMY_冰凍漁人
-Crossroads	十字路口
-otherwise go on foot.	否則就步行前往。
-to gain the	以獲得
-to gain another stack of the	以獲得另外一層
-Blink against the	對著牆上的
-on the wall to obtain the	使用閃現，可獲得
-onto the green circles one by one. At the end, blink against the	逐一踩上綠色圓圈。最後，使用閃現術撞向
-from a |cRXP_FRIENDLY_Reagent Vendor	材料商人|cRXP_FRIENDLY_
-on the two bellows attached to the blacksmith building in Strahnbrad. Once one of the bellows starts glowing red and fiery, cast	|T135826:0|t[烈焰風暴]。當其中一個風箱開始發出紅光並燃燒時，對第二個風箱再次施放
-again on the second bellow to ignite it as well. This will trigger the |cRXP_ENEMY_Ancient Fire Elemental	將其點燃。這將觸發|cRXP_ENEMY_古代火元素
-from the Auction House.	購買一個
-Alternatively an enchanter can craft it for you.	或者你也可以讓附魔師為你製作一張。
-Using Fire spells, unfreeze the	使用火焰系法術解凍
-. DO NOT KILL THEM!	。千萬別殺它們！
-Afterwards cast	隨後對他們施放
-on them and talk to them to receive their	，然後與他們對話即可獲得
-to decipher it into the	進行解讀，將其轉化為
-on |cRXP_FRIENDLY_Calyx Greenglow	破譯的達納蘇斯卷軸|cRXP_FRIENDLY_]，
-You must have the	你必須擁有
-buff to see	增益才能看到
-it costs 75 silver	花費75銀幣
-when you are next to the two dreamcatchers on the tree to create the	來合成
-at the Secluded Grave behind the tower to receive the	以獲得
-Travel to the arrow location. As you approach you will receive the	前往箭頭位置。靠近時會獲得
-Ensure you have	確保你已裝備
-equiped	裝備
-Note: |T134914:0|t|cRXP_LOOT_[Leaflet of Deeper Wilds]	注意：|T134914:0|t|cRXP_LOOT_[活頁：野性深遠]
-and |T134914:0|t|cRXP_LOOT_[Leaflet of Revive]	和 |T134914:0|t|cRXP_LOOT_[活頁：起死回生]
-In order to complete this quest you will need one person with a	為了完成這個任務，你需要隊伍中有一個人的揹包裡有
-in bags. It drops from the elite trolls in Jintha'alor in the Hinterlands. Only get it if no one in your Razorfen Downs party has it	。它掉落自辛特蘭辛薩羅的精英巨魔。只有在你的剃刀高地隊伍中沒有任何人擁有該物品時，才需要去獲取它
-kill any 3 bosses and you will be able to spawn a	擊殺任意3個Boss，你將能夠在
-near the Ghaz'rilla pool	譫妄古魂
-and you will be able to spawn a	後，你將能夠
-in her arena	譫妄古魂
-and complete	並完成
-event. Afterward you will be able to spawn a	事件。之後你將可以在黑鐵大道（通往貝爾加的道路）上召喚一個
-join a 10 man raid	加入一個10人團隊
-repeat Maraudon Princess or Zul'farrak runs	重複運行瑪拉頓公主或祖爾法拉克
-and channel one into four Ley Crystals in various zones in the world to spawn the	並在世界各地的四個地脈水晶處引導卷軸，以召喚出
-from your	派遣任務獲取4個
-expeditions and channel one into four Ley Crystals in various zones in the world to spawn the	並在世界各地的四個地脈水晶處引導碎片，以召喚出
-to receive	來獲得
-Stand on top of the	站在
-while standing on top of the scroll	站在卷軸上面時使用
-If there's someone nearby ask them to pull	如果附近有人，請他們幫忙把
-away for a while while you safely loot the rune	暫時拉走，這樣你就可以安全地拾取符文了
-If there's no one nearby you can die to	如果附近沒有人，你可以死在
-and then respawn while standing inside the house and outside of his line of sight. Then loot the book from inside the house either by using the interact key or angling your camera so you can click it	手裡，然後站在房子裡面且在他的視線範圍之外復活。接著通過使用交互鍵或者調整你的鏡頭角度來點擊它，從而在房子內部拾取書籍
-If there's no one nearby set your pet to	如果附近沒有人，將你的寵物|T136106:0|t[停留]在距離
-a decent distance away from	較遠的地方
-command to aggro him onto your pet. Once he's targetting your pet set your pet to	這會讓你的寵物返回到它的停留位置。走到書籍旁邊，使用
-this will make your pet return to it's Stay position. Walk next to the book and use |T132293:0|t[Feign Death] to drop combat and loot the rune	來脫離戰鬥並拾取符文
-You can get this rune at the same time as	如果你先推進那條任務線，你可以在獲取
-if you progress that questline first. Go to the	的同時獲得這個符文。如果你更想同時獲得這兩個符文，請前往
-rune guide if you'd rather get both runes at the same time	符文指南
-Head to the top of the tower marked on your map. Look for a red book laying in a corner next to a bookshelf, it's guarded by a	前往地圖上標記的塔頂。尋找放在書架旁角落裡的一本紅色書籍，它由一位
-Look for a red book in the marked location. It might be guarded by two level 55-56	在標記位置尋找一本紅色的書。它可能由兩隻55-56級的
-Look for a red book on a bench behind	在
-Loot it for the rune. Keep in mind you can't do it while in combat	拾取獲得符文。注意：戰鬥中無法操作
-If you're higher level you can loot it without pulling	如果你等級夠高，可以貼著陽臺邊緣拾取而不引到
-if you hug the very edge of his balcony, if you can't do it try asking someone to pull him away as you loot the book or kill him and his guards	；如果做不到，可以找人把他拉走再拾取書，或者直接擊殺他和他的守衛
-As a Hunter you can pull him away with your pet then cast	作為獵人，你可以用寵物將他拉走，然後施放
-while next to the book to drop combat and loot it. Make sure you pull the Overseer somewhere oustide of your line of sight or he might put you back in combat	，同時靠近書本脫離戰鬥並拾取。確保將監督者拉到你的視野之外，否則他可能會讓你重新進入戰鬥。
-Look for a red book in the marked location. It might be guarded by a couple level 57-58	在標記位置尋找一本紅色的書。它可能由幾隻57-58級的
-Look for a red book in the marked location. It's in a camp next to	在標記位置尋找一本紅色書籍。它位於
-Head to the campfire next to |cRXP_FRIENDLY_Professor Phizzlethorpe	前往|cRXP_FRIENDLY_菲茲爾索普教授
-gray book	灰色書籍
-Attack enemies down to low health. Cast	將敵人打至殘血。對其施放
-on them, then kill them whilst they're stunned 10 times to gain the	，並在其處於昏迷狀態下將其擊殺。如此重複10次，以獲得
-on 5 unique friendly players (including yourself) to gain the	|T135970:0|t[智慧祝福] 以獲得
-It is heavily recommended you get the	強烈建議你改為在洛克莫丹獲取
-in Loch Modan instead as it is a LOT easier	，因為這樣簡單得多
-It is NOT recommended to use the	不推薦用
-over the	代替
-or the	或
-Attack the |cRXP_ENEMY_Undying Laborer	不死的勞工|cRXP_ENEMY_。
-such as	例如
-when it falls over (you have 10 seconds to do so). Loot it for the	將其擊殺。然後摸屍體獲取
-Be careful as the |cRXP_ENEMY_Dark Strand Voidcallers	請務必小心，因為|cRXP_ENEMY_暗灘喚魔師
-(Ranged Cast: Deals around 175 Shadow damage). Be sure to LoS them as much as possible	（遠程法術：造成約175點暗影傷害）。建議儘可能多利用卡視角來躲避它們
-If you don't have	如果你還沒有
-already, it's worth doing now. If you don't want to, skip this step	，建議現在去獲取。如果你不想做，可以跳過此步驟
-Be careful as the |cRXP_ENEMY_Searing Infernals	請務必小心，因為 |cRXP_ENEMY_灼熱的地獄火
-(Passive Melee AoE: Deals 27-28 fire damage every 3 seconds), |cRXP_ENEMY_Felguards	（被動近戰範圍傷害：每3秒造成27-28點火焰傷害），|cRXP_ENEMY_惡魔守衛
-(Melee Instant: Deals around 140 damage and stuns for 2 seconds), and |cRXP_ENEMY_Mannoroc Lashers	（瞬發近戰：造成約140點傷害並擊暈2秒），而|cRXP_ENEMY_瑪諾洛克鞭笞者
-(Ranged Instant: Deals around 45 Fire damage, then 12-13 Fire damage every 3 seconds for 21 seconds) and	（瞬發遠程：造成約45點火焰傷害，隨後在21秒內每3秒造成12-13點火焰傷害）和
-(Ranged Cast: Deals about 125 Shadow damage)	（遠程讀條：造成約125點暗影傷害）
-Talk to the |cRXP_FRIENDLY_Adventurer's Remains	與地上的|cRXP_FRIENDLY_
-Kite him upstairs, then drop down to cast	把他風箏到樓上，然後跳下來，如有需要就施放
-If she doesn't give you the	如果他不給你
-, you may need to fight |cRXP_ENEMY_Stuart	，你可能需要再次與|cRXP_ENEMY_斯圖阿特
-Be careful as |cRXP_ENEMY_Defias Night Runners	小心 |cRXP_ENEMY_迪菲亞夜行者
-(Reduces movespeed by 35% for 25 seconds),	（降低移動速度35%，持續25秒），
-(deals double damage from behind. |cRXP_ENEMY_Defias Night Runners	（從背後造成雙倍傷害）。 |cRXP_ENEMY_迪菲亞夜行者
-, and |cRXP_ENEMY_Defias Enchanters	狀態， |cRXP_ENEMY_迪菲亞附魔師
-(deals about 150 fire damage) and have	（造成150點火焰傷害）和
-(slows attack and movespeed on hit)	（被擊中後會降低對方的移動和攻擊速度）
-and then kill them with	然後用
-5 times to gain the	5次來獲得
-You must have an active	你必須有一個活躍的
-on a fleeing enemy to receive the	以獲得
-You must train	你必須學習
-to acquire the	才能獲得
-from any Reagent Vendor	購買至少一個
-Have you friend remove the	讓你的朋友移除
-buff and ressurect you	buff並復活你
-engraving	符文
-on another player 5 times while their movement is impaired. You will gain a stack of	|T135968:0|t[自由祝福] 5次。每次成功施放，你都會獲得一層
-each time you do this	效果
-Once you have 5 stacks of	一旦你有5層
-, you will receive the	，你將獲得
-Complete this just outside of Maraudon. The	在瑪拉頓外完成這個任務。
-there cast	在那裡施放
-to get the quest	來獲得任務
-Heal	治療
-until he stands up	直到他站起來
-to be able to see the	才能看見
-patrols the area south of the road between the Undercroft and Corin's Crossing	在墓穴與科林路口之間的道路以南區域巡邏
-and kill mobs until he levels up. Once he does he will give you a free turn-in quest	並擊殺小怪直到他升級。升級後他會給你一個免費的交任務
-and keep killing mobs until he levels up again. Once he does he will give you another free turn-in quest and another quest to find a lich named	並繼續擊殺怪物直到他再次升級。他再次升級後，會給你另一個免費的交任務，以及尋找名為
-while you have the	使用
-Another player (Priest or Shaman) needs to click the portal. Loot the	另一個玩家（牧師或薩滿祭司）需要點擊傳送門。拾取
-(the shrine locations are marked on your map, you can also find any priest with the buff that can copy them to you)	（神龕位置已標記在地圖上，你也可以找任何帶有該增益效果的牧師，讓他們複製給你）
-(the shrine and a graveyard are marked on your map, you can also find any priest with the buff that can copy them to you)	（聖壇和墓地在你的地圖上已標記，你也可以找任何擁有該增益的牧師，讓他們複製給你）
-in front of |cRXP_PICK_Loa Shrine	（位於杜隆塔爾或貧瘠之地）前輸入|cRXP_PICK_ /kneel
-at a graveyard or by kneeling in front of another priest with the buff when they /pray for you	或跪在另一位擁有該增益的牧師面前，當他們對你使用/pray時獲得
-You must be at least level 31 in order to cast	你必須至少達到31級
-on a level 33 |cRXP_ENEMY_Slitherblade Tide Priestess	滑刃潮汐女祭司|cRXP_ENEMY_使用|T136206:0|t|T136206:0|t[精神控制]
-While it is under the affects of	在受到
-Press Escape afterwards to cancel the	隨後按下ESC鍵取消
-Find a Rogue with the	找一名帶有
-rune and	符文和
-trinket to	飾品的潛行者，在荊棘谷對任意
-any |cRXP_ENEMY_Bloodscalp Troll	使用|cRXP_ENEMY_|T133644:0|t[搜索]
-. A Mage must then use a	。隨後需要一名法師使用
-to decipher it for it to become a |T134938:0|t[|cRXP_LOOT_Deciphered Troll Scroll	將其解讀，使其變為|T134938:0|t[|cRXP_LOOT_解譯的巨魔卷軸
-Alternatively buy a	或者直接從拍賣行購買
-from the Auction House and have a Mage decipher it, or buy the already |T134938:0|t[|cRXP_LOOT_Deciphered Troll Scroll	，找法師將其破譯，或者直接購買已破譯的 |T134938:0|t|T134938:0|t[|cRXP_LOOT_解譯的巨魔卷軸
-Ensure you have 2 active running	前往該處前，確保身上有2層活躍的
-Head to the bottom of the crypt. Loot the	前往地窖底部。從右側的書架上拾取
-from a Bookshelf to the right and	，再從左側的桌子上拾取
-Enter the Town Hall in Hearthglen and interact with the	進入壁爐谷的市政廳，與講臺上的
-located on the podium. Watch out as the area is filled with elite mobs	互動。注意該區域遍佈精英怪物
-The rune of	符文
-is also located in Tyr's Hand, if you don't want to get it now skip this step	同樣位於提爾之手，如果現在不想獲取可以跳過此步驟
-drops from the last boss of Demon Fall Canyon the new dungeon added in SoD. Start looking for a group for it as you head to Ashenvale	由探索賽季新增地下城惡魔之隕峽谷的最終首領掉落。在你前往灰谷時，就可以開始尋找該副本的隊伍了
-To turn in the first quest in this chain you will need 4	要交這個任務鏈的第一個任務，你需要4個
-on top of other materials which can be bought from the auction house. Look for a group to run the Stratholme(undead) dungeon	，此外還需要其他材料，這些材料可以從拍賣行購買。找一個隊伍去刷斯坦索姆（亡靈區）副本
-Travel to the	前往位於東瘟疫之地的
-located in EPL. Damage one another with the opposite faction priest and then use the	。與對立陣營的牧師互相造成傷害，然後使用
-item you received from turning in the previous quest to heal each other	（通過提交上一個任務獲得的物品）來治療彼此
-on you while you're next to the gates of Stormwind. This will make the city guards no longer attack you and let you safely enter the enemy capital	。這樣城市衛兵就不會再攻擊你，讓你安全進入敵方主城
-on you while you're next to the gates of Orgrimmar. This will make the city guards no longer attack you and let you safely enter the enemy capital	。這樣城市衛兵就不會再攻擊你，讓你安全進入敵方主城
-Start looking for a group for the Dire Maul West dungeon, for the next quest you need to kill	開始為厄運之槌西副本尋找隊伍，因為下一個任務需要擊殺
-one of the dungeon bosses	副本中的一個首領
-Note: You must have	註釋：你必須從訓練師那裡學習了
-from your trainer to open it	才能打開它
-Walk around past	繞過
-and jump down to reach the chest	跳下去拿寶箱
-inside the stable to get the	以獲得
-Graveyard	墓地
-ALONE	獨自一人
-Make use of	利用
-to avoid being detected	來避免被發現
-Library	圖書館
-to make the NPCs neutral	來使NPC中立
-You have to learn	你必須學會
-before you can obtain	才能獲得
-on the tree	施放
-You must level your	你必須將你的
-to at least 125 to obtain the	提升到至少125以獲得
-Do NOT destroy	請勿摧毀
-as it is used for gather future runes	，後續收集符文時會用到
-to at least 45 to obtain the	升至至少45才能獲得
-to obtain the	來獲得
-You need to train	你需要訓練
-until you receive a	直到你獲得
-to at least 225 to obtain the	升至至少225來獲得
-You must have trained	你必須已經學了
-in order to obtain this rune	才能獲得此符文
-In order to start the quest for this rune you need to have completed "The Manor, Ravenholdt" quest introducing you to the Ravenholdt rogue faction. In order to receive it talk to	為了開啟該符文的任務，你必須先完成“拉文霍德莊園”任務，該任務會向你引入拉文霍德潛行者陣營。要接取該任務，請前往暴風城與
-in Stormwind	對話
-This will reveal which	這將揭示哪一個
-needs to be looted	需要被搜刮
-in Mulgore at level 3+	（只需3級以上）
-in Mulgore solo	獨自在莫高雷獲取
-NOTE:	注意：
-does NOT apply any	不會疊加任何
-do NOT apply any	不會疊加
-NOTE: the	注意：
-does NOT work	不起作用
-, now is a good time to do it	，現在正是時候去完成它
-Kill enemies having dealt damage using a Nature spell (	擊殺敵人前，至少對其使用一次自然法術（
-), a Frost spell (	）、冰霜法術（
-), and a Fire spell (	）和火焰法術（
-) on them at least once. Do this 10 times to gain the	）造成傷害，完成10次以獲得
-Damage taken from	來自
-is reduced to 91 whilst the	的傷害降低至91點，同時
-is equipped	裝備時生效
-Let |cRXP_ENEMY_Scorpid Workers	讓|cRXP_ENEMY_蠍子工人
-on you, then take damage from it 10 times to gain the	，然後承受其傷害10次，以獲得
-Let |cRXP_ENEMY_Bristleback Shamans	讓|cRXP_ENEMY_鬃毛薩滿
-on you and take damage from it 10 times to gain the	承受其傷害10次，以獲得
-It makes a	如果你在1000碼範圍內，它每5分鐘會發出
-sound every 5 minutes if you're within 1000 yards, and shows a Lightning Strike on its location if you're within 300 yards and facing it	的聲音；如果你在300碼範圍內且面朝它，還會在其位置顯示一道閃電打擊
-Attack enemies down to low health, then cast	將敵人打到低血量，然後對他們施放
-on them to kill them. Do this 10 times to gain the	將其擊殺。重複10次即可獲得
-in Silverpine Forest at level 1+	在銀松森林1級以上時獲取
-to summon the |cRXP_ENEMY_Decayed Elemental	來召喚|cRXP_ENEMY_腐朽的元素生物
-(Ranged Instant: Deals about 50 damage and roots for 8 seconds) and is level 15	（遠程瞬發：造成約50點傷害並定身8秒），且等級為15
-Make sure to check its form (debuffs). If it's in	務必檢查它的形態（減益效果）。如果是
-, deal	，就使用
-Alternatively, buy the materials to craft them yourself: 2	或者，你也可以購買材料自己製作：2
-to craft the oil), 1	來製作魚油），1
-, and 2	，以及2
-Be careful as |cRXP_ENEMY_Hirzek	因為 |cRXP_ENEMY_希爾澤克
-(Ranged Cast: Deals about 110 Nature Damage) and is a level 25 elite. He is soloable, but you may want to find someone to assist you	（遠程施法：造成約110點自然傷害）並且是25級精英。它是可以單刷，但是你可能需要找人協助你
-If you die in the process talk to the	如果在這個過程中死亡，與
-to teleport you to your corpse	對話，將你傳送至屍體處
-Make sure your	確保你的
-doesn't wear off. It lasts for 30 seconds	不會過期。它持續30秒
-to jump down carefully toward the	來小心地跳向
-Click on the	點擊
-and increases your damage taken by 50%	並使你受到的傷害提高50%
-Kill the |cRXP_ENEMY_Searing Infernal	站在符文內|cRXP_ENEMY_，
-and WHILE STANDING INSIDE THE RUNE	進行擊殺
-You must first acquire the rune for	你必須先獲得
-before you acquiring the	符文才能獲得
-to see	形態下才能看到
-and head into Bough Shadow with it (the area with all level 60+ elites) and look for a |cRXP_PICK_Bough of Shadows	並控制它前往林蔭墓地（那個全是60級以上精英怪的區域），尋找一棵|cRXP_PICK_ 暗影枝椏
-and look for one of the |cRXP_PICK_Bough of Shadows	並在大樹蔭中尋找一顆 |cRXP_PICK_暗影枝椏
-Before looting the |cRXP_PICK_Bough of Shadows	在拾取|cRXP_PICK_ 暗影枝椏
-. You're about to receive a very high damaging debuff which deals percentage based damage. Be ready to Hearthstone after looting	。你即將獲得一個會造成百分比傷害的極高傷害減益效果。拾取後請做好直接使用爐石回城的準備
-Acquire the following materials and have an Engineer make a	收集以下材料並讓工程學玩家為你製作一個
-for you. Note the	注意，
-can be bought from the Auction House and the	可以從拍賣行購買，而
-Alternatively you can buy a	或者你可以直接從拍賣行購買
-Ensure you are full HP with	確保你處於滿血狀態並激活了
-active as you will receive damage while channeling and throughout the fight	因為你在引導過程中以及整個戰鬥期間都會受到傷害
-on any critter to receive a	|T136163:0|t[吸取靈魂] 來獲得一個
-Ensure he dies while you also have	確保他在你也對他使用
-to receive an	來獲得一個
-at the |cRXP_FRIENDLY_Dead Acolyte's	|T133447:0|t[|cRXP_FRIENDLY_能量耗盡的神器
-debuff	|T136008:0|t[血祭]debuff
-to call forth	來召喚
-and use your Imp to also attack it. You will need the assistance of another Warlock or Mage to help break it	並使用你的 小鬼 一起攻擊它。你需要另一個術士或法師的協助來摧毀它
-up stairs next to the floating	使用
-to summon a level 36 elite |cRXP_ENEMY_Void Seeker	，會召喚一隻36級精英|cRXP_ENEMY_虛空探索者
-to damage yourself below 70% health. Afterwards	將自身生命值降至70%以下。隨後
-will transform into	會轉化為
-Click on the Altar to summon	點擊祭壇以召喚
-but make sure to use	，但請務必提前使用
-to turn it into a	將其變成
-on |cRXP_ENEMY_Skeletal Flayers	為止，對|cRXP_ENEMY_
-Before clicking the |cRXP_PICK_Altar	在點擊|cRXP_PICK_ 祭壇
-as you are about to take substantial damage upon clicking the |cRXP_PICK_Altar	，因為在點擊|cRXP_PICK_ 祭壇
-You have to burst the	你必須快速擊殺
-since he regains health every few seconds	因為它每幾秒就會恢復生命值
-You may also buy the	你也可以從拍賣行購買
-at the |cRXP_PICK_Gong	敲擊|cRXP_PICK_銅鑼
-on the |cRXP_ENEMY_Combat Dummy	|cRXP_ENEMY_施放
-Kill |cRXP_ENEMY_Blackrock Orcs	在黑石要塞擊殺|cRXP_ENEMY_黑石獸人
-It is also recommended you run the	建議你也使用
-rune as you will be killing adds throughout the fight	符文，因為你將在整個戰鬥中擊殺小怪
-to increase you swim speed for the next 4 min.	來提升游泳速度，持續4分鐘。
-for a level 15 quest later. You can unlearn it afterwards	。你可以在完成之後遺忘該專業
-and equip it	並裝備它
-until you're down to 1 Silver	，直到只剩1銀幣為止
-If you loot any	將任何拾取到的
-turn them into	製作成
-Remember to make	記住將任何拾取到的
-if you picked up a	[劣質的石頭]
-as a minimum. Do not train excess abilities. Save your money	。不必學習多餘技能，省錢為主
-for your Off-Hand	作為副手武器
-. Equip it	並裝備它
-and equip it in your Main-Hand	並裝備在主手
-as your reward. Equip it	作為獎勵。裝備它
-while waiting	並製作
-as your reward. Equip it in your Off-Hand	作為獎勵。裝備在副手
-. Aim to have about 10	. 目標是湊齊大約 10個
-and 20	和 20個
-along with 2	以及2條
-. Equip it when you are 15	，15級時裝備它
-if you trained	如果你學習了
-reward. Save it for later	作為獎勵。之後需要
-Choose	選擇
-as your reward. Don't worry if you can't equip it yet, you will train 2H Maces very soon!	作為獎勵。不必擔心現在裝備不了，馬上就能學雙手錘了！
-now if you didn't earlier	裝上
-and equip it in your Main-Hand. Equip the	並裝備在你主手。副手裝備
-from earlier in your Off-Hand	（之前獲得的）
-. Equip it when you're level 11	。在11級時裝備
-. Buy any	。購買任何
-If you aren't able to acquire a	如果你無法獲得
-buy a	就購買
-and equip it when you are 15	在15級時裝備
-if you can afford it or something better from the Auction House	或者從拍賣行買更好的裝備
-as you need	根據需要
-You will level	小蛋
-to 10 later using	把
-and your	和
-to make Herb Baked Eggs. Do this until your Cooking has reached level 10	來製作草藥烘蛋。把烹飪練到10級
-while waiting for the boat to Menethil Harbor	等級
-if in stock	就購買
-. Aim to have about 40	. 目標是湊齊大約 40 個
-and 40	和 40個
-along with 1	以及1條
-. Equip it when you are 15 if you aren't already	。15級時裝備它
-Level up your	用你之前打到的
-using the	[大塊野豬肉]
-you farmed earlier. Level it to 10 ideally	儘量升到10級
-You need to save 10	你需要保留 10個
-class quest later	職業任務用
-in the Auberdine Moonwell	使用
-can	可以
-you for 6 seconds	你持續6 秒
-and a 3 second	和3秒的
-if it's an upgrade	如果它是裝備升級的話
-in your Mainhand when you are 21 and	，並在副手裝備
-Be careful. He can cast	小心。他能施放
-. Use your	。如果需要的話，使用你的
-cast Rejuvenation (Heal) and	會施放回春術（治療），而
-are tanky	則比較抗打
-Be very careful. Kill the patrolling	小心。在拉怪之前，先擊殺巡邏的
-you just killed. Otherwise you may bodypull additional burning blade mobs	。否則你可能會引到額外的火刃怪
-in the Rogue's Quarter. Buy a	對話。從他那裡
-Save up your	保存你的
-. This will allow you to create a wand later	。後續製作魔杖需要
-You need	你需要
-for this quest	來完成這個任務
-. They are higher level	。它們的等級更高
-. This will be used to make your wand later	，這些將用於稍後製作你的魔杖
-You can talk to	你可以從外面或碉堡的頂部與
-from outside or on top of the bunker	對話
-for your wand. This is the last chance to get enough before Silverpine Forest	用於製作你的魔杖。這是進入銀松森林前收集足夠數量的最後機會
-as you won't need it	因為你不會再用到它
-Buy a lot of	購買大量
-Go to the southern islands if you're not almost done with this quest at this point. Many	如果任務進度還不夠的話，前往南方島嶼。
-can be found there	龍蝦人
-from the follow-up of this quest, you can skip it if you want	如果你想的話可以跳過
-Be careful! Clear the entire front area of the barn and pull the	小心！清空谷倉前的整個區域，將
-outside one by one.	逐個拉到外面。
-Be careful if	小心，如果
-is up, SHE WILL KILL YOU! She has a 130 damage shield on a 15s cooldown, and 110 damage instant shock ability	活躍，她會殺死你！她有一個15秒冷卻、130傷害的盾牌和110傷害的瞬時衝擊能力
-are up to level 16 and have a 5 second melee range stun ability	等級高達16級，擁有5秒冷卻的近戰範圍眩暈能力
-.Buy a	對話。
-from him for your off-hand.	|T135343:0|t[戰士闊劍]作為你的副手武器
-Be careful! His melee hits deal a lot of damage and he is protected by a	注意！他的近戰攻擊傷害非常高，而且他還受到一名
-. They can net you and shoot at you from ranged distance	的保護。他們可以對你施放投網，並在遠程對你進行射擊
-can execute. Stay above 20% health	可以斬殺。把血量保持在20% 以上！
-You can also grind until your	你也可以繼續刷怪直到
-is back up	CD轉好
-He has a chance of spawning every time a	每次擊殺一個
-has a chance of spawning every time a	半人馬
-Be careful! These mobs are tougher than they look and are easily double pulled.	注意！這些怪物實際強度高於外觀，且極易同時引到兩隻。
-which deals a high amount of damage!	造成大量傷害！
-Channel	對北郡葡萄園各處的火焰使用
-on the fires throughout the Northshire Vineyards	並引導
-Stay near |cRXP_FRIENDLY_Lord Darius Crowley	靠近|cRXP_FRIENDLY_達利烏斯·克羅雷領主
-(Passive Aura: Greatly increases haste, health regeneration, and resource regeneration)	（被動光環：大幅提高急速、生命恢復和資源恢復）
-Use your |cRXP_FRIENDLY_Gilnean Mastiff	如果需要的話，使用你的|cRXP_FRIENDLY_吉爾尼斯巨犬
-spell to help locate |cRXP_ENEMY_Bloodfang Lurkers	技能來幫助定位|cRXP_ENEMY_血牙潛伏者
-(Passive Aura: Greatly increases haste, health regen, and mana regen)	（被動光環：大幅提高急速、生命恢復和法力恢復）
-Run into the road to get stuck in a	跑到路上，觸發
-and summon the |cRXP_ENEMY_Dark Scout	並召喚出|cRXP_ENEMY_黑暗斥候
-to distract the	來吸引
-to become	進入
-Whilst	在
-, you can cast most spells. The	狀態下，你可以施放大多數法術。
-breaks upon entering combat	會在進入戰鬥後解除
-NOTE: |cRXP_ENEMY_Mountain Mastiffs	注意：|cRXP_ENEMY_山地獒犬
-detection	偵測能力
-(Ranged instant: Stuns for 4 seconds and deals damage)	（遠程瞬發：眩暈4秒並造成傷害）
-on your |cRXP_FRIENDLY_Gilnean Militia	吉爾尼斯徵兵|cRXP_FRIENDLY_
-to scare away |cRXP_ENEMY_Putrescent Maggots	來驅趕|cRXP_ENEMY_
-5 times on an |cRXP_FRIENDLY_Injured Draenei	5次，目標為你身旁的|cRXP_FRIENDLY_受傷的德萊尼
-. They're scattered all around the starting zone	。他們分散在整個新手區域各處
-on |cRXP_ENEMY_Nestlewood Owlkins	|cRXP_ENEMY_引導
-proc, then cast	觸發，然後施放
-. Repeat this twice	。重複兩次
-on a |cRXP_ENEMY_Training Dummy	施放|cRXP_ENEMY_暗言術：痛
-you see along the way. Skip this step once you get to the top of the river, you'll complete it later	使用。到達河流上游後跳過此步驟，稍後會完成
-While they are in combat, cast	趁他們戰鬥時，對他們施放
-on them, then accept the quest	，然後接任務
-Follow	跟隨
-. He will buff you with	。他會為你施加
-which grants 150% increased swim speed and water breathing	，使你的游泳速度提高150%，並獲得水下呼吸效果
-If a |cRXP_ENEMY_Murloc	如果有 |cRXP_ENEMY_魚人
-which grants increased movement speed and invisibility	，使你獲得移動速度提高和隱身效果
-at the naga flag	|T132288:0|t[樹偽裝工具包]
-Be aware as |cRXP_ENEMY_Rockjaw Scavengers	注意：|cRXP_ENEMY_石顎拾荒者
-(Deals damage, but gives you a |cRXP_LOOT_Priceless Rockjaw Artifact	（造成傷害，但會給你一個|cRXP_LOOT_無價的石顎穴居人神器
-3 times	3次
-5 times on a |cRXP_FRIENDLY_Wounded Sentinel	施放|cRXP_FRIENDLY_快速治療
-5 times on a	施放
-3 times on the	然後
-to kill |cRXP_ENEMY_Grellkin	擊殺洞穴內的|cRXP_ENEMY_
-on |cRXP_ENEMY_Rageclaw	怒爪|cRXP_ENEMY_
-next to the altar then defend it	然後保護它
-Defend the	保護
-against the attackers	並抵抗來襲的敵人
-to kill	擊殺
-to burn Shatterspear buildings	來燒燬碎矛建築
-to transform into a Panther	來變身成黑豹
-to transform into a Panther again	再次變身成黑豹
-Sneak up to	潛行到
-all the way up the scaffolding. Wait out the RP again	身旁，爬上腳手架。再次等待劇情完成
-on a |cRXP_ENEMY_Whitetail Stag	白尾鹿|cRXP_ENEMY_、
-on |cRXP_ENEMY_Grizzled Thistle Bears	灰斑薊熊|cRXP_ENEMY_、
-at the |cRXP_PICK_Devouring Artifact	使用|cRXP_PICK_ |T133749:0|t[予生者幼苗]
-at the back of Jangolode Mine	使用
-on a |cRXP_ENEMY_Overloaded Harvest Golem	過載的麥田傀儡|cRXP_ENEMY_
-next to the |cRXP_FRIENDLY_Homeless	無家可歸的暴風城平民|cRXP_FRIENDLY_
-while inside Mortwake's Tower	使用
-while inside the Deadmines instance	使用
-Open	打開
-to disguise yourself	來偽裝自己
-from her. Equip when you are level 21	從她那裡。在達到21級時裝備上
-Drag the	將
-onto your Action Bars	拖到你的動作條上
-You can mount normally with the item and fly in	下飛行，同時保持
-whilst	狀態
-Click off the	點擊取消
-Damage the |cRXP_ENEMY_Lurking Worgen	將|cRXP_ENEMY_ 潛藏狼人
-to weaken him	使用以削弱他
-when	施放
-This has a 15 second cooldown. Pull multiple	該技能冷卻時間為15秒。可同時拉取多隻
-simultaneously time to expedite the process	以加快進度
-to find	來尋找
-to interrupt the	打斷
-to interrupt	打斷
-(increased damage and attack speed) at low health	(增加傷害和攻擊速度)
-to increase your speed	來增加你的速度
-Make sure to use your	記得使用你的
-. While in the vehicle you are immune to fall damage	，乘車時免疫摔落傷害
-to see them	來看清它們
-to heal if needed	來治療
-. They can kill you very easily	，他們很容易將你擊殺
-on cooldown and spam	並狂按
-on the corpse of	殘酷主人“裂影”
-next to the first trough	使用
-next to the second trough	使用
-next to the third trough	使用
-Buy one or two	購買1把或者2把
-attack you	攻擊你
-If you lost your Shredder, mount a	如果你失去了你的伐木機，騎乘1臺
-if your |cRXP_FRIENDLY_Shredder	如果你的|cRXP_FRIENDLY_切割機
-Be careful of the	小心
-. You will get launched away if stepped on	。踩到會被彈飛
-to kill an	來擊殺
-to become invisible	來變為隱形
-to summon a new	召喚一個新的
-near	靠近
-Let her give you the	接受她給予的
-at fires and	瞄準火焰和
-(red raptor). He can oneshot you	（紅色迅猛龍），它可以一擊秒殺你。
-whenever he's on fire	時，在他身上著火時使用
-Take the elevator to the upper floor of the building where	乘坐電梯前往
-is located	所在的建築上層
-to increase your movement speed	來提高你的移動速度
-Click	點擊在平臺頂部的
-on top of the platform to weaken her	來削弱她
-at the Northern Vista	使用
-who will assist you with the upcoming quests	，它們將協助你完成後續任務
-again to ride the Turtle if this did not happen automatically	再次對話以乘坐海龜，如果這沒有自動發生
-Looting them will give you the	拾取
-buff for 60 seconds (+20% damage dealt and taken, stacks up to 5 times)	buff，持續60 秒
-Place the	將
-and have him run into it	的前面，使其跑進去
-There are multiple	該區域有多個
-in the area. The	。只有
-looking one contains the	那本包含
-Avoid the rotating ice blasts and the blue circles on the ground. You lose a stack of	避免旋轉冰爆和地上的藍色圓圈。你會失去一層
-when hit each time	當每次被擊中時
-The easiest way to do this is by mimicking	做到這一點的最簡單方法是模仿
-movements	的移動
-Avoid getting hit by the	避免被
-. You lose stacks when they attack you	擊中。當它們攻擊你時，你會失去層數
-Ignore	別管
-. He will get killed by	，他之後會被
-afterwards	殺掉
-to destroy	摧毀
-to destroy the	摧毀
-from him. Equip it once you are level 21	從他那裡。在21級時裝備它
-instead if you have Assasination or Subtlety specialization	（如果你有刺殺或竊密專精）
-Follow and protect them from	跟隨並保護他們免受
-as they start cutting wood. Loot the	的攻擊。當苦工開始砍木頭時，
-on the ground as it appears	會出現在地上，請立即拾取
-on the green fires	使用
-at the centre of the cave	使用
-Climb the tower and aim the	爬上塔樓，用
-to chop down	砍倒
-at the Smoldering Brazier to summon	來召喚
-comes out, he hits hard	出現，要小心，他攻擊力很高
-at the broken wagon	使用
-to fly back to Hellscream's Watch	飛回地獄咆哮崗哨
-when inflicted with	來解除它
-on the Totem Mound and protect it from incoming	並保護它免受來襲的
-They are stealthed! Use	它們處於潛行狀態！使用
-to detect them	來發現它們
-sit still for 1 minute	原地坐下保持1分鐘
-Skip this step if you'd rather buy the	如果你想直接從拍賣行購買
-will provide a high DPS increase in early levels	可以在低等級時提供很高的DPS
-Also check for any high DPS	順便看看有沒有當前或稍後可用的高DPS的
-upgrades that you can use now/soon	升級裝備
-It is important to turn in this quest as soon as you get the	重要:在你獲得
-drop	掉落後立即交任務
-to see the |cRXP_PICK_Kobold Tracks	在小地圖上查看 |cRXP_PICK_狗頭人蹤跡
-to track them on your minimap	在你的小地圖上追蹤他們
-at the |cRXP_PICK_Spirit Stone	處使用|cRXP_PICK_ |T134743:0|t[大地靈契]
-on |cRXP_FRIENDLY_Mountaineer Dolf	在外面的 |cRXP_FRIENDLY_巡山人多爾夫
-. If you can't afford it, skip this step	。如果買不起就跳過這一步
-while waiting for Boats to level your	|T135805:0|t[基礎營火]，以便在不浪費時間的情況下提升你的
-repeatedly until you have <10% health then jump down the ledge (NOT into the water) next to the flight master and die intentionally	直到你的生命值低於10%，然後沿著飛行管理員旁的懸崖旁跳下（不要跳進水裡）故意死掉
-Die and respawn at the Spirit Healer by using	通過使用
-and standing on the Bonfire next to you	減少血量並站在你旁邊的營火上自殺，然後在靈魂醫者處復活
-while standing on the snowy patch to collect the	來收集
-on Boats to level your	|T135805:0|t[基礎營火]，以便在不浪費時間的情況下提升你的
-next to the rock statue to summon the	來召喚
-Buy one	從她那裡購買一個
-and three	和三個
-from her. This is for a 900xp quest	。這是一個900點經驗值的任務
-(in your Profession Book)	（在你的專業技能書中）
-Buy Three	從拍賣行
-from her as you can	購買儘可能多的
-Destroy the	摧毀
-as it's no longed needed for anything	，因為你已經不再需要它了
-Save 10	保留10塊
-for a quest later. Make sure you do not sell it	以備後續任務使用。切記一定不要賣掉
-Make sure you have 10	確保你的揹包裡有10張
-Be careful! He is strong and is guarded by at least two	小心！他是一個強力精英，並且至少有兩個
-Delete any	摧毀任何
-you have left	你剩餘的
-or 10 if you can afford them	或如果你能負擔的起，就購買10個
-if you can	購買一個
-Right-click	右鍵點擊
-or use the macro(In the Active Items Frame) to remove it	或使用宏（在可用物品框架）來移除它
-Do not use	走路或從塔上跳下時不要使用
-while walking or jumping off the tower. Save it until you reach the mountain	留到你到達山那裡再用
-Buy up to three	如有需要，
-as needed	購買最多三個
-on a |cRXP_ENEMY_Windsong Crawler::254588	施放|cRXP_ENEMY_ |T132164:0|t[馴服野獸]
-Buy enough	購買足夠的
-to have at least 5	，使包內至少擁有 5 個
-Try to avoid getting close to him or he will cast	儘量不要靠他太近，否則他會施放
-which stuns you for 3 seconds	，這會讓你昏迷3秒
-at the Shrine to summon a	以召喚一個
-You can also loot the	你也可以拾取地上的
-while waiting for the boat to Azuremyst Isle	技能
-Use the pillars and structures to LoS if needed to avoid their	必要時利用柱子和建築物卡視角以躲避他們的
-casts	施放
-at the base of the waterfall	在瀑布底部
-Remember to cast	記得在需要時對自己或隊友施放
-from him or check the Auction House for a better one	從他那裡，或者查看拍賣行尋找更好的
-. Equip it at level 21	，在21級時裝備
-which is a 5 second long cast and will summon 2 |cRXP_ENEMY_Voidwalkers	施法時間為 5 秒，並會召喚 2 個 |cRXP_ENEMY_虛空行者
-Be aware the |cRXP_ENEMY_Dragonmaw Raiders	注意 |cRXP_ENEMY_龍喉襲擊者
-on you	在你身上
-if |cRXP_FRIENDLY_Kixxle	如果 |cRXP_FRIENDLY_吉克斯勒
-deals significant damage whereas the	輸出傷害很高，而
-provides more survivability	則提供更強的生存能力
-Note: You should also level your	注意：你也應該將
-to 50 for an easy 2,000XP quest in Duskwood. Buy as many	練到 50 級，以便在暮色森林完成一個輕鬆獲得 2000 經驗的任務。購買儘可能多的
-as you need to level it to 50. You can cook them once you get to the Inn at Duskwood	，以便將烹飪練到 50。到達暮色森林的旅店後即可將它們烹飪
-and also snare with	減速你
-to combine it with the	將其與
-at the Shrine of Remulos	在雷姆洛斯神殿合併
-Ensure you have 3	請確保你有 3 塊
-for the follow up of this quest chain	用於該任務鏈的後續
-If you still need	如果你還需要
-buy some from the Auction House	，就從拍賣行買一些
-on a |cRXP_ENEMY_Irradiated Invader	對 |cRXP_ENEMY_輻射入侵者
-on a |cRXP_ENEMY_Irradiated Slime	或者|cRXP_ENEMY_
-Take the	將
-to |cRXP_PICK_The Sparklematic 5200	交給 |cRXP_PICK_閃光機5200
-If you are able to obtain a	如果你能夠獲得
-finish this quest. If not, abandon it	就完成這個任務。如果沒有，就放棄它
-are in	在
-along the river streams	狀態下沿著河流巡邏
-as they die which deals Fire damage in close proximity	，對附近單位造成火焰傷害
-will continously throw	會持續從遠處投擲
-on a |cRXP_ENEMY_Elder Moss Creeper	|cRXP_ENEMY_施放 |T132164:0|t[馴服野獸]
-She may be dead or busy fighting	她可能已經死亡或正在與
-if he attacks Darkshire. If that happens consider grinding mobs near the town until she respawns or changing your layer (if possible)	如果他攻擊夜色鎮。如果發生這種情況，可以考慮在城鎮附近刷怪直到她復活，或者更換你的位面(如果可能)
-along with summoning multiple	，並召喚多個
-Accepting this quest will make |cRXP_ENEMY_Tapoke "Slim" Jahn	接取此任務會使 |cRXP_ENEMY_"乾柴"塔伯克·賈恩
-and run away outside	並跑到外面
-You will gain the	完成此任務後，你將獲得
-buff for 1 hour after turning in this quest, increasing your movement speed by 40% and attack speed by 30%	增益，持續 1 小時，使你的移動速度提高 40%，攻擊速度提高 30%
-to start collecting	開始收集
-If your pet has no abilities other than	如果你的寵物沒有其他技能除了
-, ditch your pet and tame a level 58 |cRXP_ENEMY_Bat	, 扔掉你的寵物然後去馴服一隻58級的 |cRXP_ENEMY_蝙蝠
-to feed your new pet	餵你的寵物
-next to the Tower entrance	在塔樓入口旁
-. This ability stuns for 5 seconds. Avoid aggroing multiple at the same time	該技能會讓玩家昏迷5秒 避免同時引到多隻
-at the silos to make them spawn. If the silo isn't pulsing blue then it cannot spawn any	在倉庫附近讓蟲子刷新 只有閃爍藍光的倉庫才能刷新
-Multiple |cRXP_ENEMY_Temporal Parasites	多隻 |cRXP_ENEMY_時光寄生蟲
-on you severely reducing your movement and attack speed	大幅降低你的移動和攻擊速度
-The |cRXP_ENEMY_Parasites	這些 |cRXP_ENEMY_寄生蟲
-to evade them	讓它們脫戰
-on a |cRXP_FRIENDLY_Draenei Survivor	，對其施放|cRXP_FRIENDLY_ |T135923:0|t[納魯的祝福]
-Buy more stacks of	在等待劇情結束時，向他購買更多組
-on a |cRXP_ENEMY_Barbed Crawler	對水中的 |cRXP_ENEMY_帶刺的螃蟹
-to tame it	施放以馴服它
-to teleport back to Emberglade	傳送回灰燼林地
-on his corpse	|T132484:0|t[德萊尼旗幟]
-and restock on	|T132382:0|t[鋒利的箭]
-is level 19. Be ready to use a Healing Potion or	為 19 級。
-if required. Skip this step if you are unable to kill him	|T135923:0|t[納魯的恩賜]。如果你無法擊殺他，可跳過此步驟
-from him or check the Auction House for a	從他那裡 或者查看拍賣行購買
-if you can afford it or check the Auction House for a better one	|T135489:0|t[重型彎弓]，或者在拍賣行尋找更好的弓
-at the Ruins of Stardust small fountain	使用
-from her if you can afford it. If not, you can buy it later	如果錢不夠，可以今後再來買
-in your mainhand	裝備在主手
-reward from Hogger	選擇
-reward. This is an incredibly valuable item all the way through to level 70	這個任務獎勵是一件非常有價值的道具，一直到 70 級都很有用
-Ensure you have at least 2	確保在到達赤脊山前至少擁有 2 個
-(Frontal cone) and	（前方扇形） 和
-(5 second duration fear)	（5秒恐懼）
-from him or check the Auction House for a better/cheaper one	從他那裡，或者查看拍賣行尋找更好/更便宜的
-from him or check the Auction House for a better/cheaper weapon	或去拍賣行找一把更好/更便宜的武器
-to create a	來創建一個
-hitting you 3 times at once	同時擊中你3次
-You can buy these from the Auction House, trade players for them or use	你可以從拍賣行購買，與其他玩家交易，或者如果你學了
-if you have it to make them	也可以自己製作
-profession to craft them if possible	專業，儘量自己做
-to try and find them	嘗試找到他們
-to begin the quest	來激發任務
-You will learn it soon once you've trained	一旦你學習了
-which is required for a quest in Darkshore later	你很快就會學會它，這是黑海岸稍後任務所需的
-to learn the	來學習
-recipe	配方
-too from him if needed	如果需要也可以從他那裡獲得
-from him or check the Auction House for a better weapon	或在拍賣行查找更好的武器
-while waiting for the boat	技能
-or check the Auction House for something better/cheaper	或者去拍賣行看看是否有更好/更便宜的選擇
-or check the Auction House for something better/cheaper. Equip it at level 11	或者去拍賣行尋找更好/更便宜的. 11時裝備它
-Do NOT train	暫時不要學習
-yet, you need to save some of your money for further training shortly	，你需要把一部分金幣留著，很快還要進行其他訓練
-as your reward. You will get a 2H Mace very soon	作為獎勵。你很快就會獲得一把雙手錘
-if it costs less than 30s 6c	，如果價格低於 30銀6銅
-while standing in the	地下池塘
-and kill	擊殺
-Stand on top of the small plants on the ground and use	站在地面的小植物上使用
-to have a nearby Domesticated Felboars dig out	讓附近的馴養的地獄野豬挖出
-Be aware of the elite	小心精英怪
-that patrols the area	在附近巡邏
-at the end of the bridge	使用
-Ensure you have the	確保你
-for 20 seconds to summon	20 秒來召喚
-He sells potions and	他出售藥水
-get some aggro before attacking |cRXP_ENEMY_Vorsha	|cRXP_ENEMY_穆格拉什
-get some aggro before fighting him!	引怪！
-as they're no longer needed	，因為已經不再需要了
-to cure yourself of the	|T136230:0|t[贊吉爾之觸]
-from him if it's up and you don't have it yet	如果有貨且你還沒有的話
-on a |cRXP_ENEMY_Gray Bear	|cRXP_ENEMY_施放
-on a |cRXP_ENEMY_Forest Moss Creeper	|cRXP_ENEMY_施放
-as they're high level and not worth killing	，因為它們等級較高，不值得擊殺
-you	施放 |T132343:0|t[繳械]
-Be careful of |cRXP_ENEMY_Hillsbrad Councilman	小心 |cRXP_ENEMY_希爾斯布萊德議員
-which makes escape difficult	會讓你很難逃脫
-from the Auction House if they're available	（如果有貨的話）
-is level 31 and patrols around. You can kite him back to Splintertree Post or the Forsaken Camp if you're struggling to kill him. If you do this, make sure you do 50%+ damage to get credit. You can also do this quest later	是 31 級，會在周圍巡邏。如果你難以擊殺，可以將它引回 碎木崗哨或 亡靈營地。如果採用這種方法，確保對它造成 50%以上傷害才能獲得任務進度。你也可以稍後再完成此任務
-to find the |cRXP_ENEMY_Ashenvale Outrunners	以更容易找到 |cRXP_ENEMY_灰谷先驅者
-Be careful! A level 35	小心！一名 35 級的
-(PVP elite) might patrol the area!	（PVP 精英）可能會在該區域巡邏！
-Be careful! All the Felmusk cast	小心！所有魔草怪都會施放
-, an instant-cast 6 second silence	，這是一個瞬發的 6 秒沉默效果
-Be careful! 3	小心！當你走到洞穴一半時會刷新 3 個
-will spawn once you are halfway through the cave and another 3 outside the gate of Thistlefur Village	，並且在薊皮村莊大門外還會再刷新 3 個
-under the Gazebo	在露臺下方使用
-is level 31 and patrols around. You can kite him back to Splintertree Post or the Forsaken Camp if you're struggling to kill him. If you do this, make sure you do 50%+ damage to get credit	是31級並會在周圍巡邏。如果你很難擊殺它，可以將它風箏回碎木哨崗或被遺忘者營地。如果你這樣做，確保對它造成 50% 以上傷害才能獲得任務進度
-until your skill is 115	直到你的技能達到 115
-until your skill is 150	直到你的技能達到 150
-from her if it's available	如果有的話，從她那裡
-Be Careful!	小心！
-have a 50% increased parry chance for 8 seconds after they do their defense stance animation	在完成防禦姿態動作後 8 秒內 閃避幾率增加 50%
-Kill every	擊殺你看到的每一個
-that you see as they are more rare	，因為它們比較稀有
-Be careful! Turning this in will summon three |cRXP_ENEMY_Galak Assassins	小心！交任務時會召喚三隻 |cRXP_ENEMY_加拉克刺客
-that you have to protect |cRXP_FRIENDLY_Kanati	，你必須保護 |cRXP_FRIENDLY_卡納提
-Scout for him with	如果你已經學會了
-if you have trained it	，可以用它來偵查他的位置
-As you are controlling the	在你控制
-, enter the Moonwell and use the	時，進入月亮井並使用
-ability to collect	技能收集
-, reducing your chance to hit by 30% for 10 seconds	，使你的命中率降低 30%，持續 10 秒
-, instantly dealing 150 fire damage and stunning you for 4 seconds	，瞬間造成 150 點火焰傷害並使你眩暈 4 秒
-or check the Auction House if something better is available	，或者查看拍賣行是否有更好的選擇
-from him if it's up	如果有貨的話從他那裡
-will spawn every time she reaches a new platform. Try and stay ahead of her to clear the platforms if you have respawns behind	。如果你背後有刷新怪，儘量走在她前面清理平臺
-from him if it's up and fill your quiver with arrows	]，並用箭填滿你的箭袋
-. Buy two or more	對話。購買兩枚或更多
-Equip your	裝備
-trinket	飾品
-Grind	如果
-if the |cRXP_ENEMY_Wandering Skeleton	遊蕩的骷髏|cRXP_ENEMY_
-share respawns. If necessary, kill extra mobs to reset the area	共享刷新點。如有必要，多殺些怪來重置刷新
-can be found in the camps. If necessary, kill extra mobs to reset the area	可以在營地裡找到。如有必要，多殺些怪來重置刷新
-if your health drops <20%	你
-at Uther's Tomb	在烏瑟爾之墓
-Clicking the doll pieces can spawn a few	點擊洋娃娃的身體部件會刷新一些
-which have ice armor and frost shock	他們會釋放冰甲術和冰霜震擊
-to combine the three pieces	把三個部分組合起來
-before the |cRXP_LOOT_Living Rot	過期之前|cRXP_LOOT_
 from her until your	從她那裡。直到你的
 is full	裝滿
 on mana type creatures	對法力型生物
@@ -31992,56 +32550,95 @@ from him if you need bags	購買幾個
 15 Damage Instant Cast Spell	(瞬發法術，造成15點傷害)
 You can skip	你可以跳過學習
 if you wish	如果願意
+DON'T Kill any	不要擊殺任何
+Use the |T134946:0|t[|cRXP_LOOT_Amani Invasion Plans	使用 |T134946:0|t[|cRXP_LOOT_阿曼尼入侵計劃
+Do NOT click the |cRXP_PICK_Orb of Translocation	暫時不要點擊 |cRXP_PICK_傳送法球
 Make sure you've trained	確保你已經學習了
+Jump onto one of the benches below to avoid walking up the stairs	跳到下面的長椅上，以避免走樓梯
 from the AH if it's cheap	如果它便宜
+If they're all too expensive, skip this step	如果價格都太貴，可以跳過此步驟
 Be careful as they have	小心，它們擁有
 which deals double their normal damage	，會造成雙倍於普通攻擊的傷害
+Use |T133280:0|t[|cRXP_LOOT_Old Whitebark's Pendant	使用 |T133280:0|t[|cRXP_LOOT_懷特巴克的墜飾
+has a 7 minute 30 second respawn time	的重生時間為7分30秒
 He calls for help from	當生命值低於 50% 時，他會呼叫
 with a range of 60 yards at <50% health	支援，範圍為 60 碼
+Find a group for him if needed	如有需要，為他尋找一個隊伍
+He has elite-level health and deals frost damage	他擁有精英級生命值，並造成冰霜傷害
+He is immune to	他免疫
 Be sure buff yourself with	在召喚他之前，確保使用
 before summoning him	給自己上增益
 as it's no longer needed	，因為已經不再需要
+He patrols around, his path is marked on your map	它在附近巡邏，其路線已在你的地圖上標出
 (10 damage lifesteal)	(造成 10 點傷害並吸取生命值)
+DON'T kill the	不要擊殺
+'s phasing can be buggy. If he's not there, then swim to Eversong Woods and back	的位面狀態可能會有問題。如果他不在原地，就游到永歌森林再游回來
 for her	，獲取
+If you aggro her, run away and reset her	如果你引到她的仇恨，就跑開並重置她
 (Increased Dodge chance) at <50% health	（提高躲閃幾率）
 Be careful of the |cRXP_ENEMY_Zombified Grimscale	小心|cRXP_ENEMY_暗鱗殭屍
 (reduces Intellect and Spirit by 6 for 10 min)	(使智力和精神降低 6 點，持續 10 分鐘)
 Be careful of the |cRXP_ENEMY_Withered Grimscale	小心 |cRXP_ENEMY_衰老的暗鱗魚人
 (reduces Agility by 18 for 5 min)	(使敏捷降低 18 點，持續 5 分鐘)
+Move out of their melee range to avoid it	移出它們的近戰範圍以躲避該技能
+Be careful of their	注意它們的
 Lifesteal spell	生命偷取法術
+Don't focus on this yet	暫時不用關注這個
 You can also mine the	你也可以從幽光礦洞中的礦脈採集
+and |cRXP_ENEMY_Risen Hungerers	和 |cRXP_ENEMY_復生的飢餓者
+Jump down the hole behind	從
+Be careful as these mobs may be difficult due to the level difference	注意，由於等級差距，這些怪物可能比較難對付
 Be careful as the |cRXP_ENEMY_Dreadbone Sentinels	小心 |cRXP_ENEMY_恐骨哨兵
 (Interrupt)	(打斷)
+Use |T133303:0|t[|cRXP_LOOT_The Lady's Necklace	使用 |T133303:0|t[|cRXP_LOOT_女王的項鍊
+Be careful as these mobs are difficult	注意，這些怪物比較難對付
 in the water to swim across it faster	以更快地游過去
 Be careful as |cRXP_ENEMY_Darnassian Huntresses	小心|cRXP_ENEMY_達納蘇斯女獵手
 (Instant cast attack dealing double damage)	(瞬發攻擊，造成雙倍傷害)
 in the water to swim back faster	以更快地游回去
 Do NOT talk to	先不要與
 yet	對話
+Check the main room if the Bonfire room has no remains left	如果篝火房間裡已經沒有遺骸了，就檢查主房間
+MAKE SURE you finish this before leaving the Catacombs	務必在離開地下墓穴之前完成這一步
 . These can contain Food, Potions, and Throwing Knives	。這些箱子可能包含食物、藥水和投擲匕首
+A |cRXP_ENEMY_Shadowpine Oracle	離開地下墓穴後，大約 60 碼處，|cRXP_ENEMY_Lilatha
 Keep the	保存
 for later as you'll need it for a quest	稍後任務中你將需要它
+Find a group for him if needed. Skip this step if you're unable to find a group or solo him	需要的話還是找個隊伍吧，找不到隊伍的話就跳過這一步或者單刷它
 's |T136016:0|t[Corrosive Poison] by interrupting it with	的
+spawns at the Bleeding (western) Ziggurat, patrols down the Dead Scar, then back up until he reaches the river	會在流血(西側)金字塔刷新，沿死亡之痕巡邏，然後返回，直到到達河邊
 LoS his	通過在金字塔神殿周圍拉扯，使其失去視線來躲避
 Make sure there are no other mobs around for when he casts	確保周圍沒有其他敵人，以免他對你施放
 to pull the	將
 out of the room	拉出房間
+Skip this step if you cannot get him	如果無法擊殺他，請跳過此步
 until your skill is 115 or higher	直到你的急救技能達到 115 點或更高
 If possible, save 10	如果可能的話，攢夠 10 個
 to be able to utilize the speed buff later in the guide	以便在後續指南中激活加速Buff
+Make sure to turn off any autocomplete functions from addons such as Questie or Leatrix Plus for this!	務必關閉 Questie 或 Leatrix Plus 等插件的自動完成任務功能！
+Skip this quest if you can't find him. This mob is very rare!	如果找不到他就直接跳過這個任務。這隻怪非常稀有！
+patrols North and South on the road	在道路上沿南北方向巡邏
 Destroy any extra	摧毀你所有多餘的
 and supplies for	的材料
+Perform a 'Ghetto Hearth' in Blackfathom Deeps	在黑暗深淵中退隊卡爐石回城
+He patrols in the Cleft of Shadows	他會在暗影裂口巡邏
 This is a low level quest that rewards 10x	這是一個低等級任務，獎勵10個
 (10 second instant root on enemy). This is extremely valuable when in dangerous situations, it could save your life!	（對敵方的造成10秒的瞬間束縛）。這在危險情況下非常有價值，可以救你的生命！
+Skip this step if you do not wish to get it	如果你不想獲得它，請跳過此步驟
 enrage and can hit hard	會狂暴並造成高傷害
 from him if any are available	如果有貨的話
 Dodge	躲閃
 him around the pillar so he cancels each spell. Make sure you have your cooldowns available	使他取消每個法術。確保冷卻技能已就緒
+Be very careful! It is easy too overpull in this mine and escape is difficult	務必小心！這個礦洞裡很容易引到過多敵人，而且脫身非常困難
+He patrols clockwise around northern Mulgore	他會沿順時針方向在莫高雷北部巡邏
 and mine any Copper Vein you find for	，並開採你發現的任何
 . Make	[劣質的石頭]
 from them	|T135248:0|t[磨刀石]
 buff. Run on top of the brazier, and use	增益效果。跑到火盆上方，並使用
 to deathskip out of Orgrimmar	通過死亡跳出奧格瑞瑪
+Travel south alongside the river toward Far Watch Post	沿著河流向南前往遠望崗哨
+Skip this quest for now if it won't drop	如果任務物品沒有掉落，暫時跳過這個任務
+This quest is VERY difficult to solo. Skip it if you can't find a group	這個任務單人完成非常困難，如果找不到隊伍就跳過
 ]==]
 
 -- Prefix rules, tried in order after the templates: translate the
@@ -45742,6 +46339,168 @@ Bindings of Elements	元素腕輪
 Dreadmist Bracers	鬼霧護腕
 Bracers of Valor	勇氣護腕
 Tarnished Undermine Real	褪色的安德麥雷亞爾
+Deliana	德莉亞娜
+Shardtooth Bears	碎齒熊
+Frostsabers	霜刃豹
+Winterspring Blood Samples	冬泉谷血樣
+Mokvar	莫克瓦爾
+Scorpids	蠍子
+Silithus Venom Samples	希利蘇斯毒液樣品
+Wildheart Belt	野性之心腰帶
+Beaststalker's Belt	野獸追獵者腰帶
+Magister's Belt	博學者腰帶
+Lightforge Belt	光鑄腰帶
+Devout Belt	虔誠腰帶
+Shadowcraft Belt	迅影腰帶
+Cord of Elements	元素束腰
+Dreadmist Belt	鬼霧腰帶
+Belt of Valor	勇氣腰帶
+Wildheart Gloves	野性之心手套
+Beaststalker's Gloves	野獸追獵者手套
+Magister's Gloves	博學者手套
+Lightforge Gauntlets	光鑄護手
+Devout Gloves	虔誠護手
+Shadowcraft Gloves	迅影手套
+Gauntlets of Elements	元素護手
+Upper Blackrock Spire	黑石塔上層
+Dreadmist Wraps	鬼霧手套
+Gauntlets of Valor	勇氣護手
+Greater Eternal Essences	強效不滅精華
+Mux Manascrambler	穆克斯·瑪納斯卡波
+Volcanic Ash	火山灰
+Tortured Druids	被折磨的德魯伊
+Tortured Sentinels	被折磨的哨兵
+Scorched Ectoplasms	燒焦的靈質
+Suffering Highborne	受難的上層精靈
+Anguished Highborne	痛苦的上層精靈
+Frozen Ectoplasms	冰凍的靈質
+Vi'el	維爾
+Fel Elemental Rod	購買
+Unseen Servants	無影僕從
+Hate Shriekers	憎恨吟唱者
+Stable Ectoplasms	穩定的靈質
+Magma Lord Bokk	熔岩領主博奧克
+Magma Core	Magma 巖核
+Wildheart Boots	野性之心長靴
+Mother Smolderweb	下層黑石塔
+Beaststalker's Boots	野獸追獵者長靴
+Nerub'enkan	斯坦索姆
+Magister's Boots	博學者長靴
+Hearthsinger Forresten	弗雷斯特恩
+Postmaster Malown	郵差馬龍
+Lightforge Boots	光鑄戰靴
+Grand Crusader Dathrohan	大十字軍戰士達索漢
+Shadowcraft Boots	迅影長靴
+Rattlegore	血骨傀儡
+Boots of Elements	元素長靴
+Highlord Omokk	歐莫克大王
+Dreadmist Sandals	鬼霧便鞋
+Baroness Anastari	安娜絲塔麗男爵夫人
+Boots of Valor	勇氣戰靴
+Kirtonos the Herald	傳令官基爾圖諾斯
+Wildheart Kilt	野性之心褶裙
+Beaststalker's Pants	野獸追獵者短褲
+Magister's Leggings	博學者護腿
+Lightforge Legplates	光鑄腿鎧
+Devout Skirt	虔誠長裙
+Shadowcraft Pants	迅影短褲
+Kilt of Elements	元素護腿
+Dreadmist Leggings	鬼霧護腿
+Legplates of Valor	勇氣腿鎧
+Wildheart Spaulders	野性之心肩甲
+Gizrul the Slavener	奴役者基茲魯爾
+Beaststalker's Mantle	野獸追獵者襯肩
+Overlord Wyrmthalak	維姆薩拉克
+Magister's Mantle	博學者襯肩
+Ras Frostwhisper	萊斯·霜語
+Lightforge Spaulders	光鑄肩鎧
+The Beast	比斯巨獸
+Devout Mantle	虔誠襯肩
+Solakar Flamewreath	索拉卡·火冠
+Shadowcraft Spaulders	迅影肩甲
+Cannon Master Willey	炮手威利
+Pauldrons of Elements	元素護肩
+Gyth	蓋斯
+Dreadmist Mantle	鬼霧襯肩
+Jandice Barov	詹迪斯·巴羅夫
+Spaulders of Valor	勇氣肩甲
+Warchief Rend Blackhand	大酋長雷德·黑手
+Dark Runes	黑暗符文
+Anthion	安泰恩·哈爾蒙
+Ysida Harmon	伊思達·哈爾蒙
+Falrin Treeshaper	法爾林·樹影
+Gordok Ogres	厄運之槌北區
+Dire Maul North	戈多克食人
+Warbeads	食人魔珠串
+Spirestone Ogres	擊殺
+Eldreth Ghosts	厄運之槌西區裡
+Jeering Spectre's Essence	遊蕩鬼靈的精華
+Blackrock Mountain	黑石山
+Theldren	塞爾德林
+Top Piece of Lord Valthalak's Amulet	瓦塔拉克飾品的上瓣
+Wildheart Cowl	野性之心兜帽
+Darkmaster Gandling	黑暗院長加丁
+Beaststalker's Cap	野獸追獵者之帽
+Lightforge Helm	光鑄頭盔
+Devout Crown	虔誠頭冠
+Shadowcraft Cap	迅影罩帽
+Coif of Elements	元素罩帽
+Dreadmist Mask	鬼霧面具
+Helm of Valor	勇氣頭盔
+Magister's Crown	博學者頭冠
+Wildheart Vest	野性之心外衣
+General Drakkisath	達基薩斯將軍
+Beaststalker's Tunic	野獸追獵者外套
+Lightforge Breastplate	光鑄胸甲
+Devout Robe	虔誠長袍
+Shadowcraft Tunic	迅影外套
+Vest of Elements	元素外衣
+Dreadmist Robe	鬼霧長袍
+Breastplate of Valor	勇氣胸甲
+Magister's Robes	博學者長袍
+Quartermaster Miranda Breechlock	軍需官米蘭達·布利洛克
+Seal of Ascension	晉升印章
+Pyroguard Emberseer	烈焰衛士艾博希爾
+Ember of Emberseer	艾博希爾灰燼
+Incendicite of Incendius	伊森迪奧斯的餘炭
+Aurel Goldleaf	奧蕾爾·金葉
+Lesser Wind Stone	暮光
+Templars	聖殿騎士
+Abyssal Crests	深淵紋章
+Templar	套裝
+Wind Stone	暮光
+Dukes	公爵
+The Duke of Cynders	灰燼公爵
+Cinder of Cynders	灰燼公爵的殘渣
+Twilight Cultist Medallion of Station	暮光信徒身份勳章
+Duke	套裝
+Twilight Cultist Medallion of Stations	暮光信徒身份勳章
+Hive'Regal	雷戈蟲巢
+Druidical Remains	德魯伊的遺骸
+Frostmaul Giants	霜槌巨人
+Frostmaul Preservers	霜槌保衛者
+Starbreeze Village Relic	星風村遺物
+Scarlet Praetorians	血色禁衛隊
+Brilliant Sword of Zealotry	狂熱光芒之劍
+Undead Ghosts	亡靈
+Soul Ashes of the Banished	放逐者的靈魂灰燼
+Mor Grayhoof	莫爾·灰蹄
+Left Piece of Lord Valthalak's Amulet	瓦塔拉克飾品的左瓣
+War Master Voone's	指揮官沃恩的
+Alzzin the Wildshaper's	房間中使用
+Jarien	亞雷恩
+Sothos	索托斯
+Balnazzar's	巴納札爾的
+Kormok	庫爾莫克
+Ras Frostwhisper's	的房間內使用
+Strashaz Naga	斯塔莎茲海妖
+Bloodkelp	血藻
+Right Piece of Lord Valthalak's Amulet	瓦塔拉克飾品的右瓣
+Lord Valthalak's Amulet	瓦塔拉克飾品
+Orcs	獸人
+Blackrock Bracers	黑石護腕
+The Beast's	的房間內使用
+Spirit of Lord Valthalak	瓦塔拉克公爵之魂
 Dellylah	德林拉爾
 Serpent Sting	毒蛇釘刺
 Moonpetal Lilies	月夜花
@@ -45899,6 +46658,7 @@ Muiredon	穆爾頓
 Strider Meat	陸行鳥肉
 Beached Sea Creature	擱淺的海洋生物
 Sea Creature Bones	海洋生物骨骼
+Rabid Thistle Bear	使用
 Buzzbox 827	傳聲盒827號
 Skeletal Sea Turtle	海龜骨頭
 Sea Turtle Remains	海龜的殘骸
@@ -46076,7 +46836,6 @@ Black Drake	黑色幼龍
 Black Drakes	黑色幼龍
 Borgus Stoutarm	博古斯·粗臂
 Ragged John	狼狽不堪的約翰
-Blackrock Mountain	黑石山
 Marshal Windsor	溫德索爾元帥
 Prison Cell Key	監獄牢房鑰匙
 Dwarves	矮人
@@ -46085,6 +46844,62 @@ Marshal Windsor's Lost Information	溫德索爾元帥遺失的情報
 Squire Rowe	侍衛洛文
 Reginald Windsor	雷吉納德·溫德索爾
 Reginald Windsor's	雷吉納德·溫德索爾
+Haleh	哈爾琳
+Blood of the Black Dragon Champion	黑龍勇士之血
+Warlord Goretooth	軍官高圖斯
+Warlord Goretooth's Command	高圖斯的命令
+Important Blackrock Documents	重要的黑石文件
+Rend Blackhand	雷德·黑手
+Thrall's	薩爾
+Rexxar	雷克薩
+Stonetalon/Desolace border	處重新刷新
+Myranda the Hag	巫女麥蘭達
+Dragonkin	龍類
+Black Dragonspawn Eyes	黑色龍人的眼球
+Emberstrife	埃博斯塔夫
+Skull	顱骨
+Axtroz	埃克托茲
+Lothos Riftwaker	洛索斯·天痕
+Core Fragment	熔火之心
+Molten Core	熔火碎片
+Scarshield Quartermaster	裂盾軍需官
+Blackhand's Command	黑手的命令
+Drakkisath's Brand	達基薩斯將軍
+Unadorned Seal of Ascension	原始晉升印章
+Scarshield Infiltrator	裂盾滲透者
+Gemstone of Spirestone	尖石寶鑽
+Gemstone of Smolderthorn	燃棘寶鑽
+Gemstone of Bloodaxe	血斧寶鑽
+Gemstones	寶鑽
+Orb of Draconic Energy	龍力寶珠
+Forged Seal of Ascension	鍛造的晉升印章
+Courier Hammerfall	信使考雷·落錘
+Skeletal Flayers	骷髏剝皮者
+Slavering Ghouls	被奴役的食屍鬼
+Skeletal Acolytes	骷髏侍僧
+Skeletal Fragments	骸骨碎片
+Krinkle Goodsteel	克林科·古德斯迪爾
+Unfinished Skeleton Key	未完工的骷髏鑰匙
+Araj the Summoner	召喚者阿拉基
+Araj's Phylactery	阿拉基的護符匣
+Araj's Scarab	阿拉基的聖甲蟲
+Araj	阿拉基
+Harbinger Balthazad	預言者巴薩扎德
+Box of Incendiaries	火巖箱
+Command Tent	指揮官帳篷
+Franclorn Forgewright	弗蘭克羅恩·鑄鐵
+Brazier of Embersight	燼視火盆
+Fineous Darkvire	弗諾斯·達克維爾
+Ironfel	鐵膽之錘
+Monument of Franclorn Forgewright	弗蘭克羅恩·鑄鐵的雕像
+Pusillin	普希林
+Crescent Key	月牙鑰匙
+Arcane Crystals	奧術水晶
+Nexus Crystals	連結水晶
+Righteous Orb	正義寶珠
+Nexus Crystal	連結水晶
+Archmage Angela Dosantos	大法師安吉拉·杜薩圖斯
+Shadowtooth Emissary	影齒大使
 Sarkoth's Mangled Claw	薩科斯的爪子
 Buy	從她那裡購買
 Kzan	克贊
@@ -47053,11 +47868,11 @@ Adhelda	阿姬達
 Hyena	土狼
 Farmer Bruvk	農夫布魯沃克
 Poorly Written Plans	不堪入目的計劃
-Runk	倫克
 Pumpkin	南瓜
 Sergeant Colvin	在城牆上
 Robot	機器人
 Cindy Springstock	辛迪·簧庫
+Objects	物體
 Ro'grok	羅格洛克
 Moths	蛾子
 Volatile Mutations	暴躁的變異體
@@ -47155,7 +47970,6 @@ Khurgorn Singefeather	庫格恩·焦羽
 Sergeant Bahrum	巴魯姆中士
 Elementals	元素
 Tombs	陵墓
-Orcs	獸人
 Sergeant Willem	維裡副隊長
 Goblin Assassins	地精刺客
 Injured Stormwind Infantries	負傷的暴風城步兵
@@ -47163,7 +47977,6 @@ Gug Fatcandle	大蠟燭伽格
 Vineyard Fires	葡萄園的火焰
 Kurtok the Slayer	屠殺者庫爾托克
 Bartlett the Brave	勇敢的巴特利
-Tomas	廚師托馬斯
 Julia Stevens	茱莉亞·史蒂文斯
 Narg the Taskmaster	監工納爾格
 WANTED Poster	通緝海報
@@ -47926,13 +48739,11 @@ Agent Keanna	密探金娜
 Injured Adventurer	受傷的冒險者
 Deadwind Cage "Key"	逆風囚籠"鑰匙"
 Grim Batol	格瑞姆巴託
-Dragonkin	龍類
 Flame of Life	生命之火
 Darkwhisper Gorge	暗語峽谷
 Enthusiastic Wisp	熱情的小精靈
 Elite Dragonkin	溼地
 Demon Fall Canyon	（副本）
-Dire Maul West	（副本）
 friendly NPC	冬泉谷
 Enchanted Firebrand	魔化火印
 Leonid Barthalomew the Revered	萊尼德·巴薩羅梅
@@ -48348,7 +49159,6 @@ Carved Figurine	雕刻塑像
 Messenger Bag	信使行囊
 Hastily Rolled-Up Satchel	草草收起的包裹
 Rune of the Protector	守護符文
-Shadowtooth Emissary	影齒大使
 Wildwhisper Draught	荒野呢喃飲劑
 Amnennar the Coldbringer	寒冰之王亞門納爾
 Spirit of Agamaggan	阿迦瑪甘靈魂
@@ -48383,7 +49193,6 @@ Rune of Arcane Specialization	奧術專精符文
 Rune of Axe Specialization	斧類武器專精符文
 Rune of Dagger Specialization	匕首專精符文
 Rune of Defense Specialization	防禦專精符文
-Frostsabers	霜刃豹
 Rune of Feral Combat Specialization	野性戰鬥專精狂野符文
 Rune of Fire Specialization	火焰專精符文
 Rune of Fist Weapon Specialization	拳套專精符文
@@ -48462,7 +49271,6 @@ Orthas	奧爾塔茲
 Ornate Warhammer	華麗的戰錘
 Stitched Horror	縫合憎惡
 Partially-Digested Plate Armor	消化一半的板甲
-Maleki the Pallid	蒼白的瑪勒基
 Rotting Dwarf Corpse	腐敗的矮人遺骨
 Shield of Righteousness	正義盾擊
 Fallen Knight	墮落騎士
@@ -49885,6 +50693,8 @@ Shinyfinder Narf	閃尋者納夫
 Sack of "Picture" Books	"圖畫"書袋
 Kobold Tracks	狗頭人足跡
 Sam Sarsaparilla	薩姆·薩斯帕里拉
+Nordun Steadysight	威爾海姆修士
+Josephine Carson::251507	約瑟芬·卡森::251507
 Teo Hammerstorm	提歐·暴風之錘
 Teo Hammerstorm::257446	提歐·暴風之錘::257446
 Grund Drokda::2756	格倫德·德羅克達::2756
@@ -49932,9 +50742,23 @@ Khara Deepwater::1684	卡拉·深水::1684
 Catherine Leland	凱瑟琳·利蘭
 Gilbert Gray::267118	吉爾伯特·格雷::267118
 Alba Fairmoon::253092	阿爾巴·晴月::253092
-Ozwin Ironsprocket::253395	奧茲溫·鐵鏈::253395
-Golem Isosprings	魔像等滲彈簧
-Harvester Gyrostabilizers	收割機陀螺穩定器
+Manifest Clerk Philmor::268511	顯化書記員菲爾莫爾::268511
+Jai'vhanel	賈伊瓦內爾
+Feather of Jai'vhanel	賈伊瓦內爾之羽
+Sentinel Glynda Nal'Shea::2930	哨兵戈琳達·納希恩::2930
+Gilbert Gray	吉爾伯特·格雷
+Elaine Trias::483	伊萊恩·提亞斯::483
+Shipment	門樓大門
+Gatehouse Door	貨物
+Gnoarn	諾恩
+Kat	凱特
+Daggerfang	刀齒鱷
+Marek's Croc-Hunting Knife	馬雷克的獵鱷小刀
+Dendrite Starblaze::11802	巨豹之靈
+Relic of the Claw	靜影聖物
+Relic of the Silent Shadow	尖牙聖物
+Great Cat Spirit	巨豹之靈
+Avatar of Saeyleenan::272054	塞利楠的化身::272054
 Abandoned Training Weapons	被遺棄的訓練武器
 Kzan Thornslash	克贊·荊條
 Norzsh	諾茲什
@@ -50051,12 +50875,7 @@ Razormane Raiders	鋼鬃掠奪者
 Olgra's Adornments	奧格拉的飾物
 Savannah Matriarchs	草原獅後
 Alodan	阿洛丹
-Great Cat Spirit	巨豹之靈
-Avatar of Saeyleenan::272054	塞利楠的化身::272054
-Relic of the Claw	利爪聖物
-Relic of the Silent Shadow	靜影聖物
 Relic of the Fang	尖牙聖物
-Dendrite Starblaze::11802	德迪利特·星焰::11802
 Va'xug Firefure	瓦克蘇格·火怒
 Ashenvale Bears	灰谷熊
 Shadowhorn Stags	黑角鹿
@@ -50089,75 +50908,87 @@ Cirrusfly Queen::251404	捲雲蠅後::251404
 Minor Manifestation of Earth::251166	大地之魂::251166
 Spirit Healer::6491	靈魂醫者::6491
 Akeri Duskblade::251389	阿克利·暮刃::251389
+Coriella Calmbreeze::254089	科裡埃拉·平風::254089
+Illaya Amberwind::251902	伊拉婭·琥珀風::251902
+Aarnor Galestrike::254082	阿諾爾·風暴打擊::254082
+Corsan Earthrazer::254088	科爾桑·裂地者::254088
+Tephri Thriceforged::257421	泰弗瑞·三鑄::257421
+Prideclaw Pelts	傲爪的毛皮
+Living Lightning::251662	活體閃電::251662
+Elayaa Easewind::254084	伊拉雅·柔風::254084
+Ornery Galestriders::251707	暴躁的疾風陸行鳥::251707
+Lowlands Galestrider Tenderloins	低地疾風陸行鳥裡脊肉
+Quel'ana Quickgale::252389	奎爾阿娜·疾風::252389
+Fendaal Windstone::273017	芬達爾·風石::273017
+Wind Hollows::251676	空洞風靈::251676
+Valennia Stormfist::252383	瓦倫妮亞·風暴之拳::252383
+Kor'geld::3348	考吉爾德::3348
+Xao'tsu::10088	耶爾瑪克::3347
+Migi::268682	薩爾::4949
+Thra::268684	斯拉::268684
+Kardris Dreamseeker::3344	對話
 Aetheen of the Gales::251366	烈風之埃瑟恩::251366
 Valreaa Valewind::257551	瓦爾瑞婭·穀風::257551
 Bears::250926	熊::250926
 Scrawny Ursera Claw	瘦弱的烏薩拉之爪
 Ursera Scavengers::250937	烏薩拉食腐者::250937
-Urs'anah::251115	烏薩娜::251115
+Urs'anah::251115	烏薩娜
 Head of Urs'anah	烏薩娜的頭顱
 Hanaa Nightwind::252095	哈娜·夜風::252095
 Al'Aketh Brutes::251145	奧拉凱斯蠻兵::251145
 Al'Aketh Neophytes::251448	奧拉凱斯新教徒::251448
+Malduko Cloudcrush::256935	馬爾杜科·碎雲::256935
 Constable Aonda::251523	治安官阿翁達::251523
 Veena Vericloud::254358	維娜·真雲::254358
-Belandiel Farflight::254360	貝蘭迪爾·遠航::254360
 Rathiril Sunlance::251903	拉西里爾·日矛::251903
 Miriaan Mistblade::254087	米莉安·霧刃::254087
-Coriella Calmbreeze::254089	科裡埃拉·平風::254089
-Illaya Amberwind::251902	伊拉婭·琥珀風::251902
-Aarnor Galestrike::254082	阿諾爾·風暴打擊::254082
-Corsan Earthrazer::254088	科爾桑·裂地者::254088
 Naeluna Swiftmend::254081	奈露娜·迅愈::254081
 Teeri Wellwind::251906	泰麗·泉風::251906
 Indari Sunseam::251993	因達裡·日縫::251993
 Taleen Shimmerthread::251991	塔琳·閃線::251991
-Tephri Thriceforged::257421	泰弗瑞·三鑄::257421
 Zerril Softbreeze::251905	澤瑞爾·柔風::251905
-Prideclaw Pelts	傲爪的毛皮
 High Order Apprentices::257521	高階會學徒::257521
 Highlands Bandits::251918	高地強盜::251918
 Pilfered Windstone	被偷走的風石
 "Badwind" Bennic::255534	“惡風”本尼克::255534
 Aedi Thriceforged::251913	艾迪·三鑄::251913
-Sania Silverstream::251904	薩妮亞·銀流::251904
-Missionary Jasaan::257065	傳教士賈薩安::257065
-Wardrobe	二樓
-Danarii Bellowveil::252172	達納瑞·怒面::252172
 Naleeia Tattermend::257018	娜麗婭·碎補::257018
-Vulgara::254589	貪得無厭的烏爾加拉::254589
-Vulgara's Head	烏爾加拉的頭顱
-Living Lightning::251662	活體閃電::251662
-Al'Aketh Stormcallers::252068	奧拉凱斯喚暴者::252068
-Stolen Shen'dar Supplies	失竊的申達爾補給品
-Supply Caches	補給箱
-Commander Cyclas::251966	指揮官塞克拉斯::251966
-Commander Cyclas's Head	指揮官塞克拉斯的頭顱
-Peacekeeper Vaaniel::252155	維和者瓦尼爾::252155
-Bloody Note	沾血的便箋
-Arvensus Shadowsong	阿文蘇斯·影歌
-Raani Windgazer	凝風者拉尼
-Skypriest Aanders::256966	天空祭司安德斯::256966
-Hippogryph Downs	角鷹獸絨毛
+Raan Wildwind::263664	拉安·狂風::263664
+Windshaper Novice Seers::257532	塑風者見習先知::257532
 Hippogryph Youths::251291	幼年角鷹獸::251291
 Hippogryph Protectors::251284	角鷹獸保衛者::251284
 Hippogryph Matriarch::251261	角鷹獸雌獸::251261
-Windshaper Novice Seers::257532	塑風者見習先知::257532
-Raan Wildwind::263664	拉安·狂風::263664
-Fenn Fairweather::251992	芬恩·晴風::251992
+Hippogryph Downs	角鷹獸絨毛
+Vulgara::254589	貪得無厭的烏爾加拉::254589
+Vulgara's Head	烏爾加拉的頭顱
 Halassa Fernbreeze::257021	哈拉薩·蕨風::257021
 Nasalanna Windsinger::257020	娜薩蘭娜·風歌::257020
 Mendalass Tattermend::257024	門達拉斯·碎補::257024
 Nyassa Swiftdraught::257019	妮雅薩·迅飲::257019
 Messana Crestwind::257022	梅薩娜·冠風::257022
+Danarii Bellowveil::252172	達納瑞·怒面::252172
+Sania Silverstream::251904	薩妮亞·銀流::251904
 Shenaan Spellwind::254086	申安·咒風::254086
+Fenn Fairweather::251992	芬恩·晴風::251992
+Missionary Jasaan::257065	傳教士賈薩安::257065
+Wardrobe	二樓
+Peacekeeper Vaaniel::252155	維和者瓦尼爾::252155
+Bloody Note	沾血的便箋
+Arvensus Shadowsong	阿文蘇斯·影歌
+Raani Windgazer	凝風者拉尼
+Skypriest Aanders::256966	天空祭司安德斯::256966
+Al'Aketh Stormcallers::252068	奧拉凱斯喚暴者::252068
+Stolen Shen'dar Supplies	失竊的申達爾補給品
+Supply Caches	補給箱
+Commander Cyclas::251966	指揮官塞克拉斯::251966
+Commander Cyclas's Head	指揮官塞克拉斯的頭顱
 Falfaan Halfwind::271465	法爾凡·半風::271465
+Nyalah Brightfire::257006	妮雅拉·明火::257006
 Donaal Downbreeze::255940	多納爾·微風::255940
 Alvarion Windfield::252448	阿爾瓦里昂·風野::252448
 Lotheluum Starbreeze::252359	洛瑟魯姆·星風::252359
 Ealaane Nimbuswalker::259012	埃拉內·漫雲::259012
 Talaanis Shadowsong::252476	塔拉尼斯·影歌::252476
-Valennia Stormfist::252383	瓦倫妮亞·風暴之拳::252383
 Skyhoppers::251314	天空跳躍者::251314
 Elaadrin Evengale::252475	伊拉德林·晚風::252475
 Dondallion Whisperwind::253204	唐達裡安·語風::253204
@@ -50169,14 +51000,11 @@ Fillion Flamebreeze::253284	菲里昂·炎風::253284
 Shriekling Matriarch::253283	尖嘯幼獸主母::253283
 Shriekling Matriarch's Head	尖嘯幼獸主母的頭顱
 Windsong Crawler Meat	風歌爬行者肉
-Antelariaa Cloudgaze::252390	安特拉瑞婭·凝雲::252390
 Ayessa Dawnsinger::251968	阿耶莎·晨歌::251968
 Riaani Nightwind::256083	裡阿尼·夜風::256083
 Aamelia Windfield::252800	阿米莉亞·風野::252800
 Ripe Stormapples	成熟的風暴蘋果
 Hungry Bandits::252802	飢餓的強盜::252802
-Ornery Galestriders::251707	暴躁的疾風陸行鳥::251707
-Lowlands Galestrider Tenderloins	低地疾風陸行鳥裡脊肉
 Flutterflies::251622	撲翼蝶::251622
 Flutterfly Dust	撲翼蝶鱗粉
 Malfunctioning Cyclone Construct::250929	發生故障的旋風構造體::250929
@@ -50192,9 +51020,9 @@ Kuramaa's Mask	庫拉瑪的面具
 Aamelia Windfield's::252800	阿米莉亞·風野::252800
 Brazier of Offering	火盆
 Railee Thriceforged::257422	蕾莉·三鑄::257422
+Belann Windwood::256507	貝蘭·風木::256507
 Seena Skybreaker::252377	希娜·破天者::252377
 Eltheen Nightbreeze::252379	埃爾森·夜風::252379
-Quel'ana Quickgale::252389	奎爾阿娜·疾風::252389
 Anathamaas Aetherwind::252373	阿納薩瑪斯·以太之風::252373
 Windsong Crawler::254588	風歌爬行者::254588
 Ornery Galestrider::251707	暴躁的疾風陸行鳥::251707
@@ -50202,8 +51030,8 @@ Vuldren::250874	瓦爾德倫::250874
 Quel'dora Quickgale::254411	奎爾多拉·疾風::254411
 Branch	樹枝
 Urs'endris::255853	烏爾森德里斯::255853
-Fendaal Windstone::273017	芬達爾·風石::273017
 Al'Aketh Assassins::254626	奧拉凱斯刺客::254626
+Ur'endra::258443	烏爾恩德拉::258443
 Daeann Steelwind::252479	戴安·鋼風::252479
 Al'Aketh Brawlers::270201	奧拉凱斯鬥士::270201
 Yorana Windyreed::252378	約拉娜·風葦::252378
@@ -50215,33 +51043,52 @@ Zaal Stormshield::257196	扎爾風暴盾::257196
 Skybreaker Bulwark	破天者壁壘
 Shadowgale Shrieklings::256092	影風尖嘯幼獸::256092
 Strange Hermit::251684	奇怪的隱士::251684
-Wind Hollows::251676	空洞風靈::251676
 Resaan Nimbuswalker	雷薩安
 Elegael Thornpaw::257944	艾蕾蓋爾·棘爪::257944
 Pristine Shriekling Feathers	完好的尖嘯幼獸羽毛
 Al'Aketh Footsoldiers::252665	奧拉凱斯步兵::252665
 Al'Aketh Stormchasers::252664	奧拉凱斯逐風者::252664
+Vayn Moongaze::254151	瓦恩·月眼::254151
 Shriekling Talons	尖嘯幼獸的利爪
 Commander Haalien::253622	指揮官哈利恩::253622
 Severed Head	頭顱
 Ripped Missive	撕破的信件
+Jorel Windsinger	喬雷爾·風歌
 Valennia Stormfist::253844	瓦倫妮亞·風暴之拳::253844
-Valennia Stormfist	瓦倫妮亞·風暴之拳
-Al'Aketh Guardians	奧拉凱斯守護者
-Al'Akeths	奧拉凱斯
-Hyusaa Quickbreeze	休薩·疾風
-Valennia Stormfist::253590	瓦倫妮亞·風暴之拳::253590
-Elaadrin Evengale	伊拉德林·晚風
-Baron Anvillaxx	安維拉斯男爵
-Malevolent Storms	惡意風暴
-Talaanis Shadowsong	塔拉尼斯·影歌
-Archmage Ansirem Runeweaver::2543	大法師安斯雷姆·魯因維沃爾::2543
+Alfina Nightgaze	阿爾菲娜·夜視
 Sheldras Moontree::5504	沙德拉斯·月樹::5504
 Catherine Leland::5494	凱瑟琳·利蘭::5494
 Thurman Mullby::1285	瑟爾曼·穆爾比::1285
 Auctioneer Jaxon::15659	拍賣師亞克森::15659
-Ur'endra::258443	烏爾恩德拉::258443
-Alfina Nightgaze	阿爾菲娜·夜視
+Highlord Bolvar Fordragon::1748	伯瓦爾·弗塔根公爵::1748
+Endaria Mistgaze::254344	恩達莉亞·霧凝::254344
+Mulgore	莫高雷
+Muln Earthfury::259118	穆恩·大地之怒::259118
+Alaana Stormwalker::259119	阿拉娜·風暴行者::259119
+Turak Runetotem::3033	圖拉克·符文圖騰::3033
+Tal::2995	塔爾::2995
+Innkeeper Gryshka::6929	旅店老闆格雷什卡::6929
+Thatog::268701	薩託格::268701
+Borstan::3368	博斯坦::3368
+Ormak Grimshot::3352	奧瑪克::3352
+Grezz Ragefist::3353	格雷茲·怒拳::3353
+Yelmak::3347	耶爾瑪克::3347
+Whuut::11046	伍特::11046
+Thrall::4949	薩爾::4949
+Nazgrel::3230	納茲格雷爾::3230
+Vol'jin::10540	沃金::10540
+Zor Lonetree::4047	佐爾·孤樹::4047
+Ormok::3328	奧莫克::3328
+Pephredo::5882	對話
+Takrin Pathseeker::3336	塔克林·尋路者::3336
+Kargal Battlescar::3337	卡加爾·戰痕::3337
+Deathguard Terrence::1738	亡靈衛兵特倫斯::1738
+Apothecary Johaan::1518	藥劑師喬漢::1518
+Hadric Harlson::267009	哈德里克·哈爾森::267009
+Dark Enforcers::275437	黑暗執行者::275437
+Michael Garrett::4551	邁克爾·加勒特::4551
+Auctioneer Cain::15682	拍賣師凱恩::15682
+Orphan Matron Nightingale	孤兒監護員奈丁加爾
 Stolen Training Supplies	被偷的訓練物資
 Min Dimwind	明·黯風
 Aysa	艾莎
@@ -50396,7 +51243,6 @@ Brother Cassius	卡蘇斯修士
 Nikova Raskol	尼科瓦·拉斯克
 Hand	手
 Clara's Fresh Apples	克拉拉的新鮮蘋果
-Gnoarn	諾恩
 Master Mechanic Castpipe	大機械師卡斯派普
 Klockmort Spannerspan	科羅莫特·鋼尺
 Ozzie Togglevolt	奧齊·電環
@@ -50479,8 +51325,6 @@ Syndicate Documents	辛迪加文檔
 Royal Factor Bathrilor	皇家代理人巴瑟羅爾
 Large Termite Mounds	大白蟻丘
 Plagueland Termites	天災白蟻
-Skeletal Flayers	骷髏剝皮者
-Slavering Ghouls	被奴役的食屍鬼
 Cauldron Lord Bilemaw	護鍋者拜爾摩
 Felstone Field Cauldron Key	費爾斯通農場的瘟疫之鍋鑰匙
 Scourge Cauldron	瘟疫之鍋
@@ -50504,8 +51348,6 @@ Scarlet Knights	血色騎士
 Cavalier Durgen	騎士杜爾根
 Holy Coffer	神聖箱子
 Mark of the Lightbringer	光明使者的印記
-Skeletal Acolytes	骷髏侍僧
-Skeletal Fragments	骸骨碎片
 Temporal Parasites	時光寄生蟲
 Water	水裡
 Diseased Grizzlies	生病的灰熊
@@ -50745,8 +51587,6 @@ Affray Challengers	競技挑戰者
 Safe Combination	保險箱密碼
 Thermaplugg's Safe	瑟瑪普拉格的保險箱
 Rig Blueprints	設備藍圖
-Box of Incendiaries	火巖箱
-Command Tent	指揮官帳篷
 Cauldron Key	瘟疫之鍋鑰匙
 Janice's Parcel	詹妮絲的包裹l
 Outhouse Key	達爾松廁所鑰匙
@@ -50908,7 +51748,6 @@ Claws	爪子
 Claw	爪子
 Heads	頭顱
 Head	頭顱
-Skull	顱骨
 Skulls	顱骨
 Hooves	蹄子
 Shells	殼
