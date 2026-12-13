@@ -837,6 +837,61 @@ end
 -- second time and, worse, logged as if it were fresh English from a guide.
 local produced = {}
 
+----------------------------------------------------------------------
+-- undo RXP's own word substitution
+----------------------------------------------------------------------
+-- GuideWindow.lua draws a step with
+--     elementFrame.text:SetText(addon.ReplaceNpcIds(L(element.text)))
+-- and on a zhTW client RXP's L splits the line on spaces and swaps any word
+-- in its own table, which is
+--     L.words = {["Accept"] = _G.ACCEPT, ["Kill"] = "擊殺"}
+-- So "Kill Grundig Darkcloud and Grimtotem Brutes" reaches this addon as
+-- "擊殺 Grundig Darkcloud and Grimtotem Brutes".  The whole-line tables are
+-- keyed on the guide file's English, so the 22% of lines carrying a bare
+-- "Kill" or "Accept" could never match and fell to the fragment pass, which
+-- is what left "and" sitting in the middle of a Chinese sentence.
+local unword
+
+local function buildUnword()
+    unword = {}
+    if LibStub then
+        local ok, lib = pcall(LibStub, "AceLocale-3.0", true)
+        if ok and lib and lib.GetLocale then
+            local ok2, L = pcall(lib.GetLocale, lib, "RXPGuides", true)
+            local words = ok2 and type(L) == "table" and rawget(L, "words")
+            if type(words) == "table" then
+                for en, tw in pairs(words) do
+                    if type(en) == "string" and type(tw) == "string"
+                       and tw ~= "" and tw ~= en then
+                        unword[tw] = en
+                    end
+                end
+            end
+        end
+    end
+    -- read from RXP itself when possible, so a changed word list still works;
+    -- otherwise fall back to what its zhTW file ships today
+    if next(unword) == nil then
+        unword["擊殺"] = "Kill"
+        if ACCEPT and ACCEPT ~= "" then unword[ACCEPT] = "Accept" end
+    end
+end
+ns.BuildUnword = buildUnword
+
+local function unlocalise(s)
+    if not unword then return s end
+    local changed = false
+    local out = {}
+    for w in (s .. " "):gmatch("([^ ]*) ") do
+        local en = unword[w]
+        if en then out[#out + 1] = en; changed = true
+        else out[#out + 1] = w end
+    end
+    if not changed then return s end
+    return (table.concat(out, " "):gsub("%s+$", ""))
+end
+ns.Unlocalise = unlocalise
+
 local function translateOne(text)
     local hit = memo[text]
     if hit then return hit end
@@ -852,7 +907,17 @@ local function translateOne(text)
     local trail = (#lead < #text) and (text:match("%s*$") or "") or ""
     local flat = text:sub(#lead + 1, #text - #trail):gsub("%s%s+", " ")
 
-    local result, how = translateEnglish(flat)
+    local result, how
+    local plain = unlocalise(flat)
+    if plain ~= flat then
+        -- try the guide file's own wording first; if that is not known either,
+        -- fall back to the string as RXP handed it over, so a word RXP already
+        -- translated is never pushed back into English
+        result, how = translateEnglish(plain)
+        if how == "none" then result, how = translateEnglish(flat) end
+    else
+        result, how = translateEnglish(flat)
+    end
     -- RXP's own zhCN leaves some words in English, so known terms are swept
     -- out of the finished line as well as out of the slots
     result = sweepEnglish(result)
@@ -906,6 +971,7 @@ end
 
 buildSweep()
 buildNameFix()
+buildUnword()
 
 ns.EnStats = stats
 ns.EnCounts = {
