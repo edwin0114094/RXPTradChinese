@@ -951,6 +951,29 @@ local function joinWords(s)
     return s
 end
 
+-- A name in square brackets is an item or a quest, never a stray English word,
+-- so the id tables are safe here even though they are not safe for a bare word
+-- that could also be a place.  Ask the client for its own Taiwan name rather
+-- than inventing one: [Mild Spices] is item 2678 and the game already knows
+-- what it is called.
+local function bracketNames(s)
+    if not s:find("[", 1, true) then return s end
+    return (s:gsub("%[([^%]\n]+)%]", function(inner)
+        if not inner:find("%a%a") then return nil end
+        local id = IDI[inner]
+        if id then
+            local tw = official("I", id)
+            if tw and tw ~= "" then return "[" .. tw .. "]" end
+        end
+        id = IDQ[inner]
+        if id then
+            local tw = official("Q", id)
+            if tw and tw ~= "" then return "[" .. tw .. "]" end
+        end
+        return nil
+    end))
+end
+
 local function translateOne(text)
     local hit = memo[text]
     if hit then return hit end
@@ -999,7 +1022,7 @@ local function translateOne(text)
             w = sweepEnglish(w)
             w = star .. fixNames(w)
             if ns.Convert then w = ns.Convert(w) end
-            local out = icons .. joinWords(w)
+            local out = icons .. joinWords(bracketNames(w))
             if lead ~= "" or trail ~= "" then out = lead .. out .. trail end
             harvest(text, out, h)
             memo[text] = out
@@ -1030,6 +1053,7 @@ local function translateOne(text)
     result = fixNames(result)
     -- a mixed string may still hold Simplified characters
     if ns.Convert then result = ns.Convert(result) end
+    result = bracketNames(result)
     result = joinWords(result)
     if lead ~= "" or trail ~= "" then result = lead .. result .. trail end
     harvest(text, result, how)
