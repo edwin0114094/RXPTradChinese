@@ -1497,7 +1497,7 @@ You must have the [Crescent Key] to be able to open the door into Dire Maul West
 You must have the [Crescent Key] or have 300 skill in lockpicking to be able to open the door into Dire Maul West	|cFFFCDC00你必須擁有|r [月牙鑰匙] |cFFFCDC00或者擁有300點開鎖技能才能打開通往厄運之槌西區的大門|r
 Alternatively ask another player to open the door for you	|cFFFCDC00或者請另一名玩家為你打開大門|r
 Enter the Western entrance of Dire Maul--c:Kalimdor,42.98,67.73	進入厄運之槌的西入口
-Kill Eldreth Ghosts in Dire Maul West. Loot them for Jeering Spectre's Essence	在 |cFFFF5722厄運之槌西區裡|r 擊殺 |cFFfa9602埃德里斯幽靈|r。拾取他們的 |cFF00BCD4遊蕩鬼靈的精華|r
+Kill Eldreth Ghosts in Dire Maul West. Loot them for Jeering Spectre's Essence	在 |cFFFF5722厄運之槌西區里|r 擊殺 |cFFfa9602埃德里斯幽靈|r。拾取他們的 |cFF00BCD4遊蕩鬼靈的精華|r
 [Large Brilliant Shards] are created by enchanters	[大塊魔光碎片] |cFFFCDC00由附魔師製造|r
 Turn in The Instigator's Enchantment	交任務 旗幟上的附魔
 Accept The Challenge	接受任務 挑戰
@@ -1988,14 +1988,14 @@ Run into the Tent at the Defias Camp	|cFFFCDC00闖入迪菲亞營地裡的帳篷
 Open the Stolen Books. Loot it for the Powers of the Void	打開 |cFFDB2EEF被偷走的書|r。並從中拾取 |cFF00BCD4虛空靈能|r
 You can loot the Powers of the Void safely while inside the Tent! Watch the video on how to do this	|cFFFCDC00你可以在帳篷內安全地拾取 |cFF00BCD4虛空靈能|r！請觀看提供的小視頻，瞭解具體操作方法|r
 Click here for video reference	|cFFFCDC00點擊此處查看視頻參考|r
-Remain inside the Tent so Defias Thugs can't hit you	|cFFFCDC00待在帳篷裡，這樣|cFFFF5722迪菲亞暴徒|r 就打不到你了|r
+Remain inside the Tent so Defias Thugs can't hit you	|cFFFCDC00待在帳篷里，這樣|cFFFF5722迪菲亞暴徒|r 就打不到你了|r
 Hearth to Northshire Valley	爐石返回到北郡山谷
 Turn in The Stolen Tome	交任務 失竊的典籍
 Turn in Stolen Power	交任務 失竊的力量
 Equip the [Tattered Cloth Gloves]	|cFFFCDC00裝備|r [破布手套]
 Engrave your [Tattered Cloth Gloves] with [Haunt]	|cFFFCDC00為你的|r [破布手套] |cFFFCDC00銘刻|r [鬼影纏身]
 Cast [Summon Imp]	|cFFFCDC00施放|r [召喚小鬼]
-Talk to Deputy Willem	與 |cFF00FF25維裡副隊長|r 對話
+Talk to Deputy Willem	與 |cFF00FF25維里副隊長|r 對話
 Accept A Threat Within	接受任務 身邊的危機
 Kill Young Wolves until you have 10c+ worth of vendor trash	一直擊殺 |cFFFF5722幼狼|r 直到你擁有價值10銅幣以上的垃圾物品
 You will train [Battle Shout] which increases early leveling speeds	|cFFFCDC00你會學習|r [戰鬥怒吼] |cFFFCDC00從而加快前期升級速度|r
@@ -2050,10 +2050,10 @@ Kill Kobold Workers	擊殺 |cFFFF5722狗頭人勞工|r
 Grind to 1110+/1400xp	|cFFFCDC00刷怪升級至1110+/1400經驗值|r
 Turn in Investigate Echo Ridge	交任務 調查營地
 Accept Skirmish at Echo Ridge	接受任務 迴音山清剿行動
-Talk to Deputy Willem outside	與 |cFF00FF25維裡副隊長|r 對話
+Talk to Deputy Willem outside	與 |cFF00FF25維里副隊長|r 對話
 Accept Brotherhood of Thieves	接受任務 盜賊兄弟會
 Kill Defias Thugs. Loot them for their Red Burlap Bandanas	擊殺 |cFFFF5722迪菲亞暴徒|r。拾取他們身上的 |cFF00BCD4頭巾|r
-Talk to Jorik Kerridan	與 |cFF00FF25喬裡克·克里丹|r 對話
+Talk to Jorik Kerridan	與 |cFF00FF25喬里克·克里丹|r 對話
 Turn in Encrypted Letter	交任務密文信件
 Accept Thrice Stolen	接受任務 三度失竊
 Train [Stealth]	學習 [潛行]
@@ -2156,7 +2156,7 @@ Talk to Keryn Sylvius	與 |cFF00FF25科瑞恩·塞爾留斯|r 對話
 Talk to Michelle Belle upstairs	在樓上與 |cFF00FF25米歇爾·貝利|r 對話
 Buy [Dalaran Sharp] from him until you're down to 1 Silver	|cFF0E8312購買|r [達拉然奶酪]|cFF0E8312從他那裡。直到你的錢剩下 1 銀幣為止|r
 Buy up to 20 [Dalaran Sharp] from him	|cFF0E8312買夠20個|r [達拉然奶酪]|cFF0E8312從他那裡|r
-Talk to Lyria Du Lac	與 |cFF00FF25裡瑞亞·杜拉克|r 對話
+Talk to Lyria Du Lac	與 |cFF00FF25里瑞亞·杜拉克|r 對話
 Talk to Brother Wilhelm	與 |cFF00FF25威爾海姆修士|r 對話
 Talk to Remy "Two Times"	與 |cFF00FF25雷米|r 對話
 Accept Gold Dust Exchange	接受任務 金砂交易
@@ -2431,7 +2431,7 @@ Talk to Gunther Weller	與 |cFF00FF25岡瑟爾·維勒|r 對話
 Buy a [Cutlass] from him	|cFF0E8312購買1把|r [鬥士短劍] |cFF0E8312從他那裡|r
 Alternatively, check the Auction House for something better or cheaper	|cFFFCDC00或者你也可以稍後去拍賣行看看是否有更好或更便宜的替代品|r
 Make sure you save 6s for training later	|cFFFCDC00務必保留 6 銀幣，用於之後的訓練|r
-Talk to Innkeeper Allison	與 |cFF00FF25旅店老闆奧裡森|r 對話
+Talk to Innkeeper Allison	與 |cFF00FF25旅店老闆奧里森|r 對話
 Set your Hearthstone to Stormwind City	將你的爐石設置為暴風城
 Talk to Liv Bradford inside the Inn at the Park	與公園旅店內的|cFF00FF25麗芙·布拉德福德|r交談
 Talk to Stuart, then beat him up. He will pass out at 0%	與|cFFFF5722斯圖阿特|r對話，然後擊敗他。他會在生命值降至0%時昏倒
@@ -3177,7 +3177,7 @@ Talk to Barim Jurgenstaad	與 |cFF00FF25巴瑞姆·賈根斯塔德|r 對話
 Buy 5 [Comprehension Charms] from him	|cFF0E8312購買 5 個|r [理解魔符] |cFF0E8312從他那裡|r
 These are needed for learning runes	|cFFFCDC00這些是學習符文所需的材料|r
 Travel toward the staircase underneath Tiza Battleforge	前往 |cFF00FF25蒂薩·熱爐|r 下方的樓梯
-Talk to Muiredon Battleforge upstairs	與樓上的 |cFF00FF25穆裡頓·熱爐|r 對話
+Talk to Muiredon Battleforge upstairs	與樓上的 |cFF00FF25穆里頓·熱爐|r 對話
 Talk to Brandur Ironhammer downstairs	與 |cFF00FF25布蘭度爾·鐵錘|r 在樓下對話
 Jump on top of the pillar above Bink, then walk slightly east of her onto the arrow position. Position your character until it looks like they're floating, then perform a Logout Skip by logging out and back in	|cFFFCDC00跳到|cFF00FF25賓克|r上方的柱子頂端，然後向她的東邊稍微走一點，走到箭頭指示的位置。調整你的角色位置，直到看起來像是在懸空漂浮，然後通過下線並重新上線來執行下線跳過操作|r
 Jump on top of the Gryphon's Head. Perform a Logout Skip by logging out and back in	|cFFFCDC00跳到獅鷲的頭頂。通過下線並重新上線來執行下線跳過操作|r
@@ -3281,7 +3281,7 @@ Talk to Billibub Cogspinner	與 |cFF00FF25比利巴布·旋輪|r 對話
 Buy up to 2 [Scimitars] from her if you can afford it or something better from the Auction House	|cFF0E8312從她那裡購買最多2把|r [彎刀] |cFF0E8312如果你買得起，或者從拍賣行買更好的裝備|r
 Buy a [Greater Magic Wand] if you can afford it	|cFF0E8312如果買得起，就買一把|r [強效魔法杖]|cFF0E8312吧|r
 Perform a logout skip in the Mine to teleport back to Ironforge	在礦井中執行登出跳過，傳送回鐵爐堡
-Travel toward Muiredon Battleforge upstairs	前往樓上，找 |cFF00FF25穆裡頓·熱爐|r
+Travel toward Muiredon Battleforge upstairs	前往樓上，找 |cFF00FF25穆里頓·熱爐|r
 Talk to Beldruk Doombrow	與 |cFF00FF25貝爾杜克·凝眉|r 對話
 Talk to Bixi Wobblebonk	與 |cFF00FF25比克斯|r 對話
 Talk to Grenil Steelfury downstairs	在樓下與 |cFF00FF25格雷尼爾·鋼怒|r 對話
@@ -3399,7 +3399,7 @@ This will save you time as you won't need to run around looking for mobs to kill
 Turn in Humble Beginnings	交任務 童年的記憶
 Buy a [Keen Throwing Knife]	|cFF0E8312購買一把|r [鋒利的飛刀]
 Travel toward Muiredon upstairs	前往樓上，朝 |cFF00FF25穆爾頓|r 方向移動
-Talk to Muiredon Battleforge	與 |cFF00FF25穆裡頓·熱爐|r 對話
+Talk to Muiredon Battleforge	與 |cFF00FF25穆里頓·熱爐|r 對話
 Talk to Tiza Battleforge	與 |cFF00FF25蒂薩·熱爐|r 對話
 Travel to the Dun Morogh -> Wetlands deathskip spot	前往丹莫羅到溼地的死亡跳躍位置
 Continue following through the mountain to the deathskip location	繼續沿著山路前進，前往死亡跳過位置
@@ -4018,7 +4018,7 @@ Buy a [Kris]	|cFF0E8312購買一把|r [波刃短劍]
 Get the Stormwind City Flight Path	開啟暴風城的飛行點
 Talk to Thor or Dungar Longdrink	與 |cFF00FF25索爾|r 或 |cFF00FF25杜加爾·朗德瑞克|r 對話
 Fly to Redridge	飛往 Redridge
-Talk to Lyria	與 |cFF00FF25裡瑞亞|r 對話
+Talk to Lyria	與 |cFF00FF25里瑞亞|r 對話
 Travel to the Inn. Go upstairs	前往酒館。上樓
 Talk to Josetta	與 |cFF00FF25潔塞塔|r 對話
 Run to the Tower of Azora	前往阿祖拉之塔
@@ -4239,14 +4239,14 @@ Kill Dark Strand Cultists and Dark Strand Adepts. Loot them for the Glowing Soul
 Open the Plant Bundles in the ground. Loot them for Bathran's Hairs	打開地上的 |cFFDB2EEF植物捆|r，拾取其中的 |cFF00BCD4巴斯蘭的毛髮|r
 They look like small brown sacks and can be partially buried into the ground. They can be hard to see	|cFFFCDC00它們看起來像小型的棕色袋子，可能會半埋在地面中，因此不太容易發現|r
 Make sure you have [Find Herbs] enabled to see them on the minimap	|cFFFCDC00確保你的|r [尋找草藥] |cFFFCDC00已啟用，以便在小地圖上看到它們|r
-Talk to Willem	與 |cFF00FF25維裡副隊長|r 對話
+Talk to Willem	與 |cFF00FF25維里副隊長|r 對話
 Talk to Danil	與 |cFF00FF25丹尼爾|r 對話
 Vendor Trash until you have 10+ copper	出售垃圾，直到你擁有10個以上的銅幣
 Talk to McBride inside	在裡面與 |cFF00FF25治安官瑪克布萊德|r 對話
 Jump from the stairs to the rail	從樓梯跳到欄杆上
 Travel toward Khelden upstairs	前往樓上的 |cFF00FF25凱爾登|r
 Talk to Khelden	與 |cFF00FF25凱爾登|r 對話
-Travel toward Willem	前去找 |cFF00FF25維裡副隊長|r
+Travel toward Willem	前去找 |cFF00FF25維里副隊長|r
 Talk to Eagan	與 |cFF00FF25伊根·派特斯金納|r 對話
 Focus on the Young Wolves	重點擊殺 |cFF00BCD4幼狼|r
 Kill Kobold Vermin	擊殺 |cFFFF5722狗頭人歹徒|r
@@ -5109,7 +5109,7 @@ Kill Bears in the zone for Thelsamar Blood Sausages	在該區域擊殺熊，獲�
 Kill Boars in the zone for Thelsamar Blood Sausages	在該區域擊殺野豬，獲取塞爾薩瑪血腸
 Grind some mobs for Boar Intestines, Bear Meat and Spider Ichor en route	沿途刷怪來獲得野豬腸、熊肉和蜘蛛粘液
 Go to the entrance of the cave whilst killing rats	往洞口走，路上順手把老鼠清掉
-Collect the crates you find in the cave. Be careful because this is difficult at level 11	收集洞裡能找到的箱子，一定要多加小心因為11級做這個任務有一定難度
+Collect the crates you find in the cave. Be careful because this is difficult at level 11	收集洞里能找到的箱子，一定要多加小心因為11級做這個任務有一定難度
 Be careful as the Geomancers cast Flame Ward (Fire Immunity) after a few seconds	注意，地佔師會在幾秒後施放可以免疫火焰的火焰結界
 Try to kill the Vermin instead of Kobolds/Geomancers	儘量擊殺害蟲，而不是狗頭人/地卜師
 Run back to the bunker, grinding en route	跑回地堡，路上刷小怪
@@ -5243,7 +5243,7 @@ Run all the way east to Redridge Mountains. Sort out your keybinds en route, mak
 Keep this tutorial open in another tab for the Redridge AoE Section if needed:	如果需要的話，請將此教程保留在另一個標籤頁中，以便用於赤脊山AOE部分：
 Talk to Guard Parker. He patrols around the crossroads a little	與衛兵隊長帕克對話。他在十字路口周圍巡邏
 Inside the Town Hall	在議政廳內
-Talk to Bailiff Conacher	與 |cFF00FF25拜裡弗·科納徹爾|r 對話
+Talk to Bailiff Conacher	與 |cFF00FF25拜里弗·科納徹爾|r 對話
 Set your Hearth to Lakeshire	將你的爐石設置在湖畔鎮
 Look for Hilary's Necklace underwater. It's in a brown patch of dirt	在水下尋找希拉里的項鍊。它在棕色的泥土區域
 Go into Stormwind. Go to the weapon trainer	進入暴風城。前往武器訓練師處
@@ -5427,7 +5427,7 @@ Turn in Blood of the Black Dragon Champion	交任務 黑龍勇士之血
 Talk to Lothos Riftwaker	與|cFF00FF25洛索斯·天痕|r 對話
 Accept Attunement to the Core	接受任務 熔火之心的傳送門
 Take a right before entering the The Lyceum and loot the Core Fragment on the ground outside the Molten Core instance portal	在進入講學廳之前向右轉，並在|cFF00BCD4熔火之心|r副本傳送門外的地面上拾取|cFFfa9602熔火碎片|r
-The fastest way to get here is by doing the 'Lava skip'. This starts from the platform of Lord Incendius	|cFFFCDC00最快到達這裡的方法是從岩漿裡游過去。這需要從|r伊森迪烏斯勳爵|cFFFF5722的平臺開始|r
+The fastest way to get here is by doing the 'Lava skip'. This starts from the platform of Lord Incendius	|cFFFCDC00最快到達這裡的方法是從岩漿里游過去。這需要從|r伊森迪烏斯勳爵|cFFFF5722的平臺開始|r
 Turn in Attunement to the Core	交任務 熔火之心的傳送門
 Kill the Scarshield Quartermaster. Loot him for [Blackhand's Command]. Use it to accept the quest	擊殺 |cFFFF5722裂盾軍需官|r。拾取他的 [|cFF00BCD4黑手的命令|r]。用它來接受任務
 This is a strong level 55 elite. Do this with a group for safety	|cFFFCDC00這是一個強大的55級精英。為了安全起見，找個隊伍一起做|r
@@ -5514,7 +5514,7 @@ Kill Fineous Darkvire. Loot him for the Ironfel	擊殺|cFFFF5722弗諾斯·達�
 He patrols the quarry outside of Lord Incendius' chamber	|cFFFCDC00他在伊森迪奧斯房間外的採石場巡邏|r
 Run back near the location above the Ring of Law	跑回到秩序競技場上方的區域附近
 Click the Monument of Franclorn Forgewright	點擊 |cFFDB2EEF弗蘭克羅恩·鑄鐵的雕像|r
-This is a green Imp at the start of the instance. He will run away after talking to him. You'll have to chase and talk to him multiple times until he becomes hostile in The Hidden Reach chamber	|cFFFCDC00這是副本入口處的一隻綠名|cFF00FF25小鬼|r。和他對話後他會逃跑。你需要一路追趕並多次和他對話，直到他在隱秘林地的大廳裡變成敵對狀態|r
+This is a green Imp at the start of the instance. He will run away after talking to him. You'll have to chase and talk to him multiple times until he becomes hostile in The Hidden Reach chamber	|cFFFCDC00這是副本入口處的一隻綠名|cFF00FF25小鬼|r。和他對話後他會逃跑。你需要一路追趕並多次和他對話，直到他在隱秘林地的大廳里變成敵對狀態|r
 Kill Pusillin once he becomes hostile. Loot him for the [Crescent Key]	擊殺變成敵對狀態的 |cFFFF5722普希林|r。搜刮他的屍體以拾取 [|cFF00BCD4月牙鑰匙|r]
 Five [Arcane Crystals]	五個[|cFF00FF25奧術水晶|r]
 Two [Nexus Crystals]	兩個 [|cFFDB2EEF連結水晶|r]
@@ -6043,7 +6043,7 @@ Talk to Sewa Mistrunner	與 |cFF00FF25蘇瓦·迷霧行者|r 對話
 Buy a [Fishing Pole] and [Shiny Bauble] from her	|cFF0E8312從她那裡購買|r [魚竿] |cFF0E8312和|r [閃光的小珠] |cFF0E8312|r
 Equip the [Fishing Pole]	|cFFFCDC00裝備|r [魚竿]
 Attach the [Shiny Bauble] to your [Fishing Pole]	|cFFFCDC00將|r [閃光的小珠] |cFFFCDC00裝在你的|r [魚竿]
-Fish in the pond until you get a [Raw Brilliant Smallfish]	在池塘裡釣魚，直到獲得一條[|cFF00BCD4新鮮的美味小魚|r]
+Fish in the pond until you get a [Raw Brilliant Smallfish]	在池塘里釣魚，直到獲得一條[|cFF00BCD4新鮮的美味小魚|r]
 Use the [Knife Set] to create [Fish Chunks]	|cFFFCDC00使用|r [一套匕首] |cFFFCDC00來製造|r [魚塊]
 Abandon Mazzranache	放棄任務 馬茲拉納其
 Hearth to Crossroads	使用爐石返回十字路口
@@ -6138,7 +6138,7 @@ Talk to Austil	與 |cFF00FF25奧斯蒂爾|r 對話
 Accept Speak with Dillinger	接受任務《物歸己用》 迪林格爾
 Talk to Ageron inside the inn	與 |cFF00FF25埃格隆·卡加爾|r 在旅館內對話
 Accept Halgar's Summons	接受任務 哈加爾的召喚
-Talk to Marion inside the inn	與 |cFF00FF25馬裡恩|r 在旅館內對話
+Talk to Marion inside the inn	與 |cFF00FF25馬里恩|r 在旅館內對話
 Accept Mennet Carkad	接受任務 米奈特·卡加德
 Talk to Cain inside the inn	與 |cFF00FF25凱恩|r 在旅館內對話
 Accept Speak with Anastasia	接受任務 安娜斯塔西婭
@@ -6666,7 +6666,7 @@ Talk to Deathstalker Erland to begin the escort	與|cFF00FF25亡靈哨兵埃蘭�
 Make sure you are full health/mana before starting this quest	|cFFFCDC00確保你在開始任務前滿血滿藍|r
 Accept Escorting Erland	接受任務 護送埃蘭德
 Kill Worgs. Loot them for their Hearts	擊殺|cFFFF5722座狼|r，拾取它們的|cFF00BCD4心臟|r
-Escort Erland safely to Rane Yorick	安全護送|cFF00FF25埃蘭德|r前往|cFF00FF25雷恩·約裡克|r處
+Escort Erland safely to Rane Yorick	安全護送|cFF00FF25埃蘭德|r前往|cFF00FF25雷恩·約里克|r處
 Worgs can spawn on top of each other, eat and drink whenever you are able to	|cFFFF5722座狼|r |cFFFCDC00可以堆疊刷新，儘可能多地進食和飲水|r
 Talk to Rane Yorick	與 |cFF00FF25蘭妮·尤瑞克|r 對話
 Turn in Escorting Erland	交任務 護送埃蘭德
@@ -6807,7 +6807,7 @@ Grind to 1900+/2800xp	刷怪達到1900+/2800經驗
 Train [Enchanting]. This together with [Tailoring] will allow you to create a wand later	訓練[附魔]。配合[裁縫]，你之後就能製作魔杖了
 Make sure you die on (or to the west of) the goto arrow	|cFFFCDC00確保你在（或位於）前往箭頭的西側死亡|r
 Talk to Cain	與 |cFF00FF25凱恩|r 對話
-Talk to Marion	與 |cFF00FF25馬裡恩|r 對話
+Talk to Marion	與 |cFF00FF25馬里恩|r 對話
 Talk to Rupert on the second floor	在二樓與 |cFF00FF25魯伯特|r 對話
 Talk to Ageron on the second floor	在第二層與 |cFF00FF25埃格隆·卡加爾|r 對話
 Buy 6 [Discolored Worg Hearts] from the Auction House	|cFF0E8312從拍賣行購買6個|r [變色的狼心] |cFF0E8312|r
@@ -7003,8 +7003,8 @@ Turn in The Hunter's Way	交任務 獵人之道
 Accept Sergra Darkthorn	接受任務 瑟格拉·黑棘
 Talk to Holt	與 |cFF00FF25浩特|r 對話
 Talk to Hesuwa	與 |cFF00FF25赫蘇瓦|r 對話
-Talk to Netali and Mooart on the Spirit Rise	與 |cFF00FF25奈塔裡|r 和 |cFF00FF25穆阿特|r 在靈魂高地對話
-Talk to Netali	與 |cFF00FF25奈塔裡|r 對話
+Talk to Netali and Mooart on the Spirit Rise	與 |cFF00FF25奈塔里|r 和 |cFF00FF25穆阿特|r 在靈魂高地對話
+Talk to Netali	與 |cFF00FF25奈塔里|r 對話
 Turn in Tal the Wind Rider Master	交任務 雙足飛龍馭手塔爾
 Accept Return to Jahan	接受任務 向瓦爾格覆命
 Talk to Cairne	與 |cFF00FF25凱恩|r 對話
@@ -7266,7 +7266,7 @@ Turn in Echeyakee	交任務 埃其亞基
 Accept The Angry Scytheclaws	接受任務 在迅猛龍的巢穴裡
 Destroy [Horn of Echeyakee] as you no longer need it	|cFFFCDC00摧毀 |r[埃其亞基的號角]|cFFFCDC00，因為你已經不再需要它|r
 Click the Horde Warbanner	點擊 |cFFDB2EEF部落戰旗|r
-Talk to Mankrik	與 |cFF00FF25曼科裡克|r 對話
+Talk to Mankrik	與 |cFF00FF25曼科里克|r 對話
 Accept Consumed by Hatred	接受任務 復仇的怒火
 Accept Lost in Battle	接受任務 在戰鬥中失蹤
 Fly to Ratchet	飛往棘齒城
@@ -7333,7 +7333,7 @@ Talk to Mangletooth	與 |cFF00FF25碎牙|r 對話
 Accept Tribes at War	接受任務野豬人的內戰
 Travel into Mulgore	前往莫高雷
 Take the lift into Thunder Bluff	乘電梯進入雷霆崖
-Talk to Mankrik, Tonga, Sergra and Gazrog	與 |cFF00FF25曼科裡克|r, |cFF00FF25圖加|r, |cFF00FF25瑟格拉|r 和 |cFF00FF25加茲羅格|r 對話
+Talk to Mankrik, Tonga, Sergra and Gazrog	與 |cFF00FF25曼科里克|r, |cFF00FF25圖加|r, |cFF00FF25瑟格拉|r 和 |cFF00FF25加茲羅格|r 對話
 Turn in Lost in Battle	交任務在戰鬥中失蹤
 Turn in The Stagnant Oasis	交任務 死水綠洲
 Accept Altered Beings	接受任務變異的生物
@@ -7464,7 +7464,7 @@ Accept Trouble at the Docks	接受任務 港口的麻煩
 Accept Report to Kadrak	接受任務 向卡德拉克報到
 Turn in Harpy Lieutenants	交任務 鷹身人首領
 Accept Serena Bloodfeather	接受任務 塞瑞娜·血羽
-Talk to Mankrik and Tonga	與 |cFF00FF25曼科裡克|r 和 |cFF00FF25圖加|r 對話
+Talk to Mankrik and Tonga	與 |cFF00FF25曼科里克|r 和 |cFF00FF25圖加|r 對話
 Turn in Consumed by Hatred	交任務復仇的怒火
 Turn in Altered Beings	交任務 變異的生物
 Accept Hamuul Runetotem	接受任務 哈繆爾·符文圖騰
@@ -7740,7 +7740,7 @@ Be careful! Do NOT approach him until he becomes friendly or he will attack you!
 Talk to Taskmaster Fizzule	與 |cFF00FF25工頭費蘇勒|r 對話
 Turn in Deep Cover	交任務 臥底密探
 Accept Mission: Possible But Not Probable	接受任務 基本不可能的任務
-Use [Pick Pocket] on Foreman Silixiz for his Tower Key	對 |cFFFF5722工頭希裡克斯|r 使用 [偷竊技能]，獲取他的 |cFF00BCD4塔鑰匙|r
+Use [Pick Pocket] on Foreman Silixiz for his Tower Key	對 |cFFFF5722工頭希里克斯|r 使用 [偷竊技能]，獲取他的 |cFF00BCD4塔鑰匙|r
 Use [Ambush] on the Mutated Venture Co. Drones	對 |cFFFF5722變異風險投資公司工人|r 使用 [伏擊]
 Use [Rupture] on the Venture Co. Patrollers	對 |cFFFF5722風險投資公司巡邏員|r 使用 [割裂]
 Use [Eviscerate] on the Venture Co. Lookouts once (1 combo point)	對 |cFFFF5722風險投資公司看守|r 使用一次 [刺骨]（1 連擊點）
@@ -7851,7 +7851,7 @@ Kill Centaurs. Loot them for their bracers	擊殺半人馬。拾取它們的護�
 Grind any Centaur around the lake until they spawn Verog (you'll see a Yell in chat when he spawns)	擊殺湖邊的任意半人馬，直到他們刷出維羅格（他刷新時你會在聊天框看到喊話）
 Click the egg. You need the sunscale feathers from the raptors	點擊蛋。你需要從迅猛龍那裡獲得的赤鱗迅猛龍的羽毛
 Finish killing Raptors. Loot them for their Horns	完成擊殺迅猛龍。拾取它們的角
-Talk to Mankrik's Wife	與 |cFF00FF25曼科裡克的妻子|r 對話
+Talk to Mankrik's Wife	與 |cFF00FF25曼科里克的妻子|r 對話
 Talk to Regthar Deathgate	與 |cFF00FF25雷戈薩·死門|r 對話
 Hezrul patrols around the big WC lake	赫茲魯爾在哀嚎洞穴的大湖附近巡邏
 This quest can be very hard to solo, if you got no one to group with consider grouping up for it or kite it near the building of the quest giver.	這個任務很難單獨完成。可以考慮找人組隊，或者把它風箏到任務NPC所在的建築附近擊殺。
@@ -7987,7 +7987,7 @@ Talk to Lana Stouthammer	與 |cFF00FF25拉娜·硬錘|r 對話
 Talk to Ambrose Boltspark	與 |cFF00FF25安布羅斯·雷釘|r 對話
 Talk to Marshal Jacob Alerius	與 |cFF00FF25雅克布·奧勒留斯元帥|r 對話
 Talk to Jaelyne Evensong	與 |cFF00FF25婭琳·永歌|r 對話
-Talk to Deathstalker Visceri	與 |cFF00FF25死亡獵手維賽裡|r 對話
+Talk to Deathstalker Visceri	與 |cFF00FF25死亡獵手維賽里|r 對話
 Talk to Mokra the Skullcrusher	與 |cFF00FF25碎顱者莫克拉|r 對話
 Talk to Runok Wildmane	與 |cFF00FF25魯諾克·蠻鬃|r 對話
 Talk to Zul'tore	與 |cFF00FF25祖爾託|r 對話
@@ -8018,7 +8018,7 @@ Talk to Ambrose Boltspark. He has 1 out of 3 daily quests. Accept whichever is a
 Talk to Tickin Gearspanner and Flickin Gearspanner	與 |cFF00FF25提克·扳鉗|r和 |cFF00FF25弗林克·扳鉗|r 對話
 Talk to Eressea Dawnsinger. She has 1 out of 3 daily quests. Accept whichever is available	與 |cFF00FF25埃蕾希·晨歌|r 對話。她有3個日常任務，其中1個可用。接受任何可用的任務
 Talk to Kethiel Sunlance and Aneera Thuron	與 |cFF00FF25克希爾·炎槍|r 和 |cFF00FF25安妮拉·索隆|r 對話
-Talk to Deathstalker Visceri. He has 1 out of 3 daily quests. Accept whichever is available	與 |cFF00FF25死亡獵手維賽裡|r 對話。他有3個日常任務，其中1個可用。接受任何可用的任務
+Talk to Deathstalker Visceri. He has 1 out of 3 daily quests. Accept whichever is available	與 |cFF00FF25死亡獵手維賽里|r 對話。他有3個日常任務，其中1個可用。接受任何可用的任務
 Talk to Sarah Chalke and Handler Dretch	與 |cFF00FF25莎拉·查爾克|r 和 |cFF00FF25馬伕德雷奇|r 對話
 Talk to Mokra the Skullcrusher. He has 1 out of 3 daily quests. Accept whichever is available	與 |cFF00FF25碎顱者莫克拉|r 對話。他有3個日常任務，其中1個可用。接受任何可用的任務
 Talk to Akinos and Morah Worgsister	與 |cFF00FF25埃基諾斯|r 和 |cFF00FF25茉拉·狼女|r 對話
@@ -8062,7 +8062,7 @@ Talk to Ambrose Boltspark, Tickin Gearspanner and Flickin Gearspanner	與 |cFF00
 Talk to Zul'tore, Shadow Hunter Mezil-kree and Gahju	與 |cFF00FF25祖爾託|r、|cFF00FF25暗影獵手梅茲克雷|r 和 |cFF00FF25加爾祖|r 對話
 Talk to Runok Wildmane, Dern Ragetotem and Anka Clawhoof	與 |cFF00FF25魯諾克·蠻鬃|r、|cFF00FF25德恩·暴怒圖騰|r 和 |cFF00FF25安卡·爪蹄|r 對話
 Talk to Mokra the Skullcrusher, Akinos and Morah Worgsister	與 |cFF00FF25碎顱者莫克拉|r、|cFF00FF25埃基諾斯|r 和 |cFF00FF25茉拉·狼女|r 對話
-Talk to Deathstalker Visceri, Sarah Chalke and Handler Dretch	與 |cFF00FF25死亡獵手維賽裡|r、|cFF00FF25莎拉·查爾克|r 和 |cFF00FF25馬伕德雷奇|r 對話
+Talk to Deathstalker Visceri, Sarah Chalke and Handler Dretch	與 |cFF00FF25死亡獵手維賽里|r、|cFF00FF25莎拉·查爾克|r 和 |cFF00FF25馬伕德雷奇|r 對話
 Talk to Eressea Dawnsinger, Kethiel Sunlance and Aneera Thuron	與 |cFF00FF25埃蕾希·晨歌|r、|cFF00FF25克希爾·炎槍|r 和 |cFF00FF25安妮拉·索隆|r 對話
 In order to complete the quest The Valiant's Charge and progress through the Argent Tournament Grounds you must complete daily quests and acquire Valiant's Seal	為了完成任務 |cFFffff00勇士之戰|r 並在 銀色比武場推進進度，你需要先完成日常任務來獲取足夠的 |c99CCFFFF勇士的徽記|r
 You need 25 Valiant's Seal. You will earn 5 per day if you complete the 4 daily quests	你需要收集 |c99CCFFFF25 勇士的徽記|r。每天完成 4 個日常任務可以獲得 5 枚
@@ -8133,8 +8133,8 @@ Use the Seer's Crystal in your Bags on the Graves	對墳墓使用揹包中的 |c
 Turn in The Stories Dead Men Tell	交任務 死者講述的故事
 Accept There's Something About the Squire	接受任務 怪異的侍從
 Kill Skeletal Woodcutters. Loot them for a Large Femur	擊殺 |cFFFF5722骷髏伐木工|r。拾取一塊 |cFF00BCD4大腿骨|r
-STAND BEHIND MALORIC	|cFFFCDC00站在瑪洛裡克身後！|r
-Use the Large Femur in your Bags on Maloric	對 |cFFFFFF99瑪洛裡克|r 使用揹包裡的 |cFFFF5722大腿骨|r
+STAND BEHIND MALORIC	|cFFFCDC00站在瑪洛里克身後！|r
+Use the Large Femur in your Bags on Maloric	對 |cFFFFFF99瑪洛里克|r 使用揹包裡的 |cFFFF5722大腿骨|r
 Once he is incapacitated Loot him for the Murderer's Toolkit	在他被打昏後，拾取他身上的 |cFF00BCD4謀殺者的工具包|r
 Turn in There's Something About the Squire	交任務 怪異的侍從
 Accept The Black Knight's Orders	接受任務 黑騎士的命令
@@ -8638,8 +8638,8 @@ Cellblock Rations can also be looted from the ground	|cFF00BCD4囚犯的口糧|r
 Kill Warden Silva. Loot him for the Warden's Keys	擊殺 |cFFFF5722典獄官席爾瓦|r。拾取 |cFF00BCD4典獄官的鑰匙|r
 Kill the Horde Infantry in The Slagworks, Warden's Vigil or the Ironclad Garrison	擊殺熔渣車間、典獄官崗哨或鐵甲兵營處的 |cFFFF5722部落步兵|r
 Kill the Alliance Infantry in The Slagworks, Warden's Vigil or the Ironclad Garrison	擊殺熔渣車間、典獄官崗哨或鐵甲兵營處的 |cFFFF5722聯盟步兵|r
-Kill Problim	擊殺 |cFFFF5722普羅布裡姆|r
-Problim patrols along the road	|cFFFF5722普羅布裡姆|r |cFFFCDC00沿道路巡邏|r
+Kill Problim	擊殺 |cFFFF5722普羅布里姆|r
+Problim patrols along the road	|cFFFF5722普羅布里姆|r |cFFFCDC00沿道路巡邏|r
 Turn in Cursed Shackles	交任務 被詛咒的鐐銬
 Turn in D-Block	交任務 惡魔監獄
 Turn in Svarnos	交任務 斯瓦諾斯
@@ -8695,7 +8695,7 @@ Accept Northern Cooking	接受任務 諾森德的廚師
 Turn in Northern Cooking	交任務 諾森德的廚師
 To learn how to cook Northern Stew you must take 4 Chilled Meat to Thomas Kolichio in Howling Fjord. Alternatively you can buy the Northern Stew straight from the Auction House. If you are buying Northern Stew from the Auction House skip this step	要學習烹飪 |cFF00BCD4諾森德燉肉|r，需攜帶4份 |cFF00BCD4冰冷的肉|r前往嚎風峽灣的 |cFF00FF25托馬斯·克里奇|r處。或者，你也可以直接在拍賣行購買 |cFF00BCD4諾森德燉肉|r。如果選擇從拍賣行購買，請跳過此步驟
 Use your Cooking profession to cook 4 Chilled Meat into 4 Northern Stew	用你的烹飪專業將4個|cFF00BCD4Chilled 肉|r烹製成4個|cFF00BCD4Northern Stew|r
-Talk to Arille Azuregaze in Dalaran	在達拉然與|cFF00FF25埃裡雷|r 對話
+Talk to Arille Azuregaze in Dalaran	在達拉然與|cFF00FF25埃里雷|r 對話
 From The Shadow Vault accept the 3 daily quests	從暗影拱頂接受3個日常任務
 Accept Leave Our Mark	接受任務 彰顯軍威
 Talk to The Leaper. He walks around the tent	與跳躍者對話，他在帳篷周圍走動
@@ -8857,7 +8857,7 @@ Accept Not a Bug	接受任務 活動竊聽器
 Accept No Rest For The Wicked	接受任務 片刻不得安寧
 Accept Capture More Dispatches	接受任務 搶奪急件
 Fly to the Horde Gunship, Orgrim's Hammer	飛往部落軍艦，奧格瑞姆之錘
-Talk to Warbringer Davos Rioht, Brother Keltan, Sky-Reaver Korm Blackscar, Chief Engineer Copperclaw and Koltira Deathweaver	與戰爭使者達沃斯·裡赫, 凱爾坦修士, 掠天者考爾姆·黑痕, 首席技師考伯克拉和庫爾迪拉·織亡者對話
+Talk to Warbringer Davos Rioht, Brother Keltan, Sky-Reaver Korm Blackscar, Chief Engineer Copperclaw and Koltira Deathweaver	與戰爭使者達沃斯·里赫, 凱爾坦修士, 掠天者考爾姆·黑痕, 首席技師考伯克拉和庫爾迪拉·織亡者對話
 Note that the quest Make Them Pay! is a PvP quest which requires you to kill 15 Alliance players in Icecrown. You may abandon/skip this daily if you wish	注意：任務 "讓他們付出代價！" 是一個PvP任務，需要在冰冠冰川擊殺15個聯盟玩家，你可以放棄此日常任務
 Accept Make Them Pay!	接受任務 血的代價！
 Accept Volatility	接受任務 爆炸油
@@ -8929,7 +8929,7 @@ Turn in Drag and Drop	交任務 從天而“降”
 Turn in Not a Bug	交任務 活動竊聽器
 Turn in No Rest For The Wicked	交任務 片刻不得安寧
 Turn in Capture More Dispatches	交任務 搶奪急件
-Return to Orgrim's Hammer. Talk to Warbringer Davos Rioht, Brother Keltan, Sky-Reaver Korm Blackscar, Chief Engineer Copperclaw and Koltira Deathweaver	返回奧格瑞姆之錘。與戰爭使者達沃斯·裡赫, 凱爾坦修士, 掠天者考爾姆·黑痕, 首席技師考伯克拉和庫爾迪拉·織亡者對話
+Return to Orgrim's Hammer. Talk to Warbringer Davos Rioht, Brother Keltan, Sky-Reaver Korm Blackscar, Chief Engineer Copperclaw and Koltira Deathweaver	返回奧格瑞姆之錘。與戰爭使者達沃斯·里赫, 凱爾坦修士, 掠天者考爾姆·黑痕, 首席技師考伯克拉和庫爾迪拉·織亡者對話
 Turn in Make Them Pay!	交任務 血的代價！
 Turn in Volatility	交任務 爆炸油
 Turn in Keeping the Alliance Blind	交任務 盲目的聯盟
@@ -8937,7 +8937,7 @@ If you cannot complete them return to them later	如果你無法完成它們，�
 Get the The Argent Vanguard flight path	獲得銀色前線基地的飛行點
 Fly to The Argent Vanguard. Talk to Tirion	飛往銀色前線基地，與提里奧·弗丁對話
 Accept Honor Above All Else	接受任務 無上的榮耀
-Talk to Entari below you	與在你下方的恩塔裡對話
+Talk to Entari below you	與在你下方的恩塔里對話
 Turn in Honor Above All Else	交任務 無上的榮耀
 Accept Scourge Tactics	接受任務 天災的戰術
 Talk to Gustav	與古斯塔夫對話
@@ -8951,7 +8951,7 @@ Return to Dalfors	回到達弗斯處
 Turn in Defending The Vanguard	交任務 保衛前線基地
 Return to Gustav	回到古斯塔夫處
 Turn in Curing The Incurable	交任務 致命的劇毒
-Return to Entari	回到恩塔裡處
+Return to Entari	回到恩塔里處
 Turn in Scourge Tactics	交任務 天災的戰術
 Accept If There Are Survivors...	接受任務 如果還有幸存者……
 Talk to Penumbrius	與本諾比奧斯交談
@@ -9023,7 +9023,7 @@ Take the stairs at the middle of the ship (behind Maraad), then the stairs eithe
 Accept Get to Ymirheim!	接受任務 前往伊米海姆！
 Fly to Orgrim's Hammer, the big Horde ship that's flying around high up in the air. Go into the big room in the front. Talk to Sky-Reaver Korm Blackscar	飛往奧格瑞姆之錘，這艘在高空中飛行的巨大部落船隻。進入前面的大廳，與掠天者考爾姆·黑痕對話
 Turn in Orgrim's Hammer	交任務 奧格瑞姆之錘
-Accept the quests from Warbringer Davos Rioht & Brother Keltan. They walk around near the stairs and the lower deck	接受來自戰爭使者達沃斯·裡赫和凱爾坦修士的任務，他們在樓梯附近和下層甲板走動
+Accept the quests from Warbringer Davos Rioht & Brother Keltan. They walk around near the stairs and the lower deck	接受來自戰爭使者達沃斯·里赫和凱爾坦修士的任務，他們在樓梯附近和下層甲板走動
 Go to the lower deck of the ship. Talk to Chief Engineer Copperclaw	前往船的下層甲板，與首席技師考伯克拉對話
 Fly to Ground Commander Koup (on the ground)	飛往地面指揮官庫普（他在地面上）
 Turn in Joining the Assault	交任務 協助突襲
@@ -9060,7 +9060,7 @@ Accept Takes One to Know One	接受任務 知根知底
 Talk to Koltira beside you	與身邊的庫爾迪拉對話
 Turn in Takes One to Know One	交任務 知根知底
 Talk to Brother Keltan walking around near the stairs	與在樓梯附近走來走去的凱爾坦修士對話
-Talk to Warbringer Davos Rioht. He also patrols the bottom deck	與戰爭使者達沃斯·裡赫對話。他也在下層甲板巡邏
+Talk to Warbringer Davos Rioht. He also patrols the bottom deck	與戰爭使者達沃斯·里赫對話。他也在下層甲板巡邏
 Turn in Good For Something?	交任務 有價值的幫手？
 Kill the Abominations, Adepts and Necromancers in the area	擊殺該區域中的憎惡、秘法師和死靈法師
 Fly to The Skybreaker, the big Alliance ship that's flying around high up in the air. Speak to Thassarian at the back left corner of the ship	飛往破天號，這艘在空中高處飛行的聯盟戰艦，與位於船左後角的薩薩里安對話
@@ -9134,7 +9134,7 @@ Shipment: Intricate Bone Figurine -- 12961	貨單: 精製骸骨雕像 -- 12961
 Shipment: Bright Armor Relic -- 12962	貨單: 明亮護甲聖物 -- 12962
 Shipment: Shifting Sun Curio -- 12963	貨單: 移日珍玩 -- 12963
 Collect a Dark Jade and a Bloodstone and then combine with a Vrykul Amulet	收集一個 |cFF00BCD4黑玉|r 和一個 |cFF00BCD4血石|r，然後與一個 |cFF00BCD4維庫護身符|r組合
-Kill Valkyrion Aspirants in The Storm Peaks for the Vrykul Amulet	在風暴峭壁擊殺 |cFFFF5722瓦基裡安候選者|r 獲得 |cFF00BCD4維庫護身符|r
+Kill Valkyrion Aspirants in The Storm Peaks for the Vrykul Amulet	在風暴峭壁擊殺 |cFFFF5722瓦基里安候選者|r 獲得 |cFF00BCD4維庫護身符|r
 Use the Vrykul Amulet in your bags to combine the Dark Jade and Bloodstone to create a Blood Jade Amulet	使用揹包中的 |cFF00BCD4維庫護身符|r來組合 |cFF00BCD4黑玉|r 和 |cFF00BCD4血石|r，製作 |cFF00BCD4血玉護符|r
 Talk to Timothy Jones in Dalaran	與達拉然的 |cFF00FF25蒂莫西·瓊斯|r 對話
 Turn in Shipment: Blood Jade Amulet	交任務 貨單：血玉護符
@@ -9442,7 +9442,7 @@ Press Escape or [Recall Eye of Acherus] (5) to return to The Ebon Hold	|cFFFCDC0
 Turn in Death Comes From On High	交任務 天降厄運
 Accept The Might Of The Scourge	接受任務 天災的力量
 Step onto the purple teleporter to travel to the lower level	踩上紫色傳送器以前往下層
-Talk to Highlord Darion Mograine	與 |cFF00FF25大領主達裡安·莫格萊尼|r對話
+Talk to Highlord Darion Mograine	與 |cFF00FF25大領主達里安·莫格萊尼|r對話
 Turn in The Might Of The Scourge	交任務 天災的力量
 Accept Report To Scourge Commander Thalanor	接受任務 向天災指揮官薩拉諾爾報到
 Talk to Scourge Commander Thalanor	與 |cFF00FF25天災指揮官薩拉諾爾|r對話
@@ -9458,8 +9458,8 @@ Salanar the Horseman patrols Death's Breach	|cFF00FF25騎手薩拉納爾|r |cFFF
 Accept Grand Theft Palomino	接受任務 阿徹魯斯戰馬
 Talk to Olrun the Battlecaller	與 |cFF00FF25戰鬥召喚者奧爾倫|r對話
 Accept Death's Challenge	接受任務 死亡的挑戰
-Talk to Orithos the Sky Darkener	與|cFF00FF25遮天者奧裡索斯|r對話
-Orithos the Sky Darkener patrols Death's Breach	|cFF00FF25遮天者奧裡索斯|r |cFFFCDC00在死亡裂口巡邏|r
+Talk to Orithos the Sky Darkener	與|cFF00FF25遮天者奧里索斯|r對話
+Orithos the Sky Darkener patrols Death's Breach	|cFF00FF25遮天者奧里索斯|r |cFFFCDC00在死亡裂口巡邏|r
 Accept Tonight We Dine In Havenshire	接受任務 今夜，我們在海文郡歡宴！
 Kill the Scarlet Crusader and Citizens of Havenshire. Loot the Saronite Arrows on the ground	擊殺 |cFFFF5722血色十字軍戰士|r 和 |cFFFF5722海文郡預備兵|r。拾取地上的 |cFFDB2EEF薩隆邪鐵箭矢|r
 Don't go out of your way to complete this now	|cFFFCDC00現在不要特意去完成這個|r
@@ -9617,7 +9617,7 @@ Accept The Lich King's Command	接受任務 巫妖王的命令
 Travel through The Noxious Pass to Browman Mill	穿過劇毒小徑前往布洛米爾
 Turn in The Lich King's Command	交任務 巫妖王的命令
 Accept The Light of Dawn	接受任務 黎明之光
-Talk to Highlord Darion Mograine to begin the RP	|cFFFCDC00與 |cFF00FF25大領主達裡安·莫格萊尼|r 對話以開始劇情演出|r
+Talk to Highlord Darion Mograine to begin the RP	|cFFFCDC00與 |cFF00FF25大領主達里安·莫格萊尼|r 對話以開始劇情演出|r
 If he is not standing next to Scourge Commander Thalanor it means the battle is ongoing or in preparation. The information for this should be at the top of your screen. Move to Light's Hope Chapel and wait out the RP	|cFFFCDC00如果他不在 |cFF00FF25天災指揮官薩拉諾爾|r 旁邊，這意味著戰鬥正在進行或準備中，相關信息應該顯示在你的屏幕頂部。移動到聖光之願禮拜堂並等待劇情演出|r
 Wait out the RP at Light's Hope Chapel. You can sit back and stay out of combat during the battle	|cFFFCDC00在聖光之願禮拜堂等待劇情演出。你可以坐下，請在戰鬥期間遠離戰鬥|r
 Turn in The Light of Dawn	交任務 黎明之光
@@ -10003,7 +10003,7 @@ Face the Castle and use (1) (from far way) until it begins channeling a beam. Le
 Face the Town Hall and use (1) (from far way) until it begins channeling a beam. Let it finish.	|cFFFCDC00面對議政廳|r 並使用 (1) |cFFFCDC00（從遠處）|r 直到它開始施放光束。讓它完成。
 Face the chapel and use (1) (from far way) until it begins channeling a beam. Let it finish.	|cFFFCDC00面對教堂|r 並使用 (1) |cFFFCDC00（從遠處）|r 直到它開始施放光束。讓它完成。
 /use Recall Eye of Archerus	召回阿徹魯斯之眼
-Talk to Highlord Darion Mograine.	與|cFF00FF25大領主達裡安·莫格萊尼|r 對話。
+Talk to Highlord Darion Mograine.	與|cFF00FF25大領主達里安·莫格萊尼|r 對話。
 Step on the Teleporter	站在傳送裝置上
 Talk to Lord Thorval.	與 |cFF00FF25索瓦爾勳爵|r 對話。
 Turn in The Power Of Blood, Frost And Unholy	交任務 鮮血、冰霜與邪惡的力量
@@ -10012,7 +10012,7 @@ Talk to Prince Valanar.	與 |cFF00FF25瓦拉納王子|r 對話。
 Click on the Gryphon	點擊 |cFFDB2EEF獅鷲|r
 Talk to Olrun the Battlecaller.	與 |cFF00FF25戰鬥召喚者奧爾倫|r 對話
 Talk to Death Knight Initiates and defeat them in a duel.	與|cFF00FF25死亡騎士新兵|r 對話並在決鬥中擊敗他們。
-Talk to Orithos the Sky Darkener.	與|cFF00FF25遮天者奧裡索斯|r對話。
+Talk to Orithos the Sky Darkener.	與|cFF00FF25遮天者奧里索斯|r對話。
 Click on the Arrows.	點擊 |cFFDB2EEF箭頭|r。
 Kill Crusaders and Citizens.	擊殺|cFFFF5722十字軍|r和|cFFFF5722市民|r。
 Click on the Abandoned Mail on the Mailbox.	點擊 |cFFDB2EEF被遺棄的信件|r |cFFFCDC00在郵箱|r。
@@ -10037,7 +10037,7 @@ Talk to Noth the Plaguebringer.	與|cFF00FF25藥劑師諾斯|r對話。
 Talk to Prince Keleseth.	與 |cFF00FF25凱雷塞斯王子|r 對話
 Enter the Crypt.	|cFFFCDC00進入墓穴|r。
 Talk to Baron Rivendare.	與|cFF00FF25瑞文戴爾男爵|r對話。
-Kill Mayor Quimby inside the townhall.	|cFFFF5722在市政廳裡|r擊殺|cFFFCDC00奎比市長|r。
+Kill Mayor Quimby inside the townhall.	|cFFFF5722在市政廳里|r擊殺|cFFFCDC00奎比市長|r。
 Leave the Crypt	離開地下墓穴
 Enter the Townhall	進入市政廳
 Click on the Empty Cauldron.	點擊|cFFDB2EEF空的大鍋|r。
@@ -10080,7 +10080,7 @@ Use (1) to kill enemies at range, and switch to (2) in melee to regenerate mana.
 Use [Horn of the Frostbrood] to mount a Frostwyrm.	使用[冰霜巨龍號角]騎上|cFF00FF25冰霜巨龍|r。
 Fly to the The Lich King.	飛往 |cFF00FF25巫妖王|r。
 When at The Lich King press the macro "In the Active Items Frame"	到達 |cFF00FF25巫妖王|r 後，在“當前物品框架”中按下宏
-Talk to Highlord Darion Mograine if he's present.	與|cFF00FF25大領主達裡安·莫格萊尼|r對話 |cFFFCDC00如果他在場的話|r。
+Talk to Highlord Darion Mograine if he's present.	與|cFF00FF25大領主達里安·莫格萊尼|r對話 |cFFFCDC00如果他在場的話|r。
 The quest countdown begins when anyone speaks to him, not just you.	|cFFFCDC00任務倒計時會在任何玩家與其對話時觸發，並非僅限於你本人|r。
 Use [Death Gate]	使用[黑鋒之門]
 Kill Undeads and Abominations.	擊殺 |cFFFF5722亡靈|r 和 |cFFFF5722憎惡|r。
@@ -11231,7 +11231,7 @@ Kill Orcs.	擊殺 |cFFFF5722獸人|r。
 They are [Stealthed] (but easily visible).	|cFFFCDC00它們已|r[潛行]|cFFFCDC00（但很容易被發現）|r。
 Turn in Lions for Lambs	交任務 獅入羊口
 Accept Join the Battle!	接受任務 加入戰鬥！
-Talk to Sergeant Willem.	與 |cFF00FF25維裡副隊長|r 對話。
+Talk to Sergeant Willem.	與 |cFF00FF25維里副隊長|r 對話。
 Turn in Join the Battle!	交任務 加入戰鬥！
 Accept They Sent Assassins	接受任務 他們派來了刺客
 Talk to Brother Paxton.	與 |cFF00FF25帕克斯頓修士|r 對話。
@@ -11239,7 +11239,7 @@ Accept Fear No Evil	接受任務 別畏懼邪惡
 Kill Goblin Assassins.	擊殺 |cFFFF5722地精刺客|r。
 Click on the Injured Stormwind Infantries.	點擊|cFFDB2EEF負傷的暴風城步兵|r。
 Kill Gug Fatcandle; move on if it isn't there.	擊殺|cFFFF5722大蠟燭伽格|r；如果它不在那裡，繼續前進。
-Talk to Brother Paxton and Sergeant Willem.	與|cFF00FF25帕克斯頓修士|r和|cFF00FF25維裡副隊長|r 對話。
+Talk to Brother Paxton and Sergeant Willem.	與|cFF00FF25帕克斯頓修士|r和|cFF00FF25維里副隊長|r 對話。
 Turn in Fear No Evil	交任務 別畏懼邪惡
 Turn in They Sent Assassins	交任務 他們派來了刺客
 Accept The Rear is Clear	接受任務 後方已經安全
@@ -11857,7 +11857,7 @@ Turn in The Djaradin Have Awoken	交任務賈拉丁甦醒
 Talk to Sendrax then immediately turn in the next quests.	與 |cFF00FF25森德拉克斯|r 對話，然後立即交任務。
 Accept Reporting for Duty	接受任務報到
 Follow the arrow	|cFFFCDC00跟隨箭頭|r
-Talk to Commander Lethanak.	與 |cFF00FF25指揮官裡薩納克|r 對話。
+Talk to Commander Lethanak.	與 |cFF00FF25指揮官里薩納克|r 對話。
 Turn in Reporting for Duty	交任務報到
 Accept Deliver Whelps From Evil	接受任務挽龍崽於毒手
 Accept Invader Djaradin	接受任務賈拉丁進犯
@@ -11931,7 +11931,7 @@ Accept The Shrine of Dath'Remar	接受任務 達斯雷瑪的神龕
 Accept Solanian's Belongings	接受任務 索蘭尼亞的物品
 Talk to Arcanist Ithanas.	與 |cFF00FF25奧術師伊塔納斯|r 對話。
 Accept A Fistful of Slivers	接受任務 奧術薄片
-Talk to Arcanist Helion.	與 |cFF00FF25奧術師赫裡恩|r 對話。
+Talk to Arcanist Helion.	與 |cFF00FF25奧術師赫里恩|r 對話。
 Accept Thirst Unending	接受任務 無盡的渴求
 Kill Mana Wyrms. Loot them for the [Arcane Silvers].	擊殺|cFFFF5722法力浮龍|r。拾取[|cFF00BCD4奧術薄片|r]。
 Talk to Lanthan Perilon.	與 |cFF00FF25蘭薩恩·派雷隆|r 對話。
@@ -12591,7 +12591,7 @@ Kill the Mechachicken. Loot its [egg].	擊殺|cFFFF5722機動戰雞|r。拾取�
 Turn in The Biggest Egg Ever	交任務 史上第一巨蛋
 Accept Who's Top of the Food Chain Now?	接受任務 到底誰站在食物鏈頂層？
 Kill Ravenous Lurkers. Loot them for their [parts].	擊殺|cFFFF5722飢餓潛伏者|r，拾取[|cFF00BCD4肉塊|r]。
-Talk to Assistant Greely.	與 |cFF00FF25助手格瑞裡|r 對話。
+Talk to Assistant Greely.	與 |cFF00FF25助手格瑞里|r 對話。
 Turn in Who's Top of the Food Chain Now?	交任務 到底誰站在食物鏈頂層？
 Accept A Goblin in Shark's Clothing	接受任務 披著鯊魚皮的地精
 Click on the Mechshark X-Steam Controller.	點擊|cFFDB2EEFX型蒸汽機械鯊魚控制器|r。
@@ -12631,7 +12631,7 @@ Accept Oomlot Dealt With	接受任務 危機解除
 Hearth to Town-In-A-Box	爐石回到膠囊鎮
 Turn in Oomlot Dealt With	交任務 危機解除
 Accept Up the Volcano	接受任務 前往火山口
-Talk to Coach Crosscheck, Foreman Dampwick and Assistant Greely.	與|cFF00FF25克羅斯徹克教練|r、|cFF00FF25工頭戴姆維克|r和|cFF00FF25助手格瑞裡|r對話。
+Talk to Coach Crosscheck, Foreman Dampwick and Assistant Greely.	與|cFF00FF25克羅斯徹克教練|r、|cFF00FF25工頭戴姆維克|r和|cFF00FF25助手格瑞里|r對話。
 Turn in Up the Volcano	交任務 前往火山口
 Accept Zombies vs. Super Booster Rocket Boots	接受任務 殭屍大戰超級火箭靴
 Accept Three Little Pygmies	接受任務 三個小俾格米人
@@ -12645,7 +12645,7 @@ Kill Malmo.	擊殺 |cFFFF5722馬奧默|r。
 Kill Teloch.	擊殺 |cFFFF5722塔盧可|r。
 Kill Gaahl.	殺死 |cFFFF5722加奧|r.
 Look around and pick up the remaining Rockin' Powders.	四處查看並拾取剩餘的|cFFDB2EEF搖滾粉末|r。
-Talk to Foreman Dampwick, Assistant Greely, and Coach Crosscheck.	與 |cFF00FF25工頭戴姆維克|r、|cFF00FF25助手格瑞裡|r 和 |cFF00FF25克羅斯徹克教練|r 對話。
+Talk to Foreman Dampwick, Assistant Greely, and Coach Crosscheck.	與 |cFF00FF25工頭戴姆維克|r、|cFF00FF25助手格瑞里|r 和 |cFF00FF25克羅斯徹克教練|r 對話。
 Turn in Three Little Pygmies	交任務 三個小俾格米人
 Turn in Rockin' Powder	交任務 搖滾粉末
 Turn in Zombies vs. Super Booster Rocket Boots	交任務 殭屍大戰超級火箭靴
@@ -12688,7 +12688,7 @@ Accept Let's Ride	接受任務 奔跑吧
 Talk to Slinky Sharpshiv after riding with the panther.	騎上黑豹後，與|cFF00FF25史莉琪·剃刀|r交談。
 Turn in Let's Ride	交任務 奔跑吧
 Accept The Gallywix Labor Mine	接受任務 加里維克斯勞工礦井
-Enter the cave, jump down and talk to Assistant Greely.	進入洞穴，跳下後與|cFF00FF25助手格瑞裡|r對話。
+Enter the cave, jump down and talk to Assistant Greely.	進入洞穴，跳下後與|cFF00FF25助手格瑞里|r對話。
 Turn in The Gallywix Labor Mine	交任務 加里維克斯勞工礦井
 Accept Kaja'Cola Gives You IDEAS! (TM)	接受任務 卡亞可樂，給你靈感！(註冊商標)
 Pick up a Kaja'Cola Zero-One from the ground.	從地上撿起一瓶|cFFDB2EEF卡亞零一度可樂|r。
@@ -12933,14 +12933,14 @@ Enter the The Fleshripper's Harvest scenario	進入 |cFFDB2EEF撕裂者收割|r 
 Kill the Niskaran Jailer.	擊殺|cFFFF5722尼斯卡蘭獄卒|r。
 Kill the Niskaran Doombringer and Felguard Sentry.	擊殺|cFFFF5722尼斯卡蘭末日使者|r 和 |cFFFF5722惡魔衛士斥候|r。
 Kill the Felguard Sentries on the way otherwise Baron Sliver will get stuck.	殺死路上的 |cFFFF5722惡魔衛士哨兵|r，否則 |cFF00FF25斯利文男爵|r 會卡住。
-Kill Inquisitior Zalinor.	殺死 |cFFDB2EEF審判官扎裡諾|r。
+Kill Inquisitior Zalinor.	殺死 |cFFDB2EEF審判官扎里諾|r。
 Click on Legion Keystone	點擊 |cFFDB2EEF軍團再臨鑰石|r
 Click on Minerva Ravensorrow.	點擊|cFF00FF25米妮瓦·悲鴉|r。
 Click on Dagnar Stonebrow.	點擊 |cFF00FF25達格納·石眉|r。
 Use [Anti-Magic Shell] to avoid the damage from the fel voids.	使用 [反魔法護罩]來避免來自邪魔虛空的傷害。
 Defend Baron Sliver again.	|cFFFCDC00再次防守|r |cFF00FF25斯利文男爵|r。
 Use [Death Grip] to get in range of the Repulsion Tumor.	使用 [死亡之握]來進入 |cFFFF5722反斥瘤|r的範圍。
-Kill Gorelix.	擊殺|cFFFF5722高瑞裡克斯|r。
+Kill Gorelix.	擊殺|cFFFF5722高瑞里克斯|r。
 Click on the Maw of the Damned	點擊|cFFDB2EEF詛咒之喉|r
 Click on Death Gate.	點擊 |cFFDB2EEF黑鋒之門|r。
 Click on the Acherus Waygate after the roleplay.	在劇情演出之後點擊 |cFFDB2EEFAcherus 界門|r。
@@ -14236,7 +14236,7 @@ Talk to Priestess Alathea	與 |cFF00FF25女祭司阿蘭希雅|r 對話
 Turn in Returning Home	交任務 回家
 Train lvl 12 Spells	訓練12級法術
 Talk to Kieran. He's on the upper level of the hut	與 |cFF00FF25基爾蘭|r 對話。他在小屋的上層
-Skip this step if you have a different staff ready in your bags	|cFFFCDC00如果你的揹包裡已經有不同的法杖，跳過這一步|r
+Skip this step if you have a different staff ready in your bags	|cFFFCDC00如果你的揹包里已經有不同的法杖，跳過這一步|r
 Buy a [Medium Quiver] if you have spare money	|cFF0E8312購買1個|r [中型箭袋] |cFF0E8312如果你有額外的金幣|r
 Use the [Teldrassil Treasure Map] inside the tree trunk at Rut'theran Village. This will cause a Buried Treasure to pop up	|cFFFCDC00在魯瑟蘭村的樹幹內使用|r [|cFF00BCD4泰達希爾藏寶圖|r]|cFFFCDC00，這將觸發一個|cFFDB2EEF埋藏的寶物|r出現|r
 Look for the Wandering Swordsman. He can be anywhere in the small area marked on your map	|cFFFCDC00尋找|r |cFF00FF25漫遊的劍士|r。|cFFFCDC00他可能出現在地圖上標記的小區域內的任何位置|r
@@ -14588,7 +14588,7 @@ You must have [Cure Poison] trained in order to acquire the [Efflorescence] rune
 You must have [Hurricane] trained in order to acquire the [Efflorescence] rune	|cFFFCDC00你必須先學會|r [颶風] |cFFFCDC00才能獲得|r [百花齊放] |cFFFCDC00符文|r
 You must have [Tranquility] trained in order to acquire the [Efflorescence] rune	|cFFFCDC00你必須先學會|r [寧靜] |cFFFCDC00才能獲得|r [百花齊放] |cFFFCDC00符文|r
 You must have [Cat Form] trained in order to acquire the [Efflorescence] rune	|cFFFCDC00你必須先學會|r [獵豹形態] |cFFFCDC00才能獲得|r [百花齊放] |cFFFCDC00符文|r
-Talk to Tyrisius inside the tower	與塔內的 |cFF00FF25提裡修斯|r |cFFFCDC00對話|r
+Talk to Tyrisius inside the tower	與塔內的 |cFF00FF25提里修斯|r |cFFFCDC00對話|r
 Accept Wisdom of the Guardians	接受任務 守護者的智慧
 Click on the Shrine of the Warden to get the [Duty of the Warden] buff	點擊 |cFFDB2EEF守護神龕|r 來獲得 [守望者的義務] buff
 Follow the following steps to get the [Mark of the Warden] buff	跟隨以下步驟來獲得 [守望者印記] buff
@@ -14693,7 +14693,7 @@ Talk to Hemet Nesingwary	與 |cFF00FF25赫米特·奈辛瓦里|r 對話
 Turn in Terror of the Desert Skies	交任務 沙海的蒼穹災星
 Use the [Empty Bait Cage] on a Arbor Tarantula critter in STV. They're found on top of tree stumps	|cFFFCDC00對荊棘谷的|r樹棲狼蛛|cFFFCDC00（小動物）使用|cFFFF5722[空的誘餌籠]|r。它們通常分佈在樹樁頂部|r
 You may also use it on any other critter you see in the world	|cFFFCDC00你也可以對在世界上看到的任何其他小動物使用它|r
-Kill Gharrik. Loot her for the Crimson Trophy Quill	擊殺 |cFFFF5722嘎裡克|r。拾取她的 |cFF00BCD4深紅戰利品翎羽|r
+Kill Gharrik. Loot her for the Crimson Trophy Quill	擊殺 |cFFFF5722嘎里克|r。拾取她的 |cFF00BCD4深紅戰利品翎羽|r
 Use the [Rune of Expose Weakness] to train [Expose Weakness]	|cFFFCDC00使用|r [|cFF00FF25破甲虛弱符文|r] |cFFFCDC00來訓練|r [破甲虛弱]
 Travel to Arathi Highlands	前往 |cFFfa9602阿拉希高地|r
 Kill Needletooth. Loot it for the [Rune of Steady Shot]	擊殺 |cFFFF5722針齒|r。拾取 [|cFF00FF25穩固射擊符文|r]
@@ -14904,7 +14904,7 @@ Skip this step if you're not near an auction house location or the prices don't 
 Travel to the Hinterlands	前往辛特蘭
 Head to the bridge leading to Seradane	前往通向瑟拉丹的大橋
 Talk to Quartermaster Alandra	與 |cFF00FF25軍需官阿蘭德拉|r 對話
-Cross the bridge and talk to Field Captain Korlian	過橋並與|cFF00FF25戰地隊長科爾裡安|r 對話
+Cross the bridge and talk to Field Captain Korlian	過橋並與|cFF00FF25戰地隊長科爾里安|r 對話
 Accept Hinterlands Mission X: Star Lotus	接受任務 辛特蘭使命X：星輝蓮
 Accept Hinterlands Mission XI: Starsilver Ore	接受任務 辛特蘭使命XI：星銀礦石
 Accept Hinterlands Mission XII: Starshells	接受任務 辛特蘭使命XII：星之殼
@@ -15224,7 +15224,7 @@ Accept Resting in Pieces	接受任務 支離破碎
 Interact with the Shallow Grave	與|cFFDB2EEF淺墓|r 互動
 Turn in Resting in Pieces	交任務 支離破碎
 Accept The Hidden Niche	接受任務 密室
-Interact with the Dusty Shelf inside the castle in the top left tower (go left after the first staircase)	點擊位於 |cFFDB2EEF城堡內左上角塔樓裡（上第一段樓梯後往左走）|r 的 |cFFFCDC00佈滿灰塵的書架|r
+Interact with the Dusty Shelf inside the castle in the top left tower (go left after the first staircase)	點擊位於 |cFFDB2EEF城堡內左上角塔樓里（上第一段樓梯後往左走）|r 的 |cFFFCDC00佈滿灰塵的書架|r
 Turn in The Hidden Niche	交任務 密室
 Accept Wand to Bethor	接受任務 給比索的魔杖
 Travel to Undercity (if you have the Undercity FP you could deathskip to The Sepulcher and fly from there)	前往 |cFFfa9602幽暗城|r（如果你已經解鎖了幽暗城的飛行點，可以先用死過去的方式回瑟伯切爾，再從那裡飛過去）
@@ -16515,9 +16515,9 @@ Open the [Sooty Obsidian Core] to receive the [Rune of Composure]	|cFFFCDC00打�
 Use the [Rune of Composure] to learn [Coherence]	|cFFFCDC00使用|r [|cFF00BCD4沉著符文|r] |cFFFCDC00來學習|r [連貫鏈條]
 Note you must kill a level 60 elite. Consider bringing a friend	|cFFFCDC00記住你必須擊殺一個60級精英。考慮帶上一個朋友|r
 Enter the Yeti cave	進入雪人洞穴
-Travel to the back of the Yeti cave and talk to the chained elemental Frijidar	|cFFFCDC00前往雪人洞穴後部|r 與 |cFF00FF25弗裡吉達爾|r 對話
+Travel to the back of the Yeti cave and talk to the chained elemental Frijidar	|cFFFCDC00前往雪人洞穴後部|r 與 |cFF00FF25弗里吉達爾|r 對話
 He will become hostile after a few seconds	|cFFFCDC00他將在幾秒後變成敵對狀態|r
-Kill Frijidar. Loot it for the [Rune of the Bound Spirit]	擊殺 |cFFFF5722弗裡吉達爾|r。拾取 [|cFF00BCD4束縛之魂符文|r]
+Kill Frijidar. Loot it for the [Rune of the Bound Spirit]	擊殺 |cFFFF5722弗里吉達爾|r。拾取 [|cFF00BCD4束縛之魂符文|r]
 Use the [Rune of the Bound Spirit] to learn [Feral Spirit]	|cFFFCDC00使用|r [|cFF00BCD4束縛之魂符文|r] |cFFFCDC00來學習|r [野性狼魂]
 Loot the Waterlogged Stashbox for the [Rune of Haunting] inside the cave	拾取|cFFDB2EEF浸水的儲物箱|r，獲取洞穴內的[|cFF00FF25鬼影纏身符文|r]
 Loot the Lost Stash inside the cave for the [Rune of Haunting]	在洞穴內拾取 |cFFDB2EEF遺失的儲物箱|r 中的戰利品 [|cFF00FF25鬼影纏身符文|r]
@@ -17106,7 +17106,7 @@ Be aware of Raging Reef Crawlers [Thrash] ability. You can take 200 damage insta
 Kill Greymist Oracles and Greymist Tidehunter. Loot them for the Middle of Gelkak's Key	擊殺 |cFFFF5722灰霧智者|r 和 |cFFFF5722灰霧潮行者|r，拾取他們的 |cFF00BCD4基爾卡克鑰匙的中部|r
 Be aware of Greymist Oracles [Lightning Bolt] damage, they can also heal with [Healing Wave]	注意 灰霧智者 的|cFFFCDC00 [閃電箭] |cFFFF5722傷害，他們還會使用|r [治療波]|r
 Kill Moonstalker Sires and Moonstalker Matriarchs. Loot them for their Pelts and Fangs	擊殺 |cFFFF5722月夜雄虎|r 和 |cFFFF5722月夜雌虎|r，拾取它們的 |cFF00BCD4毛皮|r 和 |cFF00BCD4牙齒|r
-Delete Gyromast's Key from your inventory	從你的揹包裡刪除 “基爾卡克的鑰匙”
+Delete Gyromast's Key from your inventory	從你的揹包里刪除 “基爾卡克的鑰匙”
 Kill Encrusted Tide Crawlers and Reef Crawlers. Loot them for their Crab Chunks	擊殺 |cFFFF5722硬殼潮行蟹|r 和 |cFFFF5722暗礁蟹|r。拾取他們的 |cFF00BCD4蟹肉|r
 If the Encrusted Tide Crawlers are too strong, focus on just Reef Crawlers	|cFFFCDC00如果|cFFFF5722硬殼潮行蟹|r太難打，就專殺|r |cFFFF5722暗礁蟹|r
 Grind until you are 2750 xp away from level 18	刷怪刷到距離18級還差2750經驗
@@ -17176,7 +17176,7 @@ Turn in Vyrin's Revenge	交任務 維林的報復
 Abandon Vyrin's Revenge	放棄任務 維林的報復
 Travel to Mo'grosh Stronghold	前往莫格羅什要塞
 Kill Mo'grosh Ogres, Mo'grosh Enforcers and Mo'grosh Brutes	擊殺 |cFFFF5722莫格羅什食人魔|r、|cFFFF5722莫格羅什執行者|r 和 |cFFFF5722莫格羅什蠻兵|r
-Mo'grosh Brutes are only found inside the Caves. It is recommended you don't enter the northeastern cave, and just kill them in the 2 other Mini-Caves	|cFFFF5722莫格羅什蠻兵|r |cFFFCDC00只出現在洞穴內。不建議進東北方那個洞穴，去另外2個小洞裡殺就行|r
+Mo'grosh Brutes are only found inside the Caves. It is recommended you don't enter the northeastern cave, and just kill them in the 2 other Mini-Caves	|cFFFF5722莫格羅什蠻兵|r |cFFFCDC00只出現在洞穴內。不建議進東北方那個洞穴，去另外2個小洞里殺就行|r
 Turn in Mercenaries	交任務 僱傭兵
 Abandon Mercenaries	放棄任務 僱傭兵
 Talk to Bailey Stonemantle	與 |cFF00FF25拜雷·石衣|r 對話
@@ -17262,7 +17262,7 @@ Talk to Charles in the Rogue's Quarter. Buy a [Cutlass] from him	|cFF0E8312與�
 Talk to Saltain and Arren	與 |cFF00FF25薩爾坦|r 和 |cFF00FF25執行官阿倫|r 對話
 Perform a jumping Logout Skip by jumping off something in the cave, then pressing your Camp macro	|cFFFCDC00在洞穴裡找個高處跳下，在跳躍過程中按下你的/camp宏，執行跳躍登出跳過|r
 CLICK HERE for the macro	|cFFFCDC00點擊此處查看宏|r
-To create a macro, type /macro ingame. Click "New", give it a name, then copy paste "/camp" into the box. Drag the new macro onto your Action Bars	|cFFFCDC00要創建宏，在遊戲裡輸入/macro，點“新建”，起個名字，然後把/camp複製粘貼到文本框裡，再把新建的宏拖到動作條上|r
+To create a macro, type /macro ingame. Click "New", give it a name, then copy paste "/camp" into the box. Drag the new macro onto your Action Bars	|cFFFCDC00要創建宏，在遊戲里輸入/macro，點“新建”，起個名字，然後把/camp複製粘貼到文本框里，再把新建的宏拖到動作條上|r
 Return to Deathknell	返回喪鐘鎮
 Talk to Gordo. He's an abomination that patrols along the road to Brill	與 |cFF00FF25葛爾多|r 對話。他是一個憎惡，在通往布瑞爾的路上巡邏
 Save up your [Linen Cloth]. This will allow you to create a wand later	|cFFFCDC00保存你的|r [亞麻布]|cFFFCDC00。後續製作魔杖需要|r
@@ -17357,10 +17357,10 @@ Abandon A Recipe For Death	放棄任務 致命的配方
 Abandon Pyrewood Ambush	放棄任務 焚木村中的伏擊
 Talk to Kitha and buy [Grimoire of Sacrifice]	與 |cFF00FF25基薩|r 對話併購買 [犧牲魔典]
 Abandon The Weaver to avoid quest log issues. You'll pick it up again later	放棄任務 法師的頭領，以避免任務日誌問題，稍後你會重新接取
-Talk to Zargh, Gazrog, Sergra, Tonga, Mankrik and Thork	與 |cFF00FF25扎爾夫|r、|cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r、|cFF00FF25曼科裡克|r 和 |cFF00FF25索克|r 對話
-Talk to Zargh, Gazrog, Sergra, Tonga and Mankrik	與 |cFF00FF25扎爾夫|r、|cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r 和 |cFF00FF25曼科裡克|r 對話
-Talk to Gazrog, Sergra, Tonga, Mankrik and Thork	與 |cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r、|cFF00FF25曼科裡克|r 和 |cFF00FF25索克|r 對話
-Talk to Gazrog, Sergra, Tonga and Mankrik	與 |cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r 和 |cFF00FF25曼科裡克|r 對話
+Talk to Zargh, Gazrog, Sergra, Tonga, Mankrik and Thork	與 |cFF00FF25扎爾夫|r、|cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r、|cFF00FF25曼科里克|r 和 |cFF00FF25索克|r 對話
+Talk to Zargh, Gazrog, Sergra, Tonga and Mankrik	與 |cFF00FF25扎爾夫|r、|cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r 和 |cFF00FF25曼科里克|r 對話
+Talk to Gazrog, Sergra, Tonga, Mankrik and Thork	與 |cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r、|cFF00FF25曼科里克|r 和 |cFF00FF25索克|r 對話
+Talk to Gazrog, Sergra, Tonga and Mankrik	與 |cFF00FF25加茲羅格|r、|cFF00FF25瑟格拉|r、|cFF00FF25圖加|r 和 |cFF00FF25曼科里克|r 對話
 Take the elevator up to Thunder Bluff	乘電梯進入雷霆崖
 Turn in The Power to Destroy...	交任務《 前往熔光鎮》 毀滅之力
 Loot the Crossroads' Supply Crates. It has multiple spawn locations	拾取 |cFFDB2EEF十字路口的補給箱|r，它有多個刷新地點
@@ -17377,7 +17377,7 @@ Talk to Helbrim, Darsok, Tonga and Sergra	與 |cFF00FF25赫布瑞姆|r, |cFF00FF
 Avoid going into the mine. Mobs are easily double pulled and there is little room for escape	|cFFFCDC00避免進入礦洞。容易一次引到兩隻小怪，幾乎沒有逃脫空間|r
 Accept Nugget Slugs	接受任務 高強度齒輪
 Turn in Nugget Slugs	交任務 高強度齒輪
-Accept Rilli Greasygob	接受任務 雷裡·格里斯高布
+Accept Rilli Greasygob	接受任務 雷里·格里斯高布
 Finish killing Raptors. Loot them for their Heads	完成擊殺 |cFFFF5722迅猛龍|r，拾取它們掉落的 |cFF00BCD4頭顱|r
 Be careful! Witchwing Slayers can execute. Stay above 20% health	|cFFFCDC00小心！|r |cFFFF5722巫翼殺戮者|r |cFFFCDC00可以斬殺。把血量保持在20% 以上！|r
 You can also grind until your [Hearthstone] is back up	|cFFFCDC00你也可以繼續刷怪直到|r [爐石] |cFFFCDC00CD轉好|r
@@ -17419,8 +17419,8 @@ Turn in Earthen Arise	交任務 土靈的覺醒
 This quest does not need to be completed now	|cFFFCDC00該任務現在不需要完成|r
 Grind to level 23	刷怪升級到 23 級
 Talk to Marukai	與 |cFF00FF25瑪魯凱|r 對話
-Talk to Rilli	與 |cFF00FF25雷裡|r 對話
-Turn in Rilli Greasygob	交任務 雷裡·格里斯高布
+Talk to Rilli	與 |cFF00FF25雷里|r 對話
+Turn in Rilli Greasygob	交任務 雷里·格里斯高布
 Accept Samophlange Manual	接受任務 主動式負載平衡器說明書
 Use your lock picking to open Gallywix's Lockbox & loot the Mixture.	使用你的開鎖技能打開 |cFFDB2EEF加里維克斯的保險箱|r 並拾取 |cFF00BCD4混合物|r。
 Kill Venture Co. Enforcers and Venture Co. Overseers. Loot them for Samophlange Manual Pages	擊殺 |cFFFF5722風險投資公司執行者|r 和 |cFFFF5722風險投資公司監督|r，拾取掉落的 |cFF00BCD4主動式負載平衡器說明書正文|r
@@ -17442,7 +17442,7 @@ Travel toward Brother Sammuel inside the Abbey	前去找修道院內的 |cFF00FF
 Accept Charging into Battle	接受任務 衝鋒陷陣
 Accept The Power of the Light	接受任務 聖光之力
 Train [Seal of Righteousness]	學習 [正義聖印]
-Talk to Jorik Kerridan outside on the opposite side of the Abbey	與修道院對面外側的 |cFF00FF25喬裡克·克里丹|r 對話
+Talk to Jorik Kerridan outside on the opposite side of the Abbey	與修道院對面外側的 |cFF00FF25喬里克·克里丹|r 對話
 Accept The Deepest Cut	接受任務 最致命的攻擊
 Train [Eviscerate]	學習 [刺骨]
 Travel toward Priestess Anetta inside the Abbey	前去找修道院內的 |cFF00FF25女牧師安妮塔|r
@@ -17478,7 +17478,7 @@ Turn in The Power of the Light	交任務 聖光之力
 Turn in The Deepest Cut	交任務 最致命的攻擊
 Turn in Immolation	交任務 獻祭
 Turn in The Hunter's Path	交任務 獵人之路
-Talk to Sergeant Willem	與 |cFF00FF25維裡副隊長|r 對話
+Talk to Sergeant Willem	與 |cFF00FF25維里副隊長|r 對話
 [RARE] Check for Gug Fatcandle. Kill him if he's up	|cFFFCDC00[稀有] 查看|cFFFF5722大蠟燭伽格|r是否刷出。如果他刷新了就擊殺他|r
 Click the Injured Stormwind Infantries on the ground to revive them	點擊地上的 |cFFDB2EEF負傷的暴風城步兵|r 以復活他們
 Kill Goblin Assassins	擊殺 |cFFFF5722地精刺客|r
@@ -17534,7 +17534,7 @@ Buy a [Cutlass] from her	|cFF0E8312從她那裡|r|cFF0E8312購買1把|r [鬥士�
 Buy a [Hatchet] from her	|cFF0E8312從她那裡|r|cFF0E8312購買一把|r [短柄斧]
 Talk to Dungar Longdrink or Goss the Swift	與 |cFF00FF25杜加爾·朗德瑞克|r 或 |cFF00FF25迅翼高斯|r 對話
 Turn in Return to Gremlock	交任務 向布洛克回覆
-Abandon all the Elwynn Forest quests from your quest log	放棄你任務日誌裡所有艾爾文森林的任務
+Abandon all the Elwynn Forest quests from your quest log	放棄你任務日誌里所有艾爾文森林的任務
 Head to Eastern Dun Morogh	前往東部丹莫羅
 Talk to Prince Liam Greymane	與 |cFF00FF25利亞姆·格雷邁恩王子|r對話
 Travel toward Lieutenant Walden's corpse on the ground	前往在地上的 |cFF00FF25沃登中尉|r 的屍體
@@ -17937,8 +17937,8 @@ Talk to Grelin Whitebeard, Apprentice Soren, and Felix Whindlebolt	與 |cFF00FF2
 Loot Felix's Box on the ground	拾取地上的|cFF00BCD4菲利克斯的盒子|r
 Travel toward Soothsayer Mirim'koa inside	前往內部找 |cFF00FF25占卜者米里姆庫亞|r
 Stay close to Soothsayer Mirim'koa else the objective won't complete	|cFFFCDC00保持靠近 |cFF00FF25占卜者米里姆庫亞|r，否則任務目標無法完成|r
-Travel toward Soothsayer Rikkari inside	前往內部找 |cFF00FF25占卜者裡卡卡利|r
-Stay close to Soothsayer Rikkari else the objective won't complete	|cFFFCDC00保持靠近 |cFF00FF25占卜者裡卡卡利|r，否則任務目標無法完成|r
+Travel toward Soothsayer Rikkari inside	前往內部找 |cFF00FF25占卜者里卡卡利|r
+Stay close to Soothsayer Rikkari else the objective won't complete	|cFFFCDC00保持靠近 |cFF00FF25占卜者里卡卡利|r，否則任務目標無法完成|r
 Loot Felix's Chest on the ground	拾取地上的 |cFF00BCD4菲利克斯的箱子|r
 Travel toward Soothsayer Shi'kala	前往 |cFF00FF25占卜者史卡拉|r
 Stay close to Soothsayer Shi'kala else the objective won't complete	|cFFFCDC00保持靠近 |cFF00FF25占卜者史卡拉|r，否則任務目標無法完成|r
@@ -18300,7 +18300,7 @@ Use the [Energized Soothing Totem] next to the altar then defend it	|cFFFCDC00�
 Defend the [Energized Soothing Totem] against the attackers	|cFFFCDC00保護|r [充能的安撫圖騰] |cFFFCDC00並抵抗來襲的敵人|r
 Turn in Soothing the Elements	交任務 安撫元素
 Accept The Blackwood Pledge	接受任務 黑木誓言
-Talk to Selenn	與 |cFF00FF25瑟裡恩|r 對話
+Talk to Selenn	與 |cFF00FF25瑟里恩|r 對話
 Turn in Protector of Ameth'Aran	交任務 亞米薩蘭的保護者
 Accept Calming the Earth	接受任務 平息土地
 Kill Enraged Earth Elementals	擊殺 |cFFFF5722被激怒的大地元素|r
@@ -18829,7 +18829,7 @@ Accept Parker's Report	接受任務 帕克的報告
 Accept Nida's Necklace	接受任務 尼達的項鍊
 Talk to Shawn whilst you're on the dock	與在碼頭的 |cFF00FF25肖恩|r 對話
 Enter the Lakeshire Town Hall	進入湖畔鎮議政廳
-Talk to Bailiff Conacher and Magistrate Solomon inside	與在裡面的|cFF00FF25拜裡弗·科納徹爾|r和|cFF00FF25所羅門鎮長|r 對話
+Talk to Bailiff Conacher and Magistrate Solomon inside	與在裡面的|cFF00FF25拜里弗·科納徹爾|r和|cFF00FF25所羅門鎮長|r 對話
 Accept Lake Everstill Clean Up	接受任務 打掃止水湖
 Turn in Parker's Report	交任務 帕克的報告
 Accept We Must Prepare!	接受任務 必須準備萬全！
@@ -19500,7 +19500,7 @@ Turn in Evisceration	交任務 刺骨
 Turn in Charge!	交任務 衝鋒！
 Talk to Well Watcher Solanian	與 |cFF00FF25護井者索蘭尼亞|r 對話
 Talk to Arcanist Ithanas	與 |cFF00FF25奧術師伊塔納斯|r 對話
-Talk to Arcanist Helion	與 |cFF00FF25奧術師赫裡恩|r 對話
+Talk to Arcanist Helion	與 |cFF00FF25奧術師赫里恩|r 對話
 Cast [Arcane Torrent] when in melee range of a Mana Wyrm	在近戰範圍內對 |cFFFF5722法力游龍|r 施放 [奧術洪流]
 Kill Mana Wyrms and Feral Tenders. Loot them for their Slivers	擊殺 |cFFFF5722法力浮龍|r 和 |cFFFF5722兇猛的樹人嫩苗|r。拾取它們的 |cFF00BCD4奧術薄片|r
 Talk to Lanthan Perilon	與 |cFF00FF25蘭薩恩·派雷隆|r 對話
@@ -19517,7 +19517,7 @@ Use the [Tainted Arcane Sliver] to start the quest	|cFFFCDC00使用 [|cFF00BCD4�
 Kill Arcane Wraiths and Tainted Arcane Wraiths whilst heading up the Academy. Loot them for their Slivers	在前往學院的路上，擊殺 |cFFFF5722奧術怨靈|r 和 |cFFFF5722被汙染的奧術怨靈|r，拾取它們的 |cFF00BCD4奧術薄片|r
 Kill Felendren the Banished at the top. Loot him for his Head	擊殺頂部的 |cFFFF5722放逐者菲倫德雷|r。拾取他的 |cFF00BCD4頭顱|r
 Kill Mana Wyrms. Loot them for their Slivers	擊殺 |cFFFF5722法力浮龍|r。拾取他們的 |cFF00BCD4奧術薄片|r
-Talk to Helion and Ithanas	與 |cFF00FF25奧術師赫裡恩|r 和 |cFF00FF25奧術師伊塔納斯|r 對話
+Talk to Helion and Ithanas	與 |cFF00FF25奧術師赫里恩|r 和 |cFF00FF25奧術師伊塔納斯|r 對話
 Talk to Solanian	與 |cFF00FF25護井者索蘭尼亞|r 對話
 Go over the Bridge	過橋
 Talk to Alarion	與 |cFF00FF25信使奧拉莉恩|r 對話
@@ -19730,7 +19730,7 @@ Use the [Wild Cluster Eggs] to place an egg into a trap. Then wait until a Spiny
 Talk to Bamm Megabomb and Hobart Grapplehammer	與 |cFF00FF25巴姆·重磅炸彈|r 和 |cFF00FF25霍巴特·鉤錘|r 對話
 Kill the Mechachicken. Loot The Biggest Egg Ever that drops on the ground	擊殺 |cFFFF5722機動戰雞|r。拾取掉落在地上的 |cFF00BCD4史上第一巨蛋|r
 Kill Ravenous Lurkers. Loot them for their Shark Parts	擊殺|cFFFF5722飢餓潛伏者|r，拾取[|cFF00BCD4鯊魚肉塊|r]
-Talk to Assistant Greely	與 |cFF00FF25助手格瑞裡|r 對話
+Talk to Assistant Greely	與 |cFF00FF25助手格瑞里|r 對話
 Click on the Mechshark X-Steam Controller	點擊 |cFFDB2EEFX型蒸汽機械鯊魚控制器|r
 Use [Freakin' Laser Beam] (1) and [Egg-splosive Barrage] (2) to kill The Hammer	使用 [瘋狂激光柱] (1) 和 [爆炸蛋幕] (2) 來擊殺 |cFFFF5722巨錘|r
 Use [Repair] to heal if needed	|cFFFCDC00需要時使用|r [修理] |cFFFCDC00來治療|r
@@ -19751,7 +19751,7 @@ Travel to Oomlot Village	前往烏姆洛特村
 Talk to Izzy	與 |cFF00FF25小靜|r 對話
 Kill Oomlot Shamans to free the Goblin Captives	擊殺 |cFFFF5722烏姆洛特薩滿祭司|r 來解救 |cFF00FF25地精俘虜|r
 Kill Yngwie	擊殺 |cFFFF5722英格維|r
-Talk to Coach Crosscheck, Foreman Dampwick and Assistant Greely	與 |cFF00FF25克羅斯徹克教練|r、|cFF00FF25工頭戴姆維克|r 和 |cFF00FF25助手格瑞裡|r 對話
+Talk to Coach Crosscheck, Foreman Dampwick and Assistant Greely	與 |cFF00FF25克羅斯徹克教練|r、|cFF00FF25工頭戴姆維克|r 和 |cFF00FF25助手格瑞里|r 對話
 You have to cancel Shadowform if you are a shadow priest before you can use the boots	|cFFFCDC00如果你是暗牧，需要先取消暗影形態才能用這雙鞋子|r
 Use the [Super Booster Rocket Boots]	|cFFFCDC00使用[超級助推火箭靴]|r
 Kill Goblin Zombies by walking over them with the Rocket Boots	使用火箭靴踩過 |cFFFF5722地精殭屍|r 將其擊殺
@@ -19761,7 +19761,7 @@ Kill Malmo	擊殺 |cFFFF5722馬奧默|r
 Kill Teloch	擊殺 |cFFFF5722塔盧可|r
 Kill Gaahl	擊殺|cFFFF5722加奧|r
 Look around and pick up the remaining Rockin' Powders	四處查看並拾取剩餘的|cFFDB2EEF搖滾粉末|r
-Talk to Foreman Dampwick, Assistant Greedy, and Coach Crosscheck	與|cFF00FF25工頭戴姆維克|r,|cFF00FF25助手格瑞裡|r, 和|cFF00FF25克羅斯徹克教練|r對話
+Talk to Foreman Dampwick, Assistant Greedy, and Coach Crosscheck	與|cFF00FF25工頭戴姆維克|r,|cFF00FF25助手格瑞里|r, 和|cFF00FF25克羅斯徹克教練|r對話
 Kill Childs of Volcanoth. Loot them for the Glands	擊殺|cFFFF5722沃卡洛斯之子|r，從它們身上拾取[|cFF00BCD4火囊|r]
 Spam Use [Bootzooka] at the waypoint location on Volcanoth	在路徑點處對|cFFFF5722沃卡洛斯|r連續使用[地精火箭筒]
 Use the [Satchel of Grenades] to destroy the Mines on the ground	使用 [一袋手榴彈] 來摧毀地上的 |cFFDB2EEF地雷|r
@@ -20095,7 +20095,7 @@ Turn in Mystery of the Sarcen Stone	交任務 薩希恩之石的傳說
 Take the lift up the platform	乘坐升降機上升到平臺
 Talk to the Bilgewater Rocket-jockey	與 |cFF00FF25鏽水火箭管理員|r對話
 Take the rocketride to the Southern Rocketway Terminus	乘坐火箭車前往南部火箭車終點站
-Talk to Greely	與 |cFF00FF25格瑞裡|r 對話
+Talk to Greely	與 |cFF00FF25格瑞里|r 對話
 Turn in Need More Science	交任務 再來點科學
 Accept When Science Attacks	接受任務 科學發火了
 Talk to Smooks	與 |cFF00FF25斯莫科斯|r 對話
@@ -20374,7 +20374,7 @@ Use the [Ironwrought Keys] to open Twilight Cages	使用[鐵鑄鑰匙]打開|cFF
 Use your [Cryomatic 16] on Sable Dragons	對|cFFFF5722暗影龍|r使用你的 [低溫裝置16號]
 This will kill them almost instantly	|cFFFCDC00這會幾乎瞬間殺死他們|r
 Kill Twilight Lord Katrana	擊殺 |cFFFF5722暮光領主卡特娜拉|r
-Ignore Malicion. He will get killed by Kalecgos afterwards	|cFFFCDC00別管|r |cFFFF5722瑪裡希恩|r|cFFFCDC00，他之後會被|r |cFF00FF25卡雷苟斯|r |cFFFCDC00殺掉|r
+Ignore Malicion. He will get killed by Kalecgos afterwards	|cFFFCDC00別管|r |cFFFF5722瑪里希恩|r|cFFFCDC00，他之後會被|r |cFF00FF25卡雷苟斯|r |cFFFCDC00殺掉|r
 Turn in Fade to Black	交任務 黑色的末日
 Turn in Ice Cold	交任務 冰冰冷
 Turn in Pro-liberation	交任務 提前解放
@@ -20962,7 +20962,7 @@ Grind to 1690+/2100xp	刷怪達到1690+/2100點經驗
 Turn in Grund and Gozwin	交任務 格倫德和戈茲溫
 Travel to Kharanos. Grind to 1325+/2800xp killing Crag Boars en-route	前往卡拉諾斯。打怪到 1325+/2800 經驗值以上，擊殺路途上的 |cFFFF5722峭壁野豬|r
 Travel to Kharanos. Grind to 1595+/2800xp killing Crag Boars en-route	前往卡拉諾斯。打怪到 1595+/2800 經驗值以上，擊殺路途上的 |cFFFF5722峭壁野豬|r
-Talk to Eric Brighthammer	與 |cFF00FF25埃裡克·明錘|r 對話
+Talk to Eric Brighthammer	與 |cFF00FF25埃里克·明錘|r 對話
 Accept Secure the Mountain	接受任務 佔領山丘
 Enter the Thunderbrew Distillery--c:1426,47.153,51.939	進入雷酒釀製廠--c:1426,47.153,51.939
 Accept Dawn in the Mountains	接受任務 群山中的曙光
@@ -21364,16 +21364,16 @@ They can patrol around	|cFFFCDC00他們會在周圍巡邏|r
 Grind to 3360+/6500xp	刷怪達到3360+/6500經驗
 Accept A Second Home	接受任務 第二個家
 Talk to Owen Thadd	與 |cFF00FF25歐文·薩德|r 對話
-Accept Bandarion Keep	接受任務 班達裡安堡
+Accept Bandarion Keep	接受任務 班達里安堡
 Loot the Tomb Weed on the ground	在地上拾取 |cFFDB2EEF墓穴雜草|r
 Save 10 [Linen Cloth] for a quest later. Make sure you do not sell it	|cFFFCDC00保留10塊|r [亞麻布] |cFFFCDC00以備後續任務使用。切記一定不要賣掉|r
 Turn in Tomb Weed	交任務 末日草
-Travel to Bandarion Keep	前往班達裡安堡
+Travel to Bandarion Keep	前往班達里安堡
 Talk to Breton Samuels	與 |cFF00FF25布雷頓·薩繆爾斯|r 對話
 Turn in A Second Home	交任務 第二個家
 Accept Murlocs at the Gates	接受任務 門口的魚人
 Talk to Leonid Barthalomew the Revered upstairs	上樓與 |cFF00FF25萊尼德·巴薩羅梅|r 對話
-Turn in Bandarion Keep	交任務 班達裡安堡
+Turn in Bandarion Keep	交任務 班達里安堡
 Accept A Righteous Cause	接受任務 正義之舉
 Turn in A Righteous Cause	交任務 正義之舉
 Accept Leonid's Letter	接受任務 列奧尼德的信
@@ -21426,7 +21426,7 @@ Travel to Eastern Tirisfal	前往提瑞斯法東部
 Use the [Symbol of Life] on Deathguard Falgan	|cFFFCDC00在|r |cFFFCDC00亡靈衛兵法爾甘|r 身上 |cFF00FF25使用|r [生命符記]
 Talk to Deathguard Falgan	與 |cFF00FF25亡靈衛兵法爾甘|r 對話
 Kill Scarlet Friars and Scarlet Zealots. Loot them for the Scarlet Crusade Attack Plans	擊殺 |cFFFF5722血色苦行修士|r 和 |cFFFF5722血色狂熱者|r。拾取他們的 |cFF00BCD4血色十字軍的攻擊計劃|r
-Abandon Bandarion Keep	放棄任務 班達裡安堡
+Abandon Bandarion Keep	放棄任務 班達里安堡
 Abandon That Shadowvale Green Elixir	放棄任務 影谷的綠色飲劑
 If he is not there, skip this quest for now	|cFFFCDC00如果他不在，暫時跳過這個任務|r
 Kill Vile Fin Murlocs. Loot them for their [Murloc Eyes]	擊殺 |cFFFF5722邪鰭魚人|r。拾取它們的 [|cFF00BCD4魚人的眼珠|r]
@@ -21605,7 +21605,7 @@ Accept A Void Path	接受任務 虛空之路
 Run to the main road as the Eye of Kilrogg follows you	|cFFFCDC00當 |cFF00FF25基爾羅格之眼|r 跟隨你時，跑向主路|r
 Talk to Eye of Kilrogg	與 |cFF00FF25基爾羅格之眼|r 對話
 Turn in A Void Path	交任務 虛空之路
-Deposit all your [Shredder Operating Manual Pages]	把你所有的 [伐木機操作手冊的頁面] 存放到銀行裡
+Deposit all your [Shredder Operating Manual Pages]	把你所有的 [伐木機操作手冊的頁面] 存放到銀行里
 Talk to Nogg	與 |cFF00FF25諾格|r 對話
 Accept Rig Wars	接受任務設備之戰
 Talk to Sovik	與 |cFF00FF25索維克|r 對話
@@ -21614,7 +21614,7 @@ Accept Chief Engineer Scooty	接受任務主工程師斯庫提
 Abandon Chol'aruk the Ravener	放棄任務 喬拉魯克·掠奪者
 Talk to Ailee Farheart.	與 |cFF00FF25艾莉·遠心|r 對話。
 Accept Coming of Age	接受任務 成年
-Talk to Rorian the Dayseeker.	與 |cFF00FF25逐日者羅裡安|r 對話。
+Talk to Rorian the Dayseeker.	與 |cFF00FF25逐日者羅里安|r 對話。
 Turn in Coming of Age	交任務 成年
 Accept Harmony in Balance	接受任務 平衡中的和諧
 Talk to Elatrell Featherlight.	與 |cFF00FF25埃拉特雷爾·輕羽|r 對話。
@@ -21653,7 +21653,7 @@ Turn in The Way of the Hunter	交任務 獵人之道
 Talk to Destin Thriceforged.	與 |cFF00FF25德斯汀·三鑄|r 對話。
 Buy and equip a [Shortsword]	購買並裝備 [農夫之劍]
 Buy and equip a [Bastard Sword]	購買並裝備 [損壞的雙刃刀]
-Talk to Ventaari Brightwish.	與 |cFF00FF25文塔裡·明願|r 對話。
+Talk to Ventaari Brightwish.	與 |cFF00FF25文塔里·明願|r 對話。
 Accept The Gift of Skysight	接受任務 天穹視界的天賦
 Talk to Uualia Suncrest	與 |cFF00FF25烏阿莉亞·日冠|r 對話
 Talk to Dalia the Collector.	與 |cFF00FF25收藏家達莉亞|r 對話。
@@ -21668,7 +21668,7 @@ Kill Al'Aketh Converts and Roiling Winds.	擊殺 |cFFFF5722奧拉凱斯信徒|r 
 Use [Skysight] near the Elemental Convergence to gain [Charged].	在 |cFFDB2EEF元素交匯|r 附近使用 [天穹視界] 以獲得 [充能]。
 /use spell:1259686	天穹視界
 Turn in Agitators	交任務 煽動者
-Accept Return to Rorian	接受任務 向羅裡安覆命
+Accept Return to Rorian	接受任務 向羅里安覆命
 Hearth to Thendal Village	爐石回到申達爾村
 Kill Cirrusfly Queen.	擊殺 |cFFFF5722捲雲蠅後|r。
 Use the [Earth Sapta].	使用 [大地靈契]。
@@ -21687,8 +21687,8 @@ Use [Wild Harvest] while walking towards the questgiver.	|cFFFCDC00在前去找�
 Use [Pelt Collecting for Beginners] while walking towards the questgiver.	|cFFFCDC00在前去找任務NPC的途中使用|r [獸皮收集入門]。
 Talk to Tai'ree Farsight	與 |cFF00FF25泰麗·遠見|r 對話
 Train [Aspect of the Monkey]	學習 [靈猴守護]
-Turn in Return to Rorian	交任務 向羅裡安覆命
-Talk to Coriella Calmbreeze.	與 |cFF00FF25科裡埃拉·平風|r 對話。
+Turn in Return to Rorian	交任務 向羅里安覆命
+Talk to Coriella Calmbreeze.	與 |cFF00FF25科里埃拉·平風|r 對話。
 Talk to Illaya Amberwind.	與 |cFF00FF25伊拉婭·琥珀風|r 對話。
 Talk to Aarnor Galestrike	與 |cFF00FF25阿諾爾·風暴打擊|r 對話
 Talk to Corsan Earthrazer	與 |cFF00FF25科爾桑·裂地者|r 對話
@@ -21713,7 +21713,7 @@ Accept Aetheen of the Gales -- Unlocks at 4	接受任務 烈風之埃瑟恩 -- U
 Talk to Aetheen of the Gales.	與 |cFF00FF25烈風之埃瑟恩|r 對話。
 Turn in Aetheen of the Gales	交任務 烈風之埃瑟恩
 Accept Foul Matriarch	接受任務 邪惡的族母
-Talk to Ventaari Brightwish	與 |cFF00FF25文塔裡·明願|r 對話
+Talk to Ventaari Brightwish	與 |cFF00FF25文塔里·明願|r 對話
 Turn in The Gift of Skysight	交任務 天穹視界的天賦
 Talk to Valreaa Valewind.	與 |cFF00FF25瓦爾瑞婭·穀風|r 對話。
 Accept Aggressive Encroachment	接受任務 步步緊逼
@@ -21770,7 +21770,7 @@ Buy enough [Ice Cold Milk] to have at least 5.	|cFF0E8312購買足夠的|r [冰�
 Talk to Teeri Wellwind.	與 |cFF00FF25泰麗·泉風|r 對話。
 Accept Pilfered Windstones	接受任務 被偷走的風之石
 Accept Hippogryph Harassment	接受任務 角鷹獸的襲擾
-Talk to Indari Sunseam.	與 |cFF00FF25因達裡·日縫|r 對話。
+Talk to Indari Sunseam.	與 |cFF00FF25因達里·日縫|r 對話。
 Accept The Problem With Prideclaws	接受任務 傲爪的麻煩
 Talk to Taleen Shimmerthread.	與 |cFF00FF25塔琳·閃線|r 對話。
 Accept A Little Beauty	接受任務 一點小小的美麗
@@ -21845,7 +21845,7 @@ Talk to Aedi Thriceforged	與 |cFF00FF25艾迪·三鑄|r 對話
 Turn in Camping 101: Blacksmithing	交任務 露營基礎：鍛造
 Talk to Messana Crestwind	與 |cFF00FF25梅薩娜·冠風|r 對話
 Turn in Camping 101: Mining	交任務 露營基礎：採礦
-Talk to Indari Sunseam	與 |cFF00FF25因達裡·日縫|r 對話
+Talk to Indari Sunseam	與 |cFF00FF25因達里·日縫|r 對話
 Turn in The Problem With Prideclaws	交任務 傲爪的麻煩
 Turn in Camping 101: Leatherworking	交任務 露營基礎：制皮
 Turn in Hippogryph Harassment	交任務 角鷹獸的襲擾
@@ -21944,7 +21944,7 @@ Jump off the tree and use [Walk on Air] to fly towards the questgiver.	從樹上
 Kill Skyhoppers.	擊殺 |cFFFF5722天空跳躍者|r。
 Talk to Elaadrin Evengale.	與 |cFF00FF25伊拉德林·晚風|r 對話。
 Turn in The Supreme Magister	交任務 至高法師
-Talk to Dondallion Whisperwind.	與 |cFF00FF25唐達裡安·語風|r 對話。
+Talk to Dondallion Whisperwind.	與 |cFF00FF25唐達里安·語風|r 對話。
 Accept The Missing Scholar	接受任務 失蹤的學者
 Talk to Iaadaria Bitterwind.	與 |cFF00FF25伊阿達瑞亞·苦風|r 對話。
 Accept Unwelcome Visitors	接受任務 不速之客
@@ -21963,7 +21963,7 @@ Talk to Ayessa Dawnsinger.	與 |cFF00FF25阿耶莎·晨歌|r 對話。
 Turn in The Grand Skyseer	交任務 大星靈
 Accept A Grand Adventure	接受任務 大冒險
 Accept The Broken Construct 1	接受任務 損壞的構造體 1
-Talk to Riaani Nightwind.	與 |cFF00FF25裡阿尼·夜風|r 對話。
+Talk to Riaani Nightwind.	與 |cFF00FF25里阿尼·夜風|r 對話。
 Turn in The Broken Construct 1	交任務 損壞的構造體 1
 Accept The Broken Construct 2	接受任務 損壞的構造體 2
 Click on the Construct Parts inside the cave on the bottom floor.	點擊 |cFFDB2EEF位於洞穴底層的|r |cFFFCDC00構造體零件|r。
@@ -22222,7 +22222,7 @@ Turn in Remember That I Love You	交任務 記住我愛你
 Accept Remember That I Love You	接受任務 記住我愛你
 Open the Strange Lockbox. Loot it for the Half Pendant of Aquatic Endurance	打開 |cFFDB2EEF奇怪的保險箱|r。拾取 |cFF00BCD4水獸耐力墜飾|r
 If possible, have party members share the following quest	|cFFFCDC00如果可能，讓隊友共享以下任務|r
-If needed, ask someone in Undercity for a share	|cFFFCDC00如果需要，在雷霆崖裡找人分享任務|r
+If needed, ask someone in Undercity for a share	|cFFFCDC00如果需要，在雷霆崖里找人分享任務|r
 Click the Weapon Rack for the [Trainee's Crossbow]	點擊 |cFFDB2EEF武器架|r 拿取 [徒弟的弩]
 Equip the [Trainee's Crossbow]	裝備 [徒弟的弩]
 Click the Weapon Rack for the [Trainee's Spellblade] and [Trainee's Hand Fan]	點擊 |cFFDB2EEF武器架|r 拿取 [徒弟的法刃] 和 [徒弟的扇子]
@@ -22932,7 +22932,7 @@ Accept Look to an Old Friend	接受任務老朋友
 Talk to Elling Trias up stairs	在樓上與 |cFF00FF25埃林·提亞斯|r 對話
 Turn in Look to an Old Friend	交任務老朋友
 Accept Infiltrating the Castle	接受任務潛入城堡
-Talk to Tyrion	與 |cFF00FF25泰裡恩|r 對話
+Talk to Tyrion	與 |cFF00FF25泰里恩|r 對話
 Turn in Infiltrating the Castle	交任務潛入城堡
 Accept Items of Some Consequence	接受任務必備物品
 If you found [An Old History Book] you may turn it in	|cFFFCDC00如果你找到了 [|cFF00BCD4一本破舊的歷史書|r] 可以將其交付|r
@@ -23108,7 +23108,7 @@ Get the Arathi Highlands Flight Path	獲取阿拉希高地的飛行路徑
 Talk to Brewmeister Bilger in the basement	在地下室與 |cFF00FF25布魯米·比格爾|r 對話
 If you fail this timed quest, abandon it and skip this step	|cFFFCDC00如果你未能在限定時間內完成此任務，請放棄任務並跳過這一步|r
 Turn in MacKreel's Moonshine	交任務馬克里爾的月光酒
-Talk to Lieutenant Farren Orinelle	與 |cFF00FF25法爾林·奧裡涅爾中尉|r 對話
+Talk to Lieutenant Farren Orinelle	與 |cFF00FF25法爾林·奧里涅爾中尉|r 對話
 Accept Down the Coast	接受任務清理海岸
 Talk to Loremaster Dibbs	與 |cFF00FF25博學者迪布斯|r 對話
 Turn in Southshore	交任務南海鎮
@@ -23381,7 +23381,7 @@ Turn in Unfinished Business	交任務 未完的任務
 Kill Huntsman Radley	擊殺 |cFFFF5722獵人萊德雷|r
 Kill Cavalier Durgen	擊殺 |cFFFF5722騎士杜爾根|r
 Open the Holy Coffer at the top of the tower. Loot it for the Mark of the Lightbringer	打開塔頂的 |cFFDB2EEF神聖箱子|r 拾取 |cFF00BCD4光明使者的印記|r
-He may be patrolling up and down the tower	|cFFFCDC00他可能在塔裡樓上樓下來回巡邏|r
+He may be patrolling up and down the tower	|cFFFCDC00他可能在塔里樓上樓下來回巡邏|r
 Ascend the Hearthglen Tower	登上壁爐谷哨塔
 You may either run straight to the top and jump down or clear your way up	|cFFFCDC00你要麼選擇直接衝到塔頂然後跳下去要麼一路清怪清上去|r
 Avoid High Protector Lorik who is a strong Elite that roams Hearthglen	|cFFFCDC00躲避 |cFFFF5722保衛者洛瑞克|r 他是一個在壁爐谷巡邏的強大精英怪|r
@@ -23406,7 +23406,7 @@ Kill Zaeldarr the Outcast. Loot him for his Head	擊殺 |cFFFF5722流亡者塞�
 Talk to Pamela Redpath	與 |cFF00FF25帕米拉·雷德帕斯|r 對話
 Turn in Little Pamela	交任務 小帕米拉
 Accept Pamela's Doll	接受任務 帕米拉的洋娃娃
-Loot [Pamela's Doll's Head], [Pamela's Doll's Left Side] and [Pamela's Doll's Right Side] throughout the buildings	拾取 [|cFF00BCD4帕米拉的洋娃娃的腦袋|r], [|cFF00BCD4帕米拉的洋娃娃的左身|r] 和 [|cFF00BCD4帕米拉的洋娃娃的右身|r] 遍佈在建築物裡
+Loot [Pamela's Doll's Head], [Pamela's Doll's Left Side] and [Pamela's Doll's Right Side] throughout the buildings	拾取 [|cFF00BCD4帕米拉的洋娃娃的腦袋|r], [|cFF00BCD4帕米拉的洋娃娃的左身|r] 和 [|cFF00BCD4帕米拉的洋娃娃的右身|r] 遍佈在建築物里
 They all spawn randomly in any of the 3 buildings in Darrowshire	|cFFFCDC00它們會在達隆郡的任何3個建築物裡面刷新|r
 Use [Pamela's Doll's Head], [Pamela's Doll's Left Side] or [Pamela's Doll's Right Side] to combine them into Pamela's Doll	|cFFFCDC00使用|r [|cFF00BCD4帕米拉的洋娃娃的腦袋|r]|cFFFCDC00，|r [|cFF00BCD4帕米拉的洋娃娃的左身|r] |cFFFCDC00或者|r [|cFF00BCD4帕米拉的洋娃娃的右身|r] |cFFFCDC00把它們組成|r |cFF00BCD4帕米拉的洋娃娃|r
 Turn in Pamela's Doll	交任務 帕米拉的洋娃娃
@@ -24079,9 +24079,9 @@ Complete the Arcatraz. Ensure Millhouse Manastorm stays alive after defeating th
 Turn in Trial of the Naaru: Mercy	交任務 納魯的試煉：仁慈
 Turn in Trial of the Naaru: Strength	交任務 納魯的試煉：力量
 Turn in Trial of the Naaru: Tenacity	交任務 納魯的試煉：堅韌
-Accept Trial of the Naaru: Magtheridon	接受任務 納魯的試煉：瑪瑟裡頓
-Kill Magtheridon	擊殺 |cFFFF5722瑪瑟裡頓|r
-Turn in Trial of the Naaru: Magtheridon	交任務 納魯的試煉：瑪瑟裡頓
+Accept Trial of the Naaru: Magtheridon	接受任務 納魯的試煉：瑪瑟里頓
+Kill Magtheridon	擊殺 |cFFFF5722瑪瑟里頓|r
+Turn in Trial of the Naaru: Magtheridon	交任務 納魯的試煉：瑪瑟里頓
 Talk to Soridormi	與 |cFF00FF25索莉多米|r 對話
 Soridormi patrols slightly	|cFF00FF25索莉多米|r |cFFFCDC00會小範圍巡邏|r
 Accept The Vials of Eternity	接受任務 永恆水瓶
@@ -24090,10 +24090,10 @@ Kill Kael'thas Sunstrider. Loot him for Kael's Vial Remnant	擊殺 |cFFFF5722凱
 Return to the Caverns of Time	返回時光之穴
 Turn in The Vials of Eternity	交任務 永恆水瓶
 Talk to Anchorite Ceyla	與 |cFF00FF25學者希拉|r 對話
-Accept Tablets of Baa'ri	接受任務 巴爾裡石板
+Accept Tablets of Baa'ri	接受任務 巴爾里石板
 Talk to Arcanist Thelis	與 |cFF00FF25奧術師塞里斯|r 對話
-Loot the Baa'ri Tablet Fragments on the ground	拾取地上的 |cFFDB2EEF巴爾裡石板碎塊|r
-Turn in Tablets of Baa'ri	交任務 巴爾裡石板
+Loot the Baa'ri Tablet Fragments on the ground	拾取地上的 |cFFDB2EEF巴爾里石板碎塊|r
+Turn in Tablets of Baa'ri	交任務 巴爾里石板
 Accept Oronu the Elder	接受任務 長者奧洛努
 Kill Oronu on the balcony	擊殺陽臺上的 |cFFFF5722奧洛努|r
 Turn in Oronu the Elder	交任務 長者奧洛努
@@ -24149,7 +24149,7 @@ Turn in A Distraction for Akama	交任務 幫助阿卡瑪
 Accept Seek Out the Ashtongue	接受任務 尋找灰舌
 Travel to the Crossroads	前往十字路口
 Deathskip to the Crossroads	死亡跳躍回十字路口
-Check if Lizzarik is in the Crossroads	檢查 |cFF00FF25裡扎雷克斯|r是否在十字路口
+Check if Lizzarik is in the Crossroads	檢查 |cFF00FF25里扎雷克斯|r是否在十字路口
 He sells potions and [Heavy Spiked Mace] which is a limited supply item	|cFFFCDC00他出售藥水|r以及|cFF00FF25 [|r重型尖刺釘錘|cFFFCDC00]，該物品數量有限|r
 Finish killing Zhevras. Loot them for Hooves	殺掉 |cFFFF5722斑馬|r。拾取它們的 |cFF00BCD4蹄|r
 This is important, due to the next 3 quests being quite hard	|cFFFCDC00這一點很重要，因為接下來的 3 個任務都相當困難|r
@@ -24799,7 +24799,7 @@ Use it to create the Good Luck Charm	使用它合成 |cFF00BCD4另一半好運�
 Talk to Janice on the top floor of the building	與 |cFF00FF25詹妮絲|r 在建築的頂樓對話
 Turn in Two Halves Become One	交任務 兩半合一
 Loot Joseph Redpath's Monument for Joseph's Wedding Ring	拾取 |cFFDB2EEF約瑟夫·雷德帕斯的紀念碑|r 獲得 |cFF00BCD4約瑟夫的結婚戒指|r
-Loot Musty Tomes inside the town hall until you loot the Annals of Darrowshire	拾取 |cFFDB2EEF發黴的書籍|r 在市政廳裡直到獲得 |cFF00BCD4達隆郡的歷史|r
+Loot Musty Tomes inside the town hall until you loot the Annals of Darrowshire	拾取 |cFFDB2EEF發黴的書籍|r 在市政廳里直到獲得 |cFF00BCD4達隆郡的歷史|r
 Many books are fake and spawn mobs when opened. The real books have entirely white pages, no gray/dark coloration. You may have to click fake books in order to spawn a real one	|cFFFCDC00很多書都是假的，打開還會刷出怪。真書的書頁是純白的，沒有灰色或深色的陰影。你可能得去開假書，才能把真書刷出來|r
 Click HERE for a visual example	點擊這裡查看圖片示例
 Kill Cauldron Lord Soulwrath. Loot him for his Cauldron Key	擊殺 |cFFFF5722護鍋者索瓦斯|r 拾取它的 |cFF00BCD4瘟疫之鍋鑰匙|r
@@ -24826,14 +24826,14 @@ Talk to Arena	與 |cFF00FF25護士長阿蕾娜|r 對話
 Talk to Kariel	與 |cFF00FF25凱瑞爾|r 對話
 Talk to Sallina	與 |cFF00FF25遊俠薩琳娜|r 對話
 Talk to Jesthenis	與 |cFF00FF25耶泰尼斯·射日者|r 對話
-Talk to Solanian, Ithanas, and Helion	與 |cFF00FF25護井者索蘭尼亞|r, |cFF00FF25奧術師伊塔納斯|r, 和 |cFF00FF25奧術師赫裡恩|r 對話
+Talk to Solanian, Ithanas, and Helion	與 |cFF00FF25護井者索蘭尼亞|r, |cFF00FF25奧術師伊塔納斯|r, 和 |cFF00FF25奧術師赫里恩|r 對話
 Turn in Well Watcher Solanian	交任務 護井者索蘭尼亞
 Cast [Mana Tap] and kill Mana Wyrms and Feral Tenders. Loot them for their Slivers	施放 [法力吸取]擊殺|cFFFF5722法力浮龍|r和|cFFFF5722兇猛的樹人嫩苗|r.拾取以獲得它們的|cFF00BCD4奧術薄片|r
 Kill Springpaw Lynxes and Springpaw Cubs. Loot them for their Collars	擊殺 |cFFFF5722魔泉山貓|r 和 |cFFFF5722魔泉山貓幼崽|r。拾取他們的 |cFF00BCD4項圈|r
 Cast [Mana Tap] and kill Arcane Wraiths and Tainted Arcane Wraiths. Loot Arcane Wraiths for their Essences and both for their Slivers	釋放[法力吸取] 擊殺 |cFFFF5722奧術怨靈|r 和 |cFFFF5722被汙染的奧術怨靈|r. 拾取|cFFFF5722奧術怨靈|r以獲得|cFF00BCD4精華|r 和它們的|cFF00BCD4碎片|r
 Kill a Tainted Arcane Wraith. Loot it for its Essence and [Tainted Arcane Sliver].	擊殺一隻 |cFFFF5722被汙染的奧術怨靈|r，拾取它掉落的 |cFF00BCD4精華|r 和 [|cFF00BCD4被汙染的奧術薄片|r]。
 Grind to 200+/1400xp	刷怪達到200+/1400經驗
-Travel to Helion and Ithanas	前往|cFF00FF25赫裡恩|r 和 |cFF00FF25伊塔納斯|r
+Travel to Helion and Ithanas	前往|cFF00FF25赫里恩|r 和 |cFF00FF25伊塔納斯|r
 Turn in Windows to the Source	交任務 力量之源
 Talk to Yasmine	與 |cFF00FF25亞斯米|r 對話
 Cast [Mana Tap] on mana type creatures	|cFFFCDC00施放|r [法力吸取] |cFFFCDC00對法力型生物|r
@@ -24844,7 +24844,7 @@ Talk to Ithanas	與 |cFF00FF25奧術師伊塔納斯|r 對話
 Kill Arcane Wraiths and Tainted Arcane Wraiths whilst heading up the Academy	在前往學院的路上，擊殺 |cFFFF5722奧術怨靈|r 和 |cFFFF5722被汙染的奧術怨靈|r
 Hearth to Sunstrider Isle	爐石返回逐日島
 Cast [Mana Tap] on Mana Wyrms	|cFFFCDC00施放|r[法力吸取] |cFFFCDC00對|r |cFFFF5722法力浮龍|r
-Talk to Helion	與 |cFF00FF25奧術師赫裡恩|r 對話
+Talk to Helion	與 |cFF00FF25奧術師赫里恩|r 對話
 Grind to 1800+/2800xp	刷怪達到1800+/2800經驗
 Talk to Ponaris upstairs	與 |cFF00FF25珀納瑞斯|r 對話
 Cleansing the Scar	清理死亡之痕
@@ -25554,7 +25554,7 @@ Travel toward Kel	前去找 |cFF00FF25Kel|r
 Cast [Lesser Heal Rank 2] on Kel	|cFFFCDC00施放|r [Lesser Heal Rank 2]|cFFFCDC00on|r|cFF00FF25Kel|r
 Cast [Power Word: Fortitude] on Kel	|cFFFCDC00施放|r [Power Word: Fortitude]|cFFFCDC00on|r|cFF00FF25Kel|r
 Heal and then Fortify Kel	Heal 和 then Fortify |cFF00FF25Kel|r
-Be very careful! It is easy too overpull in this mine and escape is difficult	|cFFFCDC00務必小心！這個礦洞裡很容易引到過多敵人，而且脫身非常困難|r
+Be very careful! It is easy too overpull in this mine and escape is difficult	|cFFFCDC00務必小心！這個礦洞里很容易引到過多敵人，而且脫身非常困難|r
 He patrols clockwise around northern Mulgore	|cFFFCDC00他會沿順時針方向在莫高雷北部巡邏|r
 Die at the start of the cave and respawn at the Spirit Healer, or run back Valley of Trials	在洞穴入口處死亡，然後在 |cFF00FF25靈魂醫者|r 復活，或者沿試煉谷跑回去
 Cast [Find Minerals] and mine any Copper Vein you find for [Rough Stones]. Make [Sharpening Stones] from them	|cFFFCDC00施放|r [尋找礦物]|cFFFCDC00，並開採你發現的任何|r 銅礦脈|cFF00BCD4以獲取|r |cFFFCDC00[劣質的石頭]|r。用它們製作|cFFFCDC00 [磨刀石]|r
@@ -25597,7 +25597,6 @@ ns.NAMEFIX = [==[
 先知塔卡爾	『先知』塔卡爾
 法芬德爾	法芬德爾·道衛
 克拉維爾·濃須	克拉維爾·濃鬚
-法爾林·奧裡涅爾中尉	法爾林·奧里涅爾中尉
 忽爾蘭	胡嵐
 博學者迪布斯	博學大師迪布斯
 被遺忘者信使	被遺忘者信差
@@ -25605,7 +25604,6 @@ ns.NAMEFIX = [==[
 麥格尼·銅須國王	麥格尼·銅鬚國王
 艾登中尉	亞汀中尉
 加恩·馬瑟斯	加爾恩·邁瑟斯
-大財主裡維加茲	大財主里維加茲
 多倫上尉	多倫中尉
 埃爾加丁爵士	艾爾加丁爵士
 列兵索爾森	士兵托爾森
@@ -25627,7 +25625,6 @@ ns.NAMEFIX = [==[
 守財奴格雷爾伯格	『守財奴』格雷爾伯格
 斯迪加特船長	鋼膽船長
 流放者馬特克	『流放者』馬特克
-裡格弗茲	里格弗茲
 迷失者塞爾杜林	『迷失者』塞爾杜林
 索格倫	索葛蘭
 杜里奧斯·裂石	杜里奧斯·脆石
@@ -25669,7 +25666,6 @@ ns.NAMEFIX = [==[
 冬泉信使	冬泉信差
 維恩德·夜風	威恩德·夜風
 加隆·塑石者	加隆·石矛
-巫醫瑪艾裡	巫醫瑪艾里
 傑希卡·雷德帕斯	潔西卡·雷德帕斯
 格雷戈·格雷斯通	格里高·格雷斯通
 科雷克·望天	科雷克·天衛
@@ -25776,7 +25772,7 @@ ns.NAMEFIX = [==[
 托馬斯·雷維爾	托瑪斯·利夫威爾
 詹姆斯·迪肯	詹姆士·戴肯
 徵募官布萊瑟	招募軍官布里斯
-羅裡克·瑪克雷爾	羅利克·麥克里爾
+羅里克·瑪克雷爾	羅利克·麥克里爾
 阿洛斯將軍	阿爾洛斯將軍
 哈默希爾中士	錘丘中士
 醫師哈索恩	醫護兵赫索恩
@@ -25963,13 +25959,13 @@ ns.NAMEFIX = [==[
 基利瓦	齊里厄雅
 奧卡諾婭	歐巧諾亞
 無助的暮冬城平民	無助的溫特加德村民
-幻象師瑟裡格	『遠識』齊利格
+幻象師瑟里格	『遠識』齊利格
 攻城技師夸特弗拉什	攻城工程師刻閃
 李奧瑞克·馮·澤爾迪格公爵	大領主李奧瑞克·馮·澤爾迪格
 伊露希亞·盧恩	伊魯希雅·盧恩
 破壞專家斯林奇	『爆破地精』史霖金
 騎兵杜爾庫	騎兵德肯
-指揮官埃裡戈爾·黎明使者	指揮官艾利格·黎明使者
+指揮官埃里戈爾·黎明使者	指揮官艾利格·黎明使者
 審訊員哈爾拉德	審判官哈拉德
 暮冬獅鷲	溫特加德獅鷲獸
 奧古斯特公爵	奧古斯特·敵錘公爵
@@ -26005,7 +26001,7 @@ ns.NAMEFIX = [==[
 復活的冰霜巨龍	再活化冰霜巨龍
 諾茲拉斯補給員	鏽鼻供應行者
 納爾弗	納孚
-希弗裡克斯	希伏利克司
+希弗里克斯	希伏利克司
 冷風女王	冷風之女
 受傷的晶化冰雪巨人	破碎的結晶冰巨人
 堅不可摧的科查爾	『無敵』寇恰
@@ -26027,7 +26023,7 @@ ns.NAMEFIX = [==[
 圖格瓦爾	吐烏格瓦
 復仇的惡鬼	復仇魂屍
 復活的暮冬城礦工	復活的溫特加德礦工
-通靈領主阿瑪裡恩	死靈領主艾瑪利恩
+通靈領主阿瑪里恩	死靈領主艾瑪利恩
 克留格·碎誓者	克羅格·毀誓者
 天災戰車	瘟疫散佈者
 通靈領主薩維奧斯	死靈領主薩維斯
@@ -26158,7 +26154,7 @@ ns.NAMEFIX = [==[
 掠龍縛焰者	掠龍縛火者
 風險投資公司遊蕩者	風險投資公司離群者
 佐娜船長	柔納船長
-託瓦德·埃裡克森領主	特沃德·艾利克森族長
+託瓦德·埃里克森領主	特沃德·艾利克森族長
 達卡萊薩滿祭司	德拉克瑞薩滿
 達卡萊戰士	德拉克瑞戰士
 督軍希姆波	督軍辛波
@@ -26189,7 +26185,7 @@ ns.NAMEFIX = [==[
 塞拉斯	榭拉斯
 瓦拉姆	凡爾廉
 鐵符文織魔者	鐵符文編織者
-工頭洛克裡	監督者羅克利
+工頭洛克里	監督者羅克利
 工頭庫爾甘	監督者寇爾甘
 工頭多瓦爾	監督者德沃
 工頭布隆諾	監督者布魯農
@@ -26248,7 +26244,7 @@ ns.NAMEFIX = [==[
 護理員伊克尼克	照顧者伊卡尼卡
 格雷茲克斯·斯賓德斯納普	格瑞希克斯·斷紡
 侍從洛伊	船艙服務員阿路
-帥哥泰裡	帥哥泰瑞
+帥哥泰里	帥哥泰瑞
 斯卡特·弗洛斯普	史加斗·霜首
 塔魯克	塔廬克
 歐爾嘉，無賴港的婦人	『無賴角村婦』歐嘉
@@ -26358,7 +26354,7 @@ ns.NAMEFIX = [==[
 林·多克塔	倫·杜克坦
 軍官範恩·羅希姆	軍官凡·羅森
 埃丹·莫蘭	伊登·莫朗
-北伐軍指揮官恩塔裡	十字軍指揮官恩塔利
+北伐軍指揮官恩塔里	十字軍指揮官恩塔利
 古斯塔夫神父	賈斯塔夫神父
 北伐軍領主達爾弗斯	十字軍領主達佛斯
 本諾比奧斯	潘農布理斯
@@ -26452,7 +26448,7 @@ ns.NAMEFIX = [==[
 基加拉格	齊爾加瑞克
 海德比武會戰熊	海茲競技戰熊
 海德比武會龍騎士	海茲競技飛龍騎兵
-瓦基裡安候選者	華爾基倫野心家
+瓦基里安候選者	華爾基倫野心家
 初生的瓦格里	初生的華爾琪
 風暴語者伊爾達	『颶語者』優爾達
 追蹤者圖林	追蹤者速林
@@ -26595,7 +26591,7 @@ ns.NAMEFIX = [==[
 伯魯斯·折鐵	伯魯斯·折鐵者
 高爾特上尉	苟爾特隊長
 索艾·鷹怒	梭爾·鷹怒
-拆解者基裡克斯	『排除者』齊力克斯
+拆解者基里克斯	『排除者』齊力克斯
 辛塔爾·瑪菲奧斯博士	辛塔爾·瑪雷菲爾斯醫生
 冰霧祖母	主母冰霧
 影怒者西諾克	『暗影怒者』席諾克
@@ -26782,7 +26778,7 @@ ns.NAMEFIX = [==[
 倫諾克	魯諾克
 李奧霍夫	立勒賀夫
 銀色火炮	銀白火砲
-大領主達裡安·莫格萊尼	大領主達瑞安·莫格萊尼
+大領主達里安·莫格萊尼	大領主達瑞安·莫格萊尼
 伊瓦留斯元帥	伊瓦利亞斯元帥
 高級指揮官加斯汀·巴雷特	提督賈斯汀·巴特勒(IAB)
 騎士隊長德洛斯徹	騎士長德羅許
@@ -26790,7 +26786,7 @@ ns.NAMEFIX = [==[
 首席技師波爾維克	首席工程師栓鉗
 督軍霍爾克·粗眉	督軍賀克·濃眉
 掠天者考爾姆·黑痕	空奪者寇姆·黑疤
-戰爭使者達沃斯·裡赫	戰爭使者戴沃斯·里歐特
+戰爭使者達沃斯·里赫	戰爭使者戴沃斯·里歐特
 首席技師考伯克拉	首席工程師銅爪
 北伐軍戰士佈雷登布萊德	十字軍布理登布萊特
 卡雷斯·炎槍	卡瑞斯·日槍
@@ -27058,7 +27054,7 @@ ns.NAMEFIX = [==[
 北伐軍領主蘭迪加	十字軍領主蘭迪加
 被俘虜的怒爪狼獾人	被俘虜的怒爪
 北伐軍戰士馬克拉爾	十字軍麥克凱拉
-工程師裡德	工程師瑞德
+工程師里德	工程師瑞德
 北伐軍戰士達加斯	十字軍達加希
 蓋米爾	基默
 戈爾克	介爾克
@@ -27150,7 +27146,7 @@ ns.NAMEFIX = [==[
 辛格恩公爵	辛桀公爵
 泥土之王伊拉修斯	塵泥之王，伊拉修斯
 水之領主加格拉爾	『水領主』賈苟洛
-奧裡努克·碎牙	歐令諾寇·碎牙者
+奧里努克·碎牙	歐令諾寇·碎牙者
 血怒者科爾拉克	『血怒者』科爾拉克
 屠夫烏拉多弗	『屠夫』伏雷多弗
 迷失的達卡萊靈魂	迷失的德拉克瑞靈魂
@@ -27365,7 +27361,7 @@ ns.NAMEFIX = [==[
 布隆薇·硬錘	布朗尼恩·頑錘
 達蘭妮爾	達藍艾歐
 卡利圖騰	卡里瑞圖騰
-裡普·派茲拉姆	瑞普·帕達斯藍姆
+里普·派茲拉姆	瑞普·帕達斯藍姆
 守備官烏里恩	復仇者瓦黎恩
 拉沙克·鐵牆	洛薩克·鐵面
 測量者尼克維克	地鐵地精尼克偉恩寇
@@ -27384,7 +27380,7 @@ ns.NAMEFIX = [==[
 旅店老闆埃蕾爾婭	旅店老闆艾勒雅
 邪能腐蝕者	惡魔墮落者
 歐瑪利·薩普納波	歐瑪利·贊普奈
-荒野之王安塔裡恩	野蠻領主安德烈利安
+荒野之王安塔里恩	野蠻領主安德烈利安
 工頭努埃爾	監督者奴阿爾
 薩米亞·因克林	沙彌亞·暗示者
 薩博邁恩男爵	沙伯邁恩男爵
@@ -27451,11 +27447,11 @@ ns.NAMEFIX = [==[
 歐瑞恩·月焰	阿魯尼·月火
 伊格努比	祖班·艾貞努比
 虛空獵手納烏希思	虛空巡者那魯利斯
-塞菲裡恩	塞菲爾恩
+塞菲里恩	塞菲爾恩
 格倫尼克	葛利尼克
 研究員納烏德	研究員納巫德
-星界商人瑪裡德	風之貿易者瑪利德
-馴獸者維裡迪斯	血肉處理者維迪厄斯
+星界商人瑪里德	風之貿易者瑪利德
+馴獸者維里迪斯	血肉處理者維迪厄斯
 達比雷教授	戴比瑞教授
 指揮官阿米爾	指揮官阿密爾
 代理人阿拉克塞	密探阿雷克斯
@@ -27930,7 +27926,7 @@ ns.NAMEFIX = [==[
 格爾坎·血拳	葛坎·血拳
 旅店老闆考伊斯·斯托克頓	旅店老闆克羅斯·史塔克
 古爾基爾	克爾希歐
-裡維伊	瑞伏基
+里維伊	瑞伏基
 瑪加沙	瑪卡莎
 斥候尤爾巴	斥候傑巴
 先知亞尼迪	先知賈尼迪
@@ -28082,15 +28078,13 @@ ns.NAMEFIX = [==[
 哨兵阿瑞尼亞·碎雲	哨兵阿瑞尼亞·裂雲
 達扎拉	達札拉
 尼莎·影歌	奈莎·影歌
-維裡副隊長	維里中士
+維里副隊長	維里中士
 萊尼·拜舍爾	萊恩·拜舍爾
 狗頭人歹徒	狗頭人惡黨
 凱爾登·佈雷門	凱爾登·布雷門
-喬裡克·克里丹	喬里克·克里丹
 加瑞克·帕德弗特	加瑞克·護足
 扎爾迪瑪·維夫希爾特	札爾迪瑪·維夫希爾特
 米歇爾·貝利	蜜雪兒·貝利
-裡瑞亞·杜拉克	里瑞亞·杜拉克
 威爾海姆修士	維爾海姆修士
 衛兵羅伯茲	守衛羅伯茲
 托米·喬·斯通菲爾德	湯米·喬·斯通菲爾德
@@ -28112,7 +28106,6 @@ ns.NAMEFIX = [==[
 駕駛員貝隆·風箱	駕駛員貝隆費茲
 拉茲·滑鏈	拉索·滑鏈
 哨兵加里安	斥候加里安
-穆裡頓·熱爐	穆里頓·熱爐
 貝莉亞·雷巖	貝莉亞·雷岩
 溫尼斯·布萊葛	葛溫妮絲·布萊雷剛德
 萊爾德	賴爾德
@@ -28164,7 +28157,6 @@ ns.NAMEFIX = [==[
 赤脊山蠻兵	赤脊山蠻卒
 醜陋的迪菲亞懶漢	醜陋的迪菲亞閒工
 暗灘祭司	暗灘教徒
-拜裡弗·科納徹爾	拜里弗·科納徹爾
 祖雷薩	祖雷薩·遠凝
 大地之魂	小型大地之靈體
 科卡尼斯	督軍科卡尼斯
@@ -28188,7 +28180,6 @@ ns.NAMEFIX = [==[
 亡靈衛兵迪林格爾	亡靈守衛迪林格爾
 亡靈衛兵伯吉斯	亡靈守衛伯吉斯
 格莉絲·戴瑪	格雷森·戴德瑪
-馬裡恩·考爾	馬里恩·考爾
 亡靈衛兵林奈	亡靈守衛林奈
 達拉爾·道恩維沃爾	達拉爾·織曦者
 亡靈衛兵博迪瑞格	亡靈守衛博迪瑞格
@@ -28203,9 +28194,9 @@ ns.NAMEFIX = [==[
 衛兵維薩羅·風羽	勇者風羽
 穆爾·雷角	莫爾·雷角
 哈雷尼·平原行者	海若妮·大地行者
-裡扎雷克斯	里札雷克斯
+里扎雷克斯	里札雷克斯
 巴隆·朗紹爾	朗紹爾男爵
-曼科裡克	曼寇里克
+曼科里克	曼寇里克
 赫茲魯爾·血印	赫茲盧爾·血印
 希爾恩·火結	希爾恩·火衛
 馬格蘭	縛地者馬格蘭
@@ -28220,7 +28211,7 @@ ns.NAMEFIX = [==[
 天災指揮官薩拉諾爾	天譴指揮官薩拉諾
 騎手薩拉納爾	『騎士』撒拉納
 戰鬥召喚者奧爾倫	『戰鬥召喚者』歐魯
-遮天者奧裡索斯	『晦天者』歐里索斯
+遮天者奧里索斯	『晦天者』歐里索斯
 收割者戈提克	『收割者』高希
 索瓦爾勳爵	索瓦爾領主
 藥劑師諾斯	『瘟疫使者』諾斯
@@ -28298,7 +28289,7 @@ ns.NAMEFIX = [==[
 殘忍的瑪提斯	殘忍的馬帝斯
 斥候約莉	斥候喬爾力
 斥候洛伊	斥候羅莉
-防禦者索裡	防衛者索爾利
+防禦者索里	防衛者索爾利
 防禦者艾德利雷	防衛者艾崔利爾
 守備官考爾琳	復仇者科林
 研究員考內留斯	研究員卡尼勒斯
@@ -28342,7 +28333,7 @@ ns.NAMEFIX = [==[
 耶泰尼斯·射日者	傑斯賽尼斯·擊日者
 護井者索蘭尼亞	看井者索蘭尼亞
 奧術師伊塔納斯	秘法師艾薩納斯
-奧術師赫裡恩	秘法師海利恩
+奧術師赫里恩	秘法師海利恩
 亞斯米·泰利拉雷	亞絲敏·泰莉賴瑞安
 蘭薩恩·派雷隆	蘭深·佩瑞隆
 信使奧拉莉恩	先驅者艾拉瑞恩
@@ -28569,7 +28560,6 @@ ns.NAMEFIX = [==[
 希爾斯布萊德僱農	希爾斯布萊德雇農
 斯坦雷	斯坦利
 希爾斯布萊德步兵	希爾斯布萊德步卒
-工頭希裡克斯	工頭希里克斯
 變異風險投資公司工人	變異風險投資公司閒工
 風險投資公司看守	風險投資公司看守者
 歡笑的姐妹	歡笑之女
@@ -28595,7 +28585,6 @@ ns.NAMEFIX = [==[
 林精踐踏者	樹精踐踏者
 林精泥濘獸	樹精泥濘獸
 薩絲拉	薩絲拉女士
-旅店老闆奧裡森	旅店老闆奧里森
 佈雷文·寒鋼	布雷文·寒鋼
 麻瘋侏儒	麻瘋地精
 石顎擊顱者	石齶擊顱者
@@ -28674,7 +28663,6 @@ ns.NAMEFIX = [==[
 沼澤爬行者	沼地蠕行者
 黑鐵爆破手	黑鐵爆破兵
 飛行員比羅·長鬚	駕駛員比羅·長鬚
-泰裡恩	泰里恩
 女伯爵卡特拉娜·普瑞斯托	卡特拉娜·普瑞斯托女士
 葛瑞格·萊斯科瓦公爵	格里高·萊斯科瓦領主
 沉默之刃馬爾松	『沉默之刃』馬爾松
@@ -28697,7 +28685,6 @@ ns.NAMEFIX = [==[
 枯木巨魔	枯木食人妖
 本迪加斯上尉	潘迪加斯上尉
 智者烏泰克	『智者』烏泰克
-掘金者裡克	掘金者里克
 瑪格拉姆狂怒者	瑪格拉姆風暴者
 瑪格拉姆爭鬥者	瑪格拉姆爭吵者
 科卡爾隊長	科卡爾戰鬥統帥
@@ -28831,7 +28818,6 @@ ns.NAMEFIX = [==[
 卡德·暴怒圖騰	卡德·狂暴圖騰
 德爾貢·暴怒圖騰	德爾貢·狂暴圖騰
 伊圖·暴怒圖騰	伊圖·狂暴圖騰
-雷裡·格里斯高布	雷里·格里斯高布
 鋼鬃地卜師	剃鬃地卜師
 鋼鬃防禦者	剃鬃防衛者
 快步斑馬	快步角斑馬
@@ -28859,8 +28845,6 @@ ns.NAMEFIX = [==[
 克里斯托弗·沃克	克里斯多夫·沃克
 凱利斯蒂亞	凱利斯蒂亞·仇恨使者
 阿比蓋恩·薩葉爾	阿比蓋爾·薩葉爾
-奧裡登·匹瑞諾德領主	奧里登·匹瑞諾德領主
-加茲裡克	加茲里克
 旅店老闆蘇貝克	旅店老闆蘇爾貝克
 佈雷依克	布雷依克
 赫格拉姆	迅捷的赫格拉姆
@@ -28944,7 +28928,6 @@ ns.NAMEFIXS = [==[
 雷雲	風暴雷雲
 潘婭	潘雅
 塞穆	瑟瑞姆
-提裡	提里
 亞拉	雅拉
 莫恩	莫歐
 雅克	杰克
@@ -29680,7 +29663,7 @@ to learn	來學習
 Run into the Tent at the Defias Camp	闖入迪菲亞營地裡的帳篷
 You can loot the |cRXP_LOOT_Powers of the Void	你可以在帳篷內安全地拾取 |cRXP_LOOT_虛空靈能
 Click here for video reference	點擊此處查看視頻參考
-Remain inside the Tent so |cRXP_ENEMY_Defias Thugs	待在帳篷裡，這樣|cRXP_ENEMY_迪菲亞暴徒
+Remain inside the Tent so |cRXP_ENEMY_Defias Thugs	待在帳篷里，這樣|cRXP_ENEMY_迪菲亞暴徒
 Equip the	裝備
 You will train	你會學習
 which increases early leveling speeds	從而加快前期升級速度
@@ -30392,7 +30375,7 @@ to disguise yourself	來偽裝自己
 Their locations are marked on the map. It is recommended to do this with at least 5 players	他們的位置標記在地圖上。建議至少與5名玩家一起進行此任務
 Be careful of his	小心他的
 ability (AOE spray in front of him)	技能（它面前的AOE噴吐）
-The fastest way to get here is by doing the 'Lava skip'. This starts from the platform of	最快到達這裡的方法是從岩漿裡游過去。這需要從
+The fastest way to get here is by doing the 'Lava skip'. This starts from the platform of	最快到達這裡的方法是從岩漿里游過去。這需要從
 This is a strong level 55 elite. Do this with a group for safety	這是一個強大的55級精英。為了安全起見，找個隊伍一起做
 He is located in the hallway to the right of the Blackrock Spire instance portal	他位於黑石塔副本傳送門右邊的走廊中
 As you enter Hordemar City at the start of the dungeon, he will be located on a platform to your left	在你剛進入副本的霍德瑪爾城時，他會位於你左側的一個平臺上
@@ -30768,7 +30751,7 @@ Skip this step for now if you can't find him	如果現在找不到他，可以�
 until your skill in First Aid is 80 or higher	直至你的急救技能達到80或更高
 Remember to Equip your Weapon	記得裝備上你的武器
 Race	冠軍
-STAND BEHIND MALORIC	站在瑪洛裡克身後！
+STAND BEHIND MALORIC	站在瑪洛里克身後！
 Remember to Equip your Weapon!	記得裝備你的武器！
 Silver Covenant	銀色盟約
 Sunreavers	奪日者
@@ -30889,7 +30872,7 @@ Go through the |cRXP_PICK_Portal to Acherus	穿過|cRXP_PICK_阿徹魯斯傳送�
 to mount the	以騎乘
 to kill |cRXP_ENEMY_Scarlet Soldiers	擊殺|cRXP_ENEMY_血色士兵
 on a |cRXP_ENEMY_Scarlet Crusader	於一名|cRXP_ENEMY_血色十字軍
-Talk to |cRXP_FRIENDLY_Highlord Darion Mograine	與 |cRXP_FRIENDLY_大領主達裡安·莫格萊尼
+Talk to |cRXP_FRIENDLY_Highlord Darion Mograine	與 |cRXP_FRIENDLY_大領主達里安·莫格萊尼
 If he is not standing next to |cRXP_FRIENDLY_Scourge Commander Thalanor	如果他不在 |cRXP_FRIENDLY_天災指揮官薩拉諾爾
 Wait out the RP at Light's Hope Chapel. You can sit back and stay out of combat during the battle	在聖光之願禮拜堂等待劇情演出。你可以坐下，請在戰鬥期間遠離戰鬥
 Go through the	穿過
@@ -31154,7 +31137,7 @@ can spawn in 3 different locations	會在3個不同的地點刷新
 Make sure you're closer to Darnassus graveyard than Dolanaar one or you might end up going the wrong way. If you're uncertain die east of the spot marked on your map	確保你離達納蘇斯墓地的距離比多爾納爾墓地更近，否則可能會走錯方向。如果不確定，就在地圖標記點的東側死亡
 Skip this step and come back after turning in Tears of the Moon if you don't have enough money or aren't level 12 yet	如果你錢不夠或還沒到12級，先跳過這一步，等交完月神之淚任務後再回來
 Make sure you have at least 29 silver leftover after training. You will need it to get a bow	確保訓練後至少剩餘29銀幣，你需要用這些錢買一把弓
-Skip this step if you have a different staff ready in your bags	如果你的揹包裡已經有不同的法杖，跳過這一步
+Skip this step if you have a different staff ready in your bags	如果你的揹包里已經有不同的法杖，跳過這一步
 if you have spare money	如果你有額外的金幣
 inside the tree trunk at Rut'theran Village. This will cause a |cRXP_PICK_Buried Treasure	，這將觸發一個|cRXP_PICK_埋藏的寶物
 Look for the	尋找
@@ -31978,7 +31961,7 @@ This quest is completed OUTSIDE of Wailing Caverns	此任務需要在哀嚎洞�
 Use the |T135229:0|t[|cRXP_LOOT_Glowing Shard	使用 |T135229:0|t[|cRXP_LOOT_發光的碎片
 is not always inside his cave, and may patrol down the path to the lower grounds	不總是在他的洞穴內，也可能沿著通往下層地面的小路巡邏
 is a level 20 Elite	是一個20級精英
-are only found inside the Caves. It is recommended you don't enter the northeastern cave, and just kill them in the 2 other Mini-Caves	只出現在洞穴內。不建議進東北方那個洞穴，去另外2個小洞裡殺就行
+are only found inside the Caves. It is recommended you don't enter the northeastern cave, and just kill them in the 2 other Mini-Caves	只出現在洞穴內。不建議進東北方那個洞穴，去另外2個小洞里殺就行
 if it's an upgrade	如果它是裝備升級的話
 in your Mainhand when you are 21 and	，並在副手裝備
 Use |T134269:0|t[|cRXP_LOOT_Captain Sander's Treasure Map	使用 |T134269:0|t[|cRXP_LOOT_杉德爾船長的藏寶圖
@@ -31997,7 +31980,7 @@ in the Rogue's Quarter. Buy a	對話。從他那裡
 Perform a jumping Logout Skip by jumping off something in the cave, then pressing your Camp macro	在洞穴裡找個高處跳下，在跳躍過程中按下你的/camp宏，執行跳躍登出跳過
 CLICK HERE for a guide	點擊此處查看指南
 CLICK HERE for the macro	點擊此處查看宏
-To create a macro, type /macro ingame. Click "New", give it a name, then copy paste "/camp" into the box. Drag the new macro onto your Action Bars	要創建宏，在遊戲裡輸入/macro，點“新建”，起個名字，然後把/camp複製粘貼到文本框裡，再把新建的宏拖到動作條上
+To create a macro, type /macro ingame. Click "New", give it a name, then copy paste "/camp" into the box. Drag the new macro onto your Action Bars	要創建宏，在遊戲里輸入/macro，點“新建”，起個名字，然後把/camp複製粘貼到文本框里，再把新建的宏拖到動作條上
 Save up your	保存你的
 . This will allow you to create a wand later	。後續製作魔杖需要
 You need	你需要
@@ -32113,7 +32096,7 @@ at the naga flag	|T132288:0|t[樹偽裝工具包]
 Be aware as |cRXP_ENEMY_Rockjaw Scavengers	注意：|cRXP_ENEMY_石顎拾荒者
 (Deals damage, but gives you a |cRXP_LOOT_Priceless Rockjaw Artifact	（造成傷害，但會給你一個|cRXP_LOOT_無價的石顎穴居人神器
 Stay close to |cRXP_FRIENDLY_Soothsayer Mirim'koa	保持靠近 |cRXP_FRIENDLY_占卜者米里姆庫亞
-Stay close to |cRXP_FRIENDLY_Soothsayer Rikkari	保持靠近 |cRXP_FRIENDLY_占卜者裡卡卡利
+Stay close to |cRXP_FRIENDLY_Soothsayer Rikkari	保持靠近 |cRXP_FRIENDLY_占卜者里卡卡利
 Stay close to |cRXP_FRIENDLY_Soothsayer Shi'kala	保持靠近 |cRXP_FRIENDLY_占卜者史卡拉
 When the 26-second timer expires (26 seconds after accepting the ride), log out and then back on whilst on |cRXP_FRIENDLY_Milo's Gyro	等26秒計時器結束後（接受飛行後的26秒），在 |cRXP_FRIENDLY_米羅的旋翼機
 If you do it before the timer expires you may logout skip to New Tinkertown or back to Coldridge Valley. If this happens, travel to Kharanos normally	如果在計時器過期前執行，你可能會登出跳過到新工匠鎮或回到寒脊山谷。如果發生這種情況，請正常前往卡拉諾斯
@@ -32508,7 +32491,7 @@ Do not jump off the zeppelin early, as you may be pushed off the platform	不要
 Buy the following items for faster turn-ins at Westfall and Darkshore shortly:	購買以下物品，以便在西部荒野和黑海岸更快交任務：
 Buy three	從拍賣行
 If possible, have party members share the following quest	如果可能，讓隊友共享以下任務
-If needed, ask someone in Undercity for a share	如果需要，在雷霆崖裡找人分享任務
+If needed, ask someone in Undercity for a share	如果需要，在雷霆崖里找人分享任務
 Take the shortcut to the top floor by jumping through the gap under the second set of stairs	從第二段樓梯下方的缺口跳上去，抄近路直達頂層
 at the Shrine to summon a	以召喚一個
 Dodge the fire geysers en-route	沿途躲避火焰噴泉
@@ -32715,7 +32698,7 @@ Enter the Dalson's Tears Barn	進入達爾松之淚的穀倉
 The |cRXP_LOOT_Wandering Skeleton	那些 |cRXP_LOOT_遊蕩的骷髏
 and |cRXP_ENEMY_Scarlet Hunters	和 |cRXP_ENEMY_血色獵人
 and |cRXP_ENEMY_Scarlet Knights	和 |cRXP_ENEMY_血色騎士
-He may be patrolling up and down the tower	他可能在塔裡樓上樓下來回巡邏
+He may be patrolling up and down the tower	他可能在塔里樓上樓下來回巡邏
 You may either run straight to the top and jump down or clear your way up	你要麼選擇直接衝到塔頂然後跳下去要麼一路清怪清上去
 Avoid |cRXP_ENEMY_High Protector Lorik	躲避 |cRXP_ENEMY_保衛者洛瑞克
 at the silos to make them spawn. If the silo isn't pulsing blue then it cannot spawn any	在倉庫附近讓蟲子刷新 只有閃爍藍光的倉庫才能刷新
@@ -33091,7 +33074,7 @@ enrage and can hit hard	會狂暴並造成高傷害
 from him if any are available	如果有貨的話
 Dodge	躲閃
 him around the pillar so he cancels each spell. Make sure you have your cooldowns available	使他取消每個法術。確保冷卻技能已就緒
-Be very careful! It is easy too overpull in this mine and escape is difficult	務必小心！這個礦洞裡很容易引到過多敵人，而且脫身非常困難
+Be very careful! It is easy too overpull in this mine and escape is difficult	務必小心！這個礦洞里很容易引到過多敵人，而且脫身非常困難
 He patrols clockwise around northern Mulgore	他會沿順時針方向在莫高雷北部巡邏
 and mine any Copper Vein you find for	，並開採你發現的任何
 . Make	[劣質的石頭]
@@ -46895,7 +46878,7 @@ Gordok Ogres	厄運之槌北區
 Dire Maul North	戈多克食人
 Warbeads	食人魔珠串
 Spirestone Ogres	擊殺
-Eldreth Ghosts	厄運之槌西區裡
+Eldreth Ghosts	厄運之槌西區里
 Jeering Spectre's Essence	遊蕩鬼靈的精華
 Blackrock Mountain	黑石山
 Theldren	塞爾德林
@@ -47525,7 +47508,7 @@ Vateya	瓦泰亞
 Flatland Prowlers	平原徘徊者
 Lunaclaw Spirit	月爪梟獸的靈魂
 Thunderheads	電角蜥蜴
-Netali	奈塔裡
+Netali	奈塔里
 Mooart	穆阿特
 Mooranta	莫蘭塔
 Veren	維爾倫
@@ -47699,7 +47682,7 @@ Lana Stouthammer	拉娜·硬錘
 Ambrose Boltspark	安布羅斯·雷釘
 Marshal Jacob Alerius	雅克布·奧勒留斯元帥
 Jaelyne Evensong	婭琳·永歌
-Deathstalker Visceri	死亡獵手維賽裡
+Deathstalker Visceri	死亡獵手維賽里
 Mokra the Skullcrusher	碎顱者莫克拉
 Runok Wildmane	魯諾克·蠻鬃
 Zul'tore	祖爾託
@@ -47984,7 +47967,7 @@ Warden Silva	典獄官席爾瓦
 Warden's Keys	典獄官的鑰匙
 Horde Infantry	部落步兵
 Alliance Infantry	聯盟步兵
-Problim	普羅布裡姆
+Problim	普羅布里姆
 Katherine Lee	凱瑟琳·李
 Awilo Lon'gomba	埃維羅·隆古巴
 Wild Mustard	野芥菜
@@ -48006,7 +47989,7 @@ Wine and Cheese Platter	美酒和奶酪盤
 Ranid Glowergold	安德森
 Jug of Wine	一壺葡萄酒
 Northern Stew	諾森德燉肉
-Arille Azuregaze	埃裡雷
+Arille Azuregaze	埃里雷
 Marcia Chase	瑪西婭·切斯
 Terrorfish	恐怖魚
 Aludane	奧魯丹
@@ -48432,7 +48415,7 @@ Khurgorn Singefeather	庫格恩·焦羽
 Sergeant Bahrum	巴魯姆中士
 Elementals	元素
 Tombs	陵墓
-Sergeant Willem	維裡副隊長
+Sergeant Willem	維里副隊長
 Goblin Assassins	地精刺客
 Injured Stormwind Infantries	負傷的暴風城步兵
 Gug Fatcandle	大蠟燭伽格
@@ -48585,7 +48568,7 @@ Haephesta	海菲斯塔
 Ambassador Fastrasz	法斯塔茲大使
 Alexstrasza's Welcome stone	阿萊克絲塔薩的迎賓石
 Majordomo Selistra	管理者瑟利斯特拉
-Commander Lethanak	指揮官裡薩納克
+Commander Lethanak	指揮官里薩納克
 Whimpering Whelpling	幽咽的雛龍
 Dragonhunter Igordan	獵龍者伊戈爾丹
 Right	右
@@ -48747,7 +48730,7 @@ Mechachicken	機動戰雞
 egg	蛋
 Ravenous Lurkers	飢餓潛伏者
 parts	肉塊
-Assistant Greely	助手格瑞裡
+Assistant Greely	助手格瑞里
 Mechshark X-Steam Controller	X型蒸汽機械鯊魚控制器
 The Hammer	巨錘
 Brett "Coins" McQuid	“硬幣”佈雷特
@@ -48824,12 +48807,12 @@ Niskaran Doombringer	尼斯卡蘭末日使者
 Felguard Sentry	惡魔衛士斥候
 Felguard Sentries	惡魔衛士哨兵
 Baron Sliver	斯利文男爵
-Inquisitior Zalinor	審判官扎裡諾
+Inquisitior Zalinor	審判官扎里諾
 Legion Keystone	軍團再臨鑰石
 Minerva Ravensorrow	米妮瓦·悲鴉
 Dagnar Stonebrow	達格納·石眉
 Repulsion Tumor	反斥瘤
-Gorelix	高瑞裡克斯
+Gorelix	高瑞里克斯
 Maw of the Damned	詛咒之喉
 Acherus Waygate	Acherus 界門
 Fragments of Frostmourne	Fragments of 霜之哀傷
@@ -49234,7 +49217,7 @@ Rotting Ancient	腐爛的古樹
 Orokai	奧洛凱
 Ancient Sapling	古樹樹苗
 Rune of Nourishing	滋養符文
-Tyrisius	提裡修斯
+Tyrisius	提里修斯
 Shrine of the Warden	守護神龕
 Zukk'ash Wasp	祖卡什異種蠍
 Treant Avatar	樹人化身
@@ -49286,7 +49269,7 @@ Birds	泰達希爾
 Teldrassil	鳥
 Dustbelcher Ogre	火煙食人魔
 Primitive Drawing	粗糙的繪畫
-Gharrik	嘎裡克
+Gharrik	嘎里克
 Crimson Trophy Quill	深紅戰利品翎羽
 Rune of Expose Weakness	破甲虛弱符文
 Needletooth	針齒
@@ -49489,7 +49472,7 @@ Harvest Watcher	看守傀儡
 Harvest Reaper Prototype	收割傀儡原型機
 Harvest Reaper Prototype.	收割傀儡原型機
 on Fenris Isle.	腐皮豺狼人
-Dusty Shelf	城堡內左上角塔樓裡（上第一段樓梯後往左走）
+Dusty Shelf	城堡內左上角塔樓里（上第一段樓梯後往左走）
 Etched Carving	銘刻雕像
 Ancient Fire Elemental	古代火元素
 Galak Marauders	加拉克掠奪者
@@ -49966,7 +49949,7 @@ Greater Obsidian Elementals	巨型黑曜石元素
 Molten Obsidian Core	熔火黑曜石之核
 Sooty Obsidian Core	蒙灰黑曜石之核
 Rune of Composure	沉著符文
-Frijidar	弗裡吉達爾
+Frijidar	弗里吉達爾
 Rune of the Bound Spirit	束縛之魂符文
 Darmak Bloodhowl	達爾馬克·血嗥
 Rune of Soul Siphon	靈魂虹吸符文
@@ -50131,7 +50114,7 @@ Stable Boots	馬靴
 Hands of Ravenclaw	鴉爪之手
 Wanted poster	通緝佈告
 Centaurs	半人馬
-Mankrik's Wife	曼科裡克的妻子
+Mankrik's Wife	曼科里克的妻子
 Resonite Crystals	共鳴水晶
 Gogger Rock Keepers	高戈護石者
 Resonite Cask	共鳴桶
@@ -50260,7 +50243,7 @@ Boar Haunches	野豬腿肉
 Priceless Rockjaw Artifacts	無價的石顎神器
 Felix's Box	菲利克斯的盒子
 Soothsayer Mirim'koa	占卜者米里姆庫亞
-Soothsayer Rikkari	占卜者裡卡卡利
+Soothsayer Rikkari	占卜者里卡卡利
 Felix's Chest	菲利克斯的箱子
 Soothsayer Shi'kala	占卜者史卡拉
 Felix's Bucket of Bolts	菲利克斯的螺釘桶
@@ -50366,7 +50349,7 @@ Horoo the Flamekeeper	護火者霍魯
 Elune's Torch	月神之火
 Elder Brownpaw	棕掌長者
 Unbound Fire Elementals	肆掠的火元素
-Selenn	瑟裡恩
+Selenn	瑟里恩
 Enraged Earth Elementals	被激怒的大地元素
 Thessera	塔絲瑟拉
 Nightmare Guardian	噩夢守護者
@@ -50754,7 +50737,7 @@ Vashj'elan Sirens	瓦絲耶蘭海妖
 Naga Banners	納迦旗幟
 Faceless of the Deep	深淵無面者
 Goblin Captives	地精俘虜
-Assistant Greedy	助手格瑞裡
+Assistant Greedy	助手格瑞里
 Glands	火囊
 Mines	地雷
 Gnomeregan Stealth Fighters	諾莫瑞根隱形戰機
@@ -50860,7 +50843,7 @@ Archmage Selwyn	大法師瑟維恩
 Ancient Stone Cask	遠古石酒桶
 Sarcen Stone	薩森石
 Bilgewater Rocket-jockey	鏽水火箭管理員
-Greely	格瑞裡
+Greely	格瑞里
 Smooks	斯莫科斯
 Research Interns	研究實習生
 Twistex	特維斯特克
@@ -50988,7 +50971,7 @@ Ironwrought Keys	鐵鑄鑰匙
 Twilight Cages	暮光牢籠
 Sable Dragons	暗影龍
 Twilight Lord Katrana	暮光領主卡特娜拉
-Malicion	瑪裡希恩
+Malicion	瑪里希恩
 Max Avalanche	麥克斯·雪崩
 Gurlorn	格羅恩
 Wings of Steel	鋼之翼
@@ -51158,7 +51141,7 @@ Grund Drokda	格倫德·德羅克達
 Snow Leopard Prowler	雪豹徘徊者
 Gozwin's Mechanic's Log	戈茲溫的機械日誌
 Iceclaw Bear Pendants	冰爪熊墜飾
-Eric Brighthammer	埃裡克·明錘
+Eric Brighthammer	埃里克·明錘
 Ingrid Dunwald	英格麗德·鄧瓦爾德
 Mountaineer Gretchen	巡山人格雷琴
 Flintfire's Shipments	燧火的貨物
@@ -51323,7 +51306,7 @@ Eye of Kilrogg	基爾羅格之眼
 Nogg	諾格
 Sovik	索維克
 Ailee Farheart	艾莉·遠心
-Rorian the Dayseeker	逐日者羅裡安
+Rorian the Dayseeker	逐日者羅里安
 Elatrell Featherlight	埃拉特雷爾·輕羽
 Juvenile Vuldrens	幼年瓦爾德倫
 Pesky Cirrusflies	煩人的捲雲蠅
@@ -51335,7 +51318,7 @@ Dorii Brightwhisper	多莉·明語
 Windshaper Boro	塑風者波羅
 Tai'ree Farsight	泰麗·遠見
 Destin Thriceforged	德斯汀·三鑄
-Ventaari Brightwish	文塔裡·明願
+Ventaari Brightwish	文塔里·明願
 Uualia Suncrest	烏阿莉亞·日冠
 Dalia the Collector	收藏家達莉亞
 Crystals	水晶
@@ -51346,7 +51329,7 @@ Roiling Winds	翻滾之風
 Elemental Convergence	元素交匯
 Cirrusfly Queen	捲雲蠅後
 Akeri Duskblade	阿克利·暮刃
-Coriella Calmbreeze	科裡埃拉·平風
+Coriella Calmbreeze	科里埃拉·平風
 Illaya Amberwind	伊拉婭·琥珀風
 Aarnor Galestrike	阿諾爾·風暴打擊
 Corsan Earthrazer	科爾桑·裂地者
@@ -51377,7 +51360,7 @@ Rathiril Sunlance	拉西里爾·日矛
 Miriaan Mistblade	米莉安·霧刃
 Naeluna Swiftmend	奈露娜·迅愈
 Teeri Wellwind	泰麗·泉風
-Indari Sunseam	因達裡·日縫
+Indari Sunseam	因達里·日縫
 Taleen Shimmerthread	塔琳·閃線
 Zerril Softbreeze	澤瑞爾·柔風
 High Order Apprentices	高階會學徒
@@ -51424,7 +51407,7 @@ Ealaane Nimbuswalker	埃拉內·漫雲
 Talaanis Shadowsong	塔拉尼斯·影歌
 Skyhoppers	天空跳躍者
 Elaadrin Evengale	伊拉德林·晚風
-Dondallion Whisperwind	唐達裡安·語風
+Dondallion Whisperwind	唐達里安·語風
 Iaadaria Bitterwind	伊阿達瑞亞·苦風
 Bloodstained Satchel	染血的揹包
 Fillion Flamebreeze	菲里昂·炎風
@@ -51432,7 +51415,7 @@ Shriekling Matriarch	尖嘯幼獸主母
 Shriekling Matriarch's Head	尖嘯幼獸主母的頭顱
 Windsong Crawler Meat	風歌爬行者肉
 Ayessa Dawnsinger	阿耶莎·晨歌
-Riaani Nightwind	裡阿尼·夜風
+Riaani Nightwind	里阿尼·夜風
 Aamelia Windfield	阿米莉亞·風野
 Ripe Stormapples	成熟的風暴蘋果
 Hungry Bandits	飢餓的強盜
@@ -51881,12 +51864,12 @@ Murmur	摩摩爾
 Murmur's Essence	摩摩爾的精華
 Millhouse Manastorm	預言者斯克瑞斯
 Harbinger Skyriss	米爾豪斯·法力風暴
-Magtheridon	瑪瑟裡頓
+Magtheridon	瑪瑟里頓
 Lady Vashj	瓦絲琪
 Vashj's Vial Remnant	瓦絲琪的水瓶殘餘
 Kael'thas Sunstrider	凱爾薩斯·逐日者
 Kael's Vial Remnant	凱爾薩斯的水瓶殘餘
-Baa'ri Tablet Fragments	巴爾裡石板碎塊
+Baa'ri Tablet Fragments	巴爾里石板碎塊
 Medallion Fragment	勳章碎片
 Haalum's Medallion Fragment	哈魯姆的勳章碎片
 Udalo	烏達魯
@@ -52510,7 +52493,7 @@ Hellscream's Watch	地獄咆哮崗哨
 Ridgepoint Tower	山巔之塔
 Alexston's Farmstead	阿歷克斯頓農場
 Hearthstone to Auberdine	爐石回到奧伯丁
-Bandarion Keep	班達裡安堡
+Bandarion Keep	班達里安堡
 Eastern Tirisfal	提瑞斯法東部
 She patrols around	她會在周圍巡邏
 Climb the tower	登上塔
