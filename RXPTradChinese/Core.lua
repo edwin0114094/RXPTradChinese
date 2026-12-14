@@ -415,5 +415,5 @@ SlashCmdList["RXPTC"] = function(msg)
     say(("本次已翻譯：選單 %d、句型 %d、片段 %d、未命中 %d"):format(
         s.menu or 0, s.tpl or 0, s.frag or 0, s.none or 0))
     say("測試：无限指南 22-30级  ->  " .. convert("无限指南 22-30级"))
-    say("指令：/rxptc <文字>｜harvest｜export｜reset｜forget")
+    say("指令：/rxptc <文字>｜harvest｜export｜reset｜errors｜places｜places export｜forget")
 end
