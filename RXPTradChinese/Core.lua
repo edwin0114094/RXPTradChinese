@@ -148,7 +148,7 @@ end
 
 -- EnCore.lua loads after this file and installs the English path.  Resolve it
 -- at call time so hooks work whether or not that file is present.
-local function display(s)
+local function translate(s)
     local f = ns.TranslateDisplay
     local out = f and f(s) or convert(s)
     -- swap variant place-name spellings for the client's own (ZoneFix.lua)
@@ -156,6 +156,29 @@ local function display(s)
     if fix then out = fix(out) end
     return out
 end
+
+-- This addon only rewrites text on screen.  Nothing it does is worth an error
+-- popup in the middle of a dungeon, and an untranslated line is a far smaller
+-- problem than a broken guide window -- so a failure here falls back to the
+-- original string and is written to SavedVariables instead, where it can be
+-- read later.  /rxptc errors shows them in game.
+local function display(s)
+    local ok, out = pcall(translate, s)
+    if ok and type(out) == "string" then return out end
+    local store = RXPTC_Errors
+    if not store then store = {}; RXPTC_Errors = store end
+    local msg = tostring(out)
+    local rec = store[msg]
+    if rec then
+        rec.n = (rec.n or 1) + 1
+    else
+        local n = 0
+        for _ in pairs(store) do n = n + 1 end
+        if n < 50 then store[msg] = { n = 1, text = tostring(s) } end
+    end
+    return s
+end
+ns.Display = display   -- the real entry point, exposed so it can be tested
 
 ----------------------------------------------------------------------
 -- hook RXP's display path
@@ -328,6 +351,18 @@ SlashCmdList["RXPTC"] = function(msg)
             say("目前沒有偵測到未翻譯的字串")
             return
         end
+        showExport(table.concat(rows, "\n"), n)
+        return
+
+    elseif cmd == "errors" then
+        local store = RXPTC_Errors
+        local rows, n = {}, 0
+        for msg, rec in pairs(store or {}) do
+            n = n + 1
+            rows[#rows + 1] = ("%d\t%s\t%s"):format(rec.n or 1, msg,
+                (rec.text or ""):gsub("\n", "\\n"))
+        end
+        if n == 0 then say("沒有記錄到任何錯誤") return end
         showExport(table.concat(rows, "\n"), n)
         return
 

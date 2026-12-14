@@ -132,7 +132,17 @@ local function startScan()
     RXPTC_MapNames = RXPTC_MapNames or {}
     RXPTC_UnknownPlaces = RXPTC_UnknownPlaces or {}
     nextId, found = 1, 0
-    scanner:SetScript("OnUpdate", step)
+    -- the scan runs every frame until it finishes; a fault in it must not
+    -- surface as an error, so it simply stops instead
+    scanner:SetScript("OnUpdate", function(self, elapsed)
+        local ok, err = pcall(step, self, elapsed)
+        if not ok then
+            self:SetScript("OnUpdate", nil)
+            local store = RXPTC_Errors
+            if not store then store = {}; RXPTC_Errors = store end
+            store[tostring(err)] = { n = 1, text = "ZoneFix scan" }
+        end
+    end)
 end
 
 ----------------------------------------------------------------------

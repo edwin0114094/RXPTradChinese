@@ -217,8 +217,10 @@ if CreateFrame then
     local f = CreateFrame("Frame")
     f:RegisterEvent("PLAYER_TARGET_CHANGED")
     f:RegisterEvent("UPDATE_MOUSEOVER_UNIT")
+    -- same reasoning as the display hook: learning a name is a convenience,
+    -- never a reason to throw an error at the player
     f:SetScript("OnEvent", function(_, e)
-        learnUnit(e == "PLAYER_TARGET_CHANGED" and "target" or "mouseover")
+        pcall(learnUnit, e == "PLAYER_TARGET_CHANGED" and "target" or "mouseover")
     end)
 end
 
