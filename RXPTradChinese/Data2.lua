@@ -33120,6 +33120,164 @@ Be careful of Horde players if you are on a PVP server	如果你在 PVP 伺服�
 Approach the body of Edward Heartweaver near Rath'mael	走近 Rath'mael 旁邊 Edward Heartweaver 的屍體
 Another player may have already started the event. If it is in progress, skip this step.	可能已經有別的玩家觸發了這個事件。如果正在進行中，就跳過這一步。
 All the quests are picked up inside the dungeon	所有任務都在副本裡面接
+[Cook] the [Stringy Wolf Meat] into [Charred Wolf Meat]	用 [Cook] 把 [Stringy Wolf Meat] 煮成 [Charred Wolf Meat]
+Use [Read Ley Line] near a ley line to gain [Attuned].	在地脈旁使用 [Read Ley Line] 以獲得 [Attuned]。
+Use [Read Ley Line] near the ley line to gain [Attuned].	在地脈旁使用 [Read Ley Line] 以獲得 [Attuned]。
+Use [Skysight] near an Elemental Convergence to gain [Charged].	在元素交匯處旁使用 [Skysight] 以獲得 [Charged]。
+Loot the Serpentbloom on the ground	拾取地上的毒蛇花
+Be careful as they cast [Ravage] an instant attack dealing 20-40 damage and knocking you down for 2 seconds	小心它們會施放 [Ravage]，瞬發攻擊，造成 20-40 點傷害並把你擊倒 2 秒
+Kill Twilight Disciples and Twilight Thugs. Loot them for the Peerless Eye and [Book: The Powers Below]	擊殺暮光信徒與暮光暴徒，拾取無瑕之眼和 [Book: The Powers Below]
+Jump off the cliff and respawn at the Spirit Healer.	跳下懸崖，在靈魂醫者處復活。
+Cast [Tame Beast] on a Windsong Crawler to tame it	對風歌爬行者施放 [Tame Beast] 來馴服它
+Cast [Tame Beast] on a Strigid Hunter to tame it	對鴞獸獵手施放 [Tame Beast] 來馴服它
+Ensure you train [Lockpicking] as you will need it for your Rogue class quest soon	記得學 [Lockpicking]，等一下的盜賊職業任務會用到
+If you have a Paladin, Druid or Shaman friend, ask them to remove the [Touch of Zanzil] for you instead	如果有聖騎士、德魯伊或薩滿的朋友，請他們幫你解除 [Touch of Zanzil]
+If you have a Paladin, Druid or Shaman friend you can skip this step and ask them to remove it for you	如果有聖騎士、德魯伊或薩滿的朋友，可以跳過這一步，請他們幫你解除
+Loot the Grain Sacks and Meat Haunches on the ground for Stolen Supplies	拾取地上的穀物袋與肉塊，取得失竊的補給品
+Loot the Weapon Racks and Stolen Weapons the ground	拾取地上的武器架與失竊的武器
+This is a timed quest, you have to escort him to his bag in 20 minutes	這是限時任務，你必須在 20 分鐘內護送他到他的包裹
+Escort Kerlonian to his bag in Darkshore	護送克羅尼安到他在黑海岸的包裹
+It is a dynamic respawn area meaning if you kill enough they will keep respawning	這裡是動態刷新區，殺得夠多就會持續重生
+Kill Kobold Tunnelers and Kobold Miners. Loot them for their Kobold Candles, Gold Dust and Lost Books	擊殺狗頭人挖掘者與狗頭人礦工，拾取狗頭人蠟燭、金粉與遺失的書
+Kill Redridge Thrashers. Loot them for their Spiked Collars	擊殺赤脊鞭笞者，拾取它們的尖刺項圈
+Use the [Spell Notes: CALE ENCI] to learn [Engrave Gloves - Ice Lance]	使用 [Spell Notes: CALE ENCI] 學會 [Engrave Gloves - Ice Lance]
+After Shenthul does his salute, type /Salute while targeting him	等申圖爾敬禮之後，選中他並輸入 /Salute
+Avoid the mobs in front of the burnt building. Loot it from the back, beside the chimney. Use the chimney to LoS the casts of Pillagers if required	避開燒毀建築前面的怪，從後面煙囪旁拾取。必要時用煙囪擋掉掠奪者的施法視線
+Buy a [Hatchet] from him. Equip it later when you're level 11	向他購買 [Hatchet]，等 11 級再裝備
+Buy and equip [Zephrali Bludgeon].	購買並裝備 [Zephrali Bludgeon]。
+Ensure you kill all mobs in the dungeon, otherwise you might not finish this quest	務必清掉副本裡所有的怪，否則這個任務可能做不完
+Go over the hill.	翻過山丘。
+Grind to level 4.	刷到 4 級。
+Kill Enraged Apparitions and Tormented Souls	擊殺狂怒幽影與受折磨的靈魂
+Kill Harvest Watchers. Loot them for their Golem Isosprings and Harvester Gyrostabilizers	擊殺收割傀儡，拾取傀儡等壓彈簧與收割者陀螺穩定器
+Loot Harvest Watchers for Golem Isosprings and Harvester Gyrostabilizers	拾取收割傀儡，取得傀儡等壓彈簧與收割者陀螺穩定器
+Loot them for their Okra, Flasks of Oil, Golem Isosprings and Harvester Gyrostabilizers	拾取它們的秋葵、油瓶、傀儡等壓彈簧與收割者陀螺穩定器
+Kill Hippogryph Protectors and the Hippogryph Matriarch.	擊殺角鷹獸守護者與角鷹獸首領。
+Kill Murloc Raiders and Murloc Coastrunners. Loot them for their Eyes and Gills	擊殺魚人劫掠者與魚人岸行者，拾取它們的眼睛與魚鰓
+Kill Searing Blade Cultists and Searing Blade Warlocks. Loot them for the Spells of Shadow and Incantations from the Nether	擊殺灼熱之刃信徒與灼熱之刃術士，拾取暗影法術與虛空咒文
+Kill Undead. Loot them for their [Intact Limbs]	擊殺不死生物，拾取它們的 [Intact Limbs]
+Kill the Vile Fins. Loot them for the [Hardened Tumor]	擊殺卑鄙的魚人，拾取 [Hardened Tumor]
+Loot and use the [Crest of Lordaeron] to start the quest	拾取並使用 [Crest of Lordaeron] 來開啟任務
+Use the [Crest of Lordaeron] to start the quest	使用 [Crest of Lordaeron] 來開啟任務
+Loot the [Crest of Lordaeron] on the ground or hanging on a wall	拾取地上或掛在牆上的 [Crest of Lordaeron]
+Loot the Stolen Silver on the ground	拾取地上失竊的銀器
+Most Serpentbloom should have respawned after having killed the final boss!	打完最後一個首領之後，大部分的毒蛇花應該都重生了！
+There won't enough Serpentbloom and Deviate Hides for everybody	毒蛇花和變異獸皮不夠所有人分
+Swim out to the Skeletal Sea Turtle	游向骸骨海龜
+Talk to Unfinished Abomination	與未完成的憎惡對話
+Teleport to Moonglade and talk to Dendrite Starblaze	傳送到月光林地，與樹鬚·星焰對話
+The process was cancelled. Please use the SIT macro again to restart it.	流程被中斷了，請再按一次 SIT 巨集重新開始。
+Travel to the Stormwind Library	前往暴風城圖書館
+Use the [Gatehouse Shipment] in front of the Gatehouse Door upstairs	在樓上的門房大門前使用 [Gatehouse Shipment]
+Use the [Well Water Sample Kit] at the Jansen Stead well	在詹森農場的水井使用 [Well Water Sample Kit]
+Use the [Well Water Sample Kit] at the Molsen Farm well	在莫爾森農場的水井使用 [Well Water Sample Kit]
+You MUST complete this quest to unlock [Poisons].	你必須完成這個任務才能解鎖 [Poisons]。
+Abandon Murloc Gills if you did not finish it	如果沒做完，放棄 Murloc Gills
+Abandon Red Leather Bandanas if you did not finish it	如果沒做完，放棄 Red Leather Bandanas
+As soon as you enter Undercity you will be automatically PVP flagged, becoming attackable by Horde	一進幽暗城就會自動標記 PVP，部落玩家可以攻擊你
+Be careful of high level Lions, Bears, Spiders or Murlocs as you run over	跑過去的路上小心高等的獅子、熊、蜘蛛和魚人
+NOTE: You may encounter higher level Lions and Bears on the way to the Hillsbrad Fields	注意：前往希爾斯布萊德農場的路上可能會遇到等級較高的獅子和熊
+Buy 400 [Rough Arrows] and 1000 [Sharp Arrows]	購買 400 個 [Rough Arrows] 和 1000 個 [Sharp Arrows]
+Buy 5 [Ice Cold Milk], or 10 if you can afford them	購買 5 瓶 [Ice Cold Milk]，錢夠的話買 10 瓶
+Buy 6 stacks of [Sharp Arrows] and destroy any remaining [Rough Arrows]	購買 6 組 [Sharp Arrows]，並把剩下的 [Rough Arrows] 丟掉
+Buy a [Heavy Recurve Bow] from him. If you can afford to, buy a [Reinforced Bow] and a [Medium Quiver] as well	向他購買 [Heavy Recurve Bow]。錢夠的話，順便買 [Reinforced Bow] 和 [Medium Quiver]
+Buy the [Balanced Throwing Daggers]	購買 [Balanced Throwing Daggers]
+Click here for a video guide on how to enter the Ruins of Lordaeron dungeon	點這裡看如何進入羅德隆廢墟副本的影片教學
+Click the Crumpled Paper on the ground near Rath'mael	點擊 Rath'mael 旁邊地上的皺紙
+Click the Forgotten Brazier in the cave	點擊洞穴裡被遺忘的火盆
+Click the Treaty of Understanding	點擊諒解條約
+Click the green Kobold Tracks on the ground	點擊地上綠色的狗頭人足跡
+Climb the mountain, then walk down past the jagged pattern until your zone changes to the Wetlands	爬上山，然後沿著鋸齒狀的地形往下走，直到區域變成濕地
+Cross the bridge	過橋
+Delete the [Small Throwing Knife] from your bags, as it is no longer needed	把背包裡的 [Small Throwing Knife] 丟掉，已經用不到了
+Delete [Gyromast's Key] from your bags, as it's no longer needed	把背包裡的 [Gyromast's Key] 丟掉，已經用不到了
+Die and respawn at the Auberdine graveyard	死亡後在奧伯丁的墓地復活
+Do not use [Walk on Air] while walking or jumping off the tower. Save it until you reach the mountain.	走路或從塔上跳下來時不要用 [Walk on Air]，留到抵達山上再用。
+Jump and use [Walk on Air] to glide down to Falaath Village.	跳下去並使用 [Walk on Air] 滑翔到法拉斯村。
+Jump off the lower mountain and use [Walk on Air] to fly toward the questgiver.	從較低的山跳下，使用 [Walk on Air] 飛向任務發布者。
+Ensure you have dismissed your previous Gray Forest Wolf	確認已經放生先前的灰森林狼
+Ensure you have dismissed your previous Rockhide Boar	確認已經放生先前的岩皮野豬
+Use the [Taming Rod] on a Gray Forest Wolf	對灰森林狼使用 [Taming Rod]
+Use the [Taming Rod] on a Rockhide Boar	對岩皮野豬使用 [Taming Rod]
+Use the [Taming Rod] on a Young Forest Bear	對年幼的森林熊使用 [Taming Rod]
+Enter Ruins of Lordaeron above Undercity	從幽暗城上方進入羅德隆廢墟
+Travel to the Ruins of Lordaeron in Undercity. Enter the dungeon	前往幽暗城的羅德隆廢墟，進入副本
+Exit Ruins of Lordaeron	離開羅德隆廢墟
+Enter the Hall of Thanes	進入領主大廳
+Enter the Silver Stream Mine, kill Kobolds for [Ears] on the way	進入銀溪礦洞，沿路擊殺狗頭人取得 [Ears]
+Escort the The Defias Traitor to the Deadmines	護送迪菲亞叛徒前往死亡礦坑
+Exit Ironforge. Travel to the Dun Morogh -> Wetlands deathskip location	離開鐵爐堡，前往丹莫洛→濕地的死亡傳送點
+Exit Ragefire Chasm	離開怒焰裂谷
+Enter the RFC Instance portal. Zone in	進入怒焰裂谷的副本傳送門
+Exit Stormwind. Travel to Westfall	離開暴風城，前往西部荒野
+Fly to Ironforge and skip this step if you're planning on running the Hall of Thanes dungeon in Ironforge	飛往鐵爐堡；如果你打算在鐵爐堡打領主大廳副本，就跳過這一步
+Fly to Sepulcher if you have the flight path	如果已經開啟飛行點，就飛往幽暗陵園
+Take the sewers and follow the road to the Sepulcher if you cannot fly	如果不能飛，走下水道沿路前往幽暗陵園
+Follow Elaadrin Evengale. Kill Baron Anvillaxx and the Malevolent Storms that attack.	跟著 Elaadrin Evengale。擊殺 Baron Anvillaxx 和攻擊過來的惡意風暴。
+Go around the plateau and take the windstream to Elaadrin Evengale	繞過高地，搭風流前往 Elaadrin Evengale
+Talk to Elaadrin Evengale to begin the event if it has not started.	如果事件還沒開始，與 Elaadrin Evengale 對話來啟動。
+Follow the arrow closely to return to Northshire to turn in the quest you just completed for a weapon reward	跟著箭頭回到北郡，交掉剛完成的任務換取武器獎勵
+Halfway to the road, a Furbolgs will spawn from both sides and attack Volcor	走到半路時，兩側會刷出熊怪攻擊沃爾科
+He will also summon a Rumbler add. Be careful if you're attempting to solo this. Skip this step if you are unable to kill him	他還會召喚一隻轟隆怪。想單刷要小心。打不贏就跳過這一步
+He will summon three Rumblers. Skip this step if you are unable to kill him	他會召喚三隻轟隆怪。打不贏就跳過這一步
+If another player just used the Wardrobe, their dialogue must finish before yours can start. If there is no dialogue when you click, wait a moment and try again.	如果剛才有別的玩家用過衣櫃，要等他的對話結束你的才會開始。點了沒反應就等一下再試。
+If needed, ask someone in Thunder Bluff for a share	需要的話，在雷霆崖找人分享任務
+If you are still very far behind on Red Leather Bandanas and have killed all required Defias, abandon the quest [Red Leather Bandanas]	如果 Red Leather Bandanas 還差很多、而該殺的迪菲亞都殺完了，就放棄 [Red Leather Bandanas]
+If you do not have the Wetlands flight path, skip this step	如果還沒開啟濕地的飛行點，就跳過這一步
+If you don't have many Gills by the time you have finished Eyes, skip this step	如果眼睛收集完時魚鰓還很少，就跳過這一步
+Kill Chol'aruk the Ravener. Loot him for his Head	擊殺 Chol'aruk the Ravener，拾取他的頭顱
+Travel to Chol'aruk the Ravener in the back of the cave	前往洞穴深處的 Chol'aruk the Ravener
+Kill Durgen Dirgehammer. Loot him for Durgen Dirgehammer's Head	擊殺 Durgen Dirgehammer，拾取他的頭顱
+Kill Executor Asharell (62 elite) as he spawns. Loot him for the Ash of Asharell	趁 Executor Asharell（62 級精英）刷出時擊殺他，拾取他的骨灰
+Kill Faldrim Anvilmar	擊殺 Faldrim Anvilmar
+Kill Geosculptor Yip. Loot him for the Geomancy for Curious Young Wizards	擊殺 Geosculptor Yip，拾取他的地占術入門書
+Kill Magma Lord Bokk. Loot him for his Magma Core	擊殺 Magma Lord Bokk，拾取他的岩漿核心
+Kill Mother Fang. Loot her for the Arcane Explainer: Magical Stuff in Simple Words	擊殺尖牙之母，拾取她的奧術入門讀物
+Kill Nimsy inside Fargodeep Mine. Loot him for the Picture Book: Fun with Elementals	在法戈第礦洞裡擊殺 Nimsy，拾取他的元素生物圖畫書
+Kill Rath'mael	擊殺 Rath'mael
+Kill Rockjaw Skullthumpers and Rockjaw Bonesnappers inside the cave. Loot them for the [Empty Powder Keg]	在洞穴裡擊殺石顎碎顱者與石顎碎骨者，拾取 [Empty Powder Keg]
+Open the Rockjaw Footlocker on the ground. Loot it for the [Spell Notes: CALE ENCI]	打開地上的石顎儲物箱，拾取 [Spell Notes: CALE ENCI]
+Kill Defias Thugs. Loot them for the [Spell Notes: CALE ENCI]	擊殺迪菲亞暴徒，拾取 [Spell Notes: CALE ENCI]
+Kill Stonetusk Boars. Loot them for their Vials of Animal Blood	擊殺石牙野豬，拾取它們的動物血液樣本
+Kill The Baron. Loot and use his [Abominable Head] to start the quest	擊殺男爵，拾取並使用他的 [Abominable Head] 來開啟任務
+Kill The Baron. Loot him for the Head of the Baron	擊殺男爵，拾取男爵的頭顱
+Kill Witherfang. Loot it for a [Highly Toxic Strain]	擊殺枯牙，拾取 [Highly Toxic Strain]
+Kill the Lake Creeper. Loot them for the [Lake Creeper Moss]	擊殺湖潛者，拾取 [Lake Creeper Moss]
+Kill the Lake Skulker. Loot them for the [Lake Skuler Moss]	擊殺湖行者，拾取 [Lake Skuler Moss]
+Kill Al'Aketh Guardians.	擊殺 Al'Aketh 守衛。
+Kill Al'Akeths.	擊殺 Al'Aketh。
+Kill Incinerator Gar'im inside the cave. Loot him for the Broken Staff of Incinerator Gar'im	在洞穴裡擊殺焚化者加林，拾取他的破損法杖
+Leave your party while inside WC to get teleported to the Crossroads graveyard (after 1 minute)	在哀嚎洞穴裡退出隊伍，一分鐘後會被傳送到十字路口的墓地
+Loot a [Blisterweed] from the pot behind Martha Alliestar	從瑪莎·艾利斯塔後面的罐子裡拾取 [Blisterweed]
+Loot all mobs for their Bloodied Insignias	拾取所有怪物，取得染血的徽記
+Loot the Duskweed Petals at the farms in Elwynn Forest	在艾爾文森林的農場拾取暮草花瓣
+Loot the Fishing Nets in the water for the Half-Eaten Fish	拾取水裡的漁網，取得被啃過的魚
+Loot the Junk Piles on the ground for Shiny Junk. If you are unable to loot these due to too many Murlocs, skip this objective	拾取地上的雜物堆取得閃亮的雜物。如果魚人太多拾取不了，就跳過這個目標
+Loot the Snufflenose Command Stick, Snufflenose Owner's Manual and Crate With Holes next to Mebok	拾取麥伯克旁邊的嗅鼻指揮棒、嗅鼻飼養手冊與有洞的木箱
+Right-click [Mark of Akir] or use the macro(In the Active Items Frame) to remove it.	右鍵點擊 [Mark of Akir]，或使用主動物品框裡的巨集來移除它。
+Return to Afadra Dunwall up the ramp	沿斜坡回到 Afadra Dunwall 那裡
+Run back into the Barrens	跑回貧瘠之地
+Set your hearthstone to Lakeshire	把爐石設到湖畔鎮
+She Nets and Poisons. Skip this step if you are unable to kill her	她會撒網並下毒。打不贏就跳過這一步
+She patrols around in the Trade Quarter	她在貿易區一帶巡邏
+Swim out into the Sea and look for the Stormscale Beastmistress. Kill her and loot for her [Rod of Deep Dominion]	游進海裡尋找風鱗馴獸女王，擊殺她並拾取 [Rod of Deep Dominion]
+Take the boat to Southshore	搭船前往南海鎮
+Take the spiral staircase	走螺旋梯
+Take the stairs to Hyusaa Quickbreeze	走樓梯前往 Hyusaa Quickbreeze
+Take the tram and enter Ironforge	搭地鐵進入鐵爐堡
+Talk to Baine, Ruul, and Mull	與貝恩、羅爾和穆爾對話
+Talk to Zerril Softbreeze and buy 5 [Mild Spices]	與 Zerril Softbreeze 對話，購買 5 個 [Mild Spices]
+Talk to the Zerril Softbreeze and buy 5 [Mild Spices].	與 Zerril Softbreeze 對話，購買 5 個 [Mild Spices]。
+Travel back to the hills you just ran over for a shortcut to eastern Elwynn Forest	回到剛才跑過的山丘，那是通往艾爾文森林東部的捷徑
+Travel down into Old Ironforge via King Magni's room	經由麥格尼國王的房間往下進入舊鐵爐堡
+Travel up to ramp to toward King Magni Bronzebeard	沿斜坡往上前往麥格尼·銅鬚國王
+Travel to the dock of the Stormwind City boat	前往暴風城的船隻碼頭
+Try to do this quest if you can as it'll save you time later as it rewards [Draught of Water Breathing] for underwater quests later	可以的話盡量做這個任務，獎勵的 [Draught of Water Breathing] 能省下之後水下任務的時間
+Try to find a group for this step. The Kobolds respawn very fast in the cave	這一步盡量找隊伍。洞穴裡的狗頭人刷新很快
+Use the /sit emote next to the campfire and sit still for 1 minute to complete the objective	在營火旁使用 /sit 表情並坐著不動一分鐘來完成目標
+Use the [Bloodied Insignia] to start the quest	使用 [Bloodied Insignia] 來開啟任務
+Your [Cooking] skill must be 10 for the turn in at Darkshore for [Strider Meat]	[Cooking] 技能要到 10 才能在黑海岸交掉 [Strider Meat]
+Kill the Moonkin Oracle inside the cave	擊殺洞穴裡的月人先知
 ]==]
 
 -- Prefix rules, tried in order after the templates: translate the
