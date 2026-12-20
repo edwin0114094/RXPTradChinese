@@ -93,7 +93,7 @@ RXP 的內建簡體攻略只在 `GetLocale()` 回傳 `zhCN` 時才載入；回�
 
 ## 版本
 
-目前 **v4.7.1**，對應 RestedXP Guides **v4.11.43**（2026/12/09）。
+目前 **v4.8.0**，對應 RestedXP Guides **v4.11.44**（2026/12/17）。
 
 完整的變更紀錄、每一版改了什麼和為什麼，在
 [`RXPTradChinese/README.md`](RXPTradChinese/README.md)。

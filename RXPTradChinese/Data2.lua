@@ -33083,7 +33083,7 @@ to deathskip out of Orgrimmar	通過死亡跳出奧格瑞瑪
 Travel south alongside the river toward Far Watch Post	沿著河流向南前往遠望崗哨
 Skip this quest for now if it won't drop	如果任務物品沒有掉落，暫時跳過這個任務
 This quest is VERY difficult to solo. Skip it if you can't find a group	這個任務單人完成非常困難，如果找不到隊伍就跳過
-This is a pre-quest for "The New Plague"	這是 "The New Plague" 的前置任務
+This is a pre-quest for "The New Plague"	|cFFFCDC00這是「新瘟疫」的前置任務|r
 This does not need to be finished now	這個現在不用做完
 You can collect plenty of these at the end of the dungeon as well	副本最後也能收集到很多
 Wait for the roleplay. -- Probably skipping this quest.	等待劇情演出。-- 這個任務大概會跳過。
@@ -33117,7 +33117,7 @@ Complete this now as you may not have a chance to finish it later	現在就完�
 Check with your group if they would like to do the quest "Chol'aruk the Ravener" (lvl 20 elite)	問一下隊友要不要做 "Chol'aruk the Ravener" 這個任務（20 級精英）
 Captain Truman is back at the start of the dungeon	Captain Truman 在副本入口那邊
 Be careful of Horde players if you are on a PVP server	如果你在 PVP 伺服器，小心部落玩家
-Approach the body of Edward Heartweaver near Rath'mael	走近 Rath'mael 旁邊 Edward Heartweaver 的屍體
+Approach the body of Edward Heartweaver near Rath'mael	走近拉斯瑪爾旁邊愛德華·織心的屍體
 Another player may have already started the event. If it is in progress, skip this step.	可能已經有別的玩家觸發了這個事件。如果正在進行中，就跳過這一步。
 All the quests are picked up inside the dungeon	所有任務都在副本裡面接
 [Cook] the [Stringy Wolf Meat] into [Charred Wolf Meat]	|T133971:0|t[烹飪] |cFFFCDC00把|r |T133970:0|t|cFF00BCD4[多汁狼肉]|r |cFFFCDC00煮成|r |T133974:0|t[炙烤狼肉]
@@ -33301,12 +33301,40 @@ Swim out into the Sea and look for the Stormscale Beastmistress. 擊殺 her and 
 Talk to Naleeia Tattermend inside the tower.	與 |cFF00FF25娜麗婭·碎補|r |cFFFCDC00對話（在塔內）|r。
 Turn in It's All Fun and Games Until...	交付任務「歡樂時光總有盡頭……」
 接受 It's All Fun and Games Until...	接受任務「歡樂時光總有盡頭……」
+Be careful! These mobs hit hard. Dark Enforcers also have an instant cast 35-40 damage ability	|cFFFCDC00小心！這些怪物傷害很高。|r|cFFFF5722黑暗執行者|r|cFFFCDC00還有瞬發的 35-40 點傷害技能|r
+Obtain the [Devout Sandals]. This gets dropped by Maleki the Pallid in Stratholme	取得 [虔誠涼鞋]，由斯坦索姆的蒼白的瑪勒基掉落
+Rexxar patrols through Desolace. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover the entire path	雷克薩會在淒涼之地巡邏，路線已標在地圖上。跟著路徑點箭頭走，確保整條路線都走過
+He is located on the upper path of The Drag	|cFFFCDC00他在拖曳道的上層通道|r
+Kill the Lake Skulker. Loot them for the [Lake Skulker Moss]	擊殺 |cFFFF5722湖潛伏者|r，拾取 |T134186:0|t[|cFF00BCD4湖潛伏者苔蘚|r]
+Rexxar patrols through Desolace. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path	|cFF00FF25雷克薩|r |cFFFCDC00會在 |cFFfa9602淒涼之地|r|cFFFCDC00 巡邏，路線已標在地圖上。跟著路徑點箭頭走，確保整條巡邏路線都走過|r
+Skip this step if you are not almost done at this point	|cFFFCDC00如果進度還差很多就跳過這一步|r
+This is a prerequisite for a dungeon quest	|cFFFCDC00這是某個副本任務的前置|r
 ]==]
 
 -- Prefix rules, tried in order after the templates: translate the
 -- instruction verb and keep the name, so a quest that is not in the
 -- id map still reads as Chinese instead of staying wholly English.
 ns.RULES = [==[
+^Enter the Eastern entrance of (.+)$	從%1的東側入口進入	0
+^Enter the Eastern instance of (.+)$	進入%1的東側副本	0
+^Enter the Western entrance of (.+)$	從%1的西側入口進入	0
+^Enter the Western instance of (.+)$	進入%1的西側副本	0
+^Enter the Northern entrance of (.+)$	從%1的北側入口進入	0
+^Enter the Northern instance of (.+)$	進入%1的北側副本	0
+^Enter the Southern entrance of (.+)$	從%1的南側入口進入	0
+^Enter the Southern instance of (.+)$	進入%1的南側副本	0
+^Enter the (.+) entrance of (.+)$	從%2的%1入口進入	0
+^Enter the (.+) instance of (.+)$	進入%2的%1副本	0
+^Enter (.+) Manor$	進入%1莊園	0
+^Perform the mountain skip to reach (.+)$	用跳山技巧前往 %1	0
+^He is located on the upper path of (.+)$	他在%1的上層通道	0
+^She is located on the upper path of (.+)$	她在%1的上層通道	0
+^This is a prerequisite for a dungeon quest$	這是某個副本任務的前置	0
+^This is a pre%-quest for (.+)$	這是 %1 的前置任務	0
+^Get the (.+) flight path if you haven't already$	如果還沒拿，去取得%1的飛行路線	0
+^Destroy any leftover (.+) you have$	把身上剩下的 %1 銷毀	0
+^Skip this step if you are not almost done at this point$	如果進度還差很多就跳過這一步	0
+^You will need (.+) and (.+) to turn in this quest$	交這個任務需要 %1 和 %2	0
 ^擊殺 (.+)%. Loot them for their (.+)$	擊殺 %1，拾取他們的 %2	0
 ^Kill (.+)%. Loot them for their (.+)$	擊殺 %1，拾取他們的 %2	0
 ^擊殺 (.+)%. Loot them for (.+)$	擊殺 %1，拾取 %2	0
@@ -35139,7 +35167,6 @@ Xanis	薩尼斯·織焰者
 Bel'dugur	守衛者貝爾杜加
 Hinott	瑟爾格·希諾特
 Apothecary Lydon	藥劑師林度恩
-Theodore	塞多蒙·克雷爾
 Lakota	拉克塔·風歌
 Bulkrek	布科雷克·怒拳
 Klannoc	克蘭諾克·馬克雷德
@@ -35946,6 +35973,29 @@ Stonewatch Falls	石堡瀑布
 Stormscale Beastmistress	風鱗馴獸女王
 The Sludge Fen	泥沼沼澤
 Thom Filch	湯姆·菲爾奇
+Karos Razok	卡洛斯·拉佐克
+Mennet Carkad	米奈特·卡加德
+Meven Korgal	邁文·考加爾
+Theodore Mont Claire	塞多蒙·克雷爾
+Wenikee Boltbucket	維妮·布特巴克
+Chol'aruk the Ravener	貪噬者丘拉魯克
+Dark Enforcer	黑暗執行者
+Dire Maul	厄運之槌
+Edward Heartweaver	愛德華·織心
+Executor Asharell	處決者阿沙瑞爾
+Ezekiel Graves	伊齊基爾·格雷夫斯
+Fuzruckle	法茲拉克
+Gur'ak	古拉克
+Lake Skulker	湖潛伏者
+Maleki the Pallid	蒼白的瑪勒基
+Morbin Lightbane	莫賓·光厄
+Stratholme	斯坦索姆
+Tawny Grisette	陶妮·格里賽特
+The Apothecarium	藥劑師協會
+The Drag	拖曳道
+Thelsamar	塞爾薩瑪
+Theodore Griffs	塞多爾·格里夫
+Vile Fin	卑鄙的魚人
 ]==]
 
 -- Short instruction fragments inside RXP_WARN / RXP_BUY spans.
@@ -45899,6 +45949,17 @@ Intact Limbs	92421:1
 Highly Toxic Strain	95216:1
 Rath'mael Slain	92422:1
 Chol'aruk's Head	97003:1
+Book of Medivh	43100:4
+Edict of Fire	43338:2
+Edict of Stone	43338:3
+Edict of Storm	43338:4
+Essence of the Whirlwind	40570:1
+Etched Phial	1195:1
+Gatehouse Shipment	97222:1
+Jade Phial	929:1
+Living Ire	14263:1
+Lost Dragonscale	65436:1
+Scourge Banner	5096:1
 ]==]
 
 ns.IDI = [==[
@@ -47077,6 +47138,24 @@ Unfilled Red Waterskin	265747
 Violet Scrying Crystal	24474
 Well Water Sample Kit	254545
 Wildmane Cleansing Totem	5416
+Amulet of Draconic Subversion	16787
+Arcane Charge	49038
+Attuned Dampener	12650
+Beacon Torch	12815
+Blackhand's Command	18987
+Cryomatic 16	49596
+Dingy Wizard Hat	49201
+Engorged Azshari Sea Sponge	49176
+Fireliminator X-21	49132
+Flag of Territorial Claim	49685
+Rapier of the Gilnean Patriots	50334
+SFG	49700
+Sanctified Flaregun	49679
+Scourge Banner	12807
+Skeleton Key Mold	14644
+Stealth Field Generator	49701
+Surveyor's Beacon	48655
+The Refleshifier	48104
 ]==]
 
 -- English zone name -> uiMapID; C_Map gives the official zhTW name.
@@ -47108,6 +47187,10 @@ Teleport: Undercity	傳送：幽暗城
 Touch of Zanzil	讚吉爾之觸
 Walk on Air	凌空步行
 Rod of Deep Dominion	深海支配之杖
+Belt of Valor	勇氣腰帶
+Devout Sandals	虔誠涼鞋
+Gauntlets of Valor	勇氣護手
+Holy Strike	聖光打擊
 ]==]
 
 ns.ZONE = [==[

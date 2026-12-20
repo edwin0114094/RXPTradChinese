@@ -787,8 +787,12 @@ end
 local function applyRules(text)
     for i = 1, #RULES do
         local rule = RULES[i]
-        local tail = text:match(rule[1])
-        if tail then
+        -- A rule may hold more than one capture; match returns them all and
+        -- the replacement refers to them as %1, %2, ...  Taking only the
+        -- first used to leave a literal "%2" on the screen.
+        local caps = { text:match(rule[1]) }
+        local tail = caps[1]
+        if tail ~= nil then
             local body = tail
             if rule[3] then
                 local spans = fragmentPass(tail, nil, nil, {})
@@ -807,8 +811,15 @@ local function applyRules(text)
                 end
                 body = tw or spans
             end
-            -- the replacement holds %1 for the tail; escape the tail's own %
-            local out = rule[2]:gsub("%%1", (body:gsub("%%", "%%%%")))
+            -- %1 is the tail (resolved above when the rule asks for it), the
+            -- rest go in as captured.  A function replacement is taken
+            -- literally, so a capture's own % needs no escaping here.
+            caps[1] = body
+            local out = rule[2]:gsub("%%(%d)", function(d)
+                local c = caps[tonumber(d)]
+                if c == nil then return "%" .. d end
+                return tostring(c)
+            end)
             return out
         end
     end
@@ -1051,6 +1062,15 @@ local function lookupBracket(name)
         local tw = official("Q", id)
         if tw and tw ~= "" then return tw end
     end
+    -- A bracket is just as often a quest OBJECTIVE -- "Loot them for the
+    -- [Hardened Tumor]" is objective 3 of quest 451, and the client has its
+    -- Taiwan wording. Leaving IDO out of here left those in English even
+    -- though the id was already on file.
+    id = IDO[name]
+    if id then
+        local tw = official("O", id)
+        if tw and tw ~= "" then return tw end
+    end
     return BRACKET[name]
 end
 
@@ -1074,7 +1094,10 @@ local function bracketNames(s)
         local base, suffix = core:match("^(.-)%s*(%b())$")
         if base and base ~= "" then
             tw = lookup(base)
-            if tw then return "[" .. pre .. tw .. " " .. suffix .. post .. "]" end
+            if tw then
+                suffix = suffix:gsub("^%(Rank (%d+)%)$", "（等級 %1）")
+                return "[" .. pre .. tw .. suffix .. post .. "]"
+            end
         end
 
         -- Not in any table.  A word-by-word sweep is allowed here only if it
