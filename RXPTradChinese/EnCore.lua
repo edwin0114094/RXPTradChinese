@@ -106,7 +106,14 @@ local function buildIndex(map)
         end
     end
     for _, list in pairs(idx) do
-        table.sort(list, function(a, b) return #a > #b end)   -- longest first
+        -- Longest first, then alphabetically.  Length alone is not a total
+        -- order and table.sort is not stable, so two names of the same length
+        -- came out in whichever order the hash happened to give -- the same
+        -- line could then translate differently from one login to the next.
+        table.sort(list, function(a, b)
+            if #a ~= #b then return #a > #b end
+            return a < b
+        end)
     end
     return idx
 end
@@ -589,7 +596,10 @@ local function buildSweep()
     add(NAMES2)
     add(ZONEEN)
     for _, list in pairs(sweepIdx) do
-        table.sort(list, function(a, b) return #a > #b end)
+        table.sort(list, function(a, b)          -- see buildIndex
+            if #a ~= #b then return #a > #b end
+            return a < b
+        end)
     end
 end
 
@@ -682,7 +692,10 @@ local function buildNameFix()
         list[#list + 1] = cn
     end
     for _, list in pairs(nfixIdx) do
-        table.sort(list, function(a, b) return #a > #b end)
+        table.sort(list, function(a, b)   -- total order; see buildIndex
+            if #a ~= #b then return #a > #b end
+            return a < b
+        end)
     end
 end
 
@@ -1136,7 +1149,9 @@ local function reBracket(english, translated)
             local base, suffix = source:match("^(.-)%s*(%b())$")
             if base and base ~= "" then
                 local t = lookupBracket(base)
-                if t then tw = t .. " " .. suffix end
+                if t then
+                    tw = t .. (suffix:gsub("^%(Rank (%d+)%)$", "（等級 %1）"))
+                end
             end
         end
         if tw then return "[" .. tw .. "]" end

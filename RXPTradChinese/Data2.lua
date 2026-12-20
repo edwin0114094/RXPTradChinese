@@ -33309,6 +33309,8 @@ Kill the Lake Skulker. Loot them for the [Lake Skulker Moss]	擊殺 |cFFFF5722�
 Rexxar patrols through Desolace. His patrol path is marked on the map. Follow the waypoint arrow to ensure you cover his entire patrol path	|cFF00FF25雷克薩|r |cFFFCDC00會在 |cFFfa9602淒涼之地|r|cFFFCDC00 巡邏，路線已標在地圖上。跟著路徑點箭頭走，確保整條巡邏路線都走過|r
 Skip this step if you are not almost done at this point	|cFFFCDC00如果進度還差很多就跳過這一步|r
 This is a prerequisite for a dungeon quest	|cFFFCDC00這是某個副本任務的前置|r
+Dire Maul Key	厄運之槌鑰匙
+Dire Maul Tribute Run	厄運之槌貢品路線
 ]==]
 
 -- Prefix rules, tried in order after the templates: translate the
@@ -46037,7 +46039,6 @@ Rune of Quick Strike	208778
 Smoldering Wand	5208
 Scimitar	2027
 Stringy Vulture Meat	729
-Murloc Eye	730
 Goretusk Snout	731
 Okra	732
 Goretusk Liver	723
@@ -46089,7 +46090,6 @@ Medium Quiver	11362
 Longsword	923
 Tome of Valor	6776
 An Unsent Letter	2874
-Murloc Fin	1468
 Skinning Knife	7005
 Murloc Eyes	730
 Cask of Merlot	1941
@@ -46098,7 +46098,6 @@ Moonwell Water Tube	14339
 Blackwood Grain Sample	12342
 Skin of Sweet Rum	1939
 Hops	1274
-Lean Wolf Flank	1015
 Mild Spices	2678
 Stormwind Seasoning Herbs	2665
 Bottle of Moonshine	1942
@@ -46187,7 +46186,6 @@ Hammer	2028
 Abandoned Snapjaw Egg	208682
 Thieves' Tools	5060
 Tazan's Key	7208
-Grimoire of Sacrifice (Rank 1)	16351
 Grimoire of Firebolt (Rank 3)	16316
 Reinforced Bow	3026
 Battle Axe	926
@@ -46235,7 +46233,6 @@ Dalson Outhouse Key	12738
 Dalson Cabinet Key	12739
 Bristleback Attack Plans	4850
 Tender Strider Meat	33009
-Prospector's Pick	4702
 Tainted Arcane Sliver	20483
 Grimoire of Firebolt Rank 2	16302
 Incriminating Documents	20765
@@ -46252,7 +46249,6 @@ Tranquillien Flamberge	28164
 Crunchy Spider Leg	22644
 Tranquillien Defender's Girdle	28162
 Batskin Belt	28158
-Rotting Heart	22641
 Spinal Dust	22642
 The Lady's Necklace	22597
 Grimoire of Sacrifice	16351
@@ -46277,7 +46273,6 @@ Grimoire of Lash of Pain (Rank 2): 0/1	16368
 Runed Scroll	10621
 Harvester's Head	5138
 Bronze Tube	4371
-Gooey Spider Leg	2251
 An Old History Book	2794
 Silk Cloth	4306
 White Punch Card	9279
@@ -46293,7 +46288,6 @@ Pamela's Doll's Right Side	12888
 Blood Elf Plans	24414
 Red Snapper	23614
 Faintly Glowing Crystal	23678
-Grimoire of Blood Pact (Rank 1)	16321
 Giant Mace	1197
 Light Shot	2516
 Unlit Torch	190307
@@ -46330,7 +46324,6 @@ Large Bore Blunderbuss	3023
 Rethban Ore	2798
 Anti-Venom	6452
 Fine Longbow	11304
-Grimoire of Firebolt (Rank 3) (Rank 1)	16316
 Maul	924
 Samophlange Manual Page	11148
 Samophlange Manual Cover	11147

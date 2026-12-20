@@ -237,7 +237,10 @@ function buildFixTable()
     end
     for from, to in pairs(OVERRIDE) do addFix(from, to) end
     for _, list in pairs(fixByFirst) do
-        table.sort(list, function(a, b) return #a > #b end)
+        table.sort(list, function(a, b)   -- total order; see buildIndex
+            if #a ~= #b then return #a > #b end
+            return a < b
+        end)
     end
 end
 

@@ -2,7 +2,7 @@
 ## Title: RXP 繁體化 (顯示轉換)
 ## Notes: 把 RestedXP 攻略插件顯示的簡體中文與英文轉成繁體中文，專有名詞取自台服官方譯名
 ## Author: edwin0114094
-## Version: 4.8.0
+## Version: 4.8.1
 ## Dependencies: RXPGuides
 ## SavedVariables: RXPTC_Errors, RXPTC_Npc, RXPTC_Official, RXPTC_Harvest, RXPTC_MapNames, RXPTC_MapNamesVersion, RXPTC_UnknownPlaces
 
