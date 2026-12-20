@@ -405,15 +405,19 @@ SlashCmdList["RXPTC"] = function(msg)
     local c = ns.EnCounts or {}
     local s = ns.EnStats or {}
     say(("簡繁字典：單字 %d、台灣變體 %d、詞組 %d"):format(nChars, nTw, nPhrases))
-    say(("英翻中：選單 %d、句型 %d、NPC譯名 %d、片段 %d"):format(
-        c.menu or 0, c.tpl or 0, c.names or 0, c.frag or 0))
+    say(("英翻中：整句 %d、選單 %d、句型規則 %d、括號 %d"):format(
+        (c.plain or 0) + (c.fixed or 0), c.menu or 0, c.rules or 0,
+        c.bracket or 0))
+    say(("名稱：NPC譯名 %d、備援名稱 %d、國台譯名修正 %d"):format(
+        c.names or 0, c.names2 or 0, c.namefix or 0))
     say(("官方譯名來源：任務 %d、目標 %d、道具 %d、地名 %d"):format(
         c.quest or 0, c.objective or 0, c.item or 0, c.zone or 0))
     say(("掛鉤：步驟 %s｜選單 %s｜攻略名 %s｜標題 %s"):format(
         hooked.steps and "OK" or "未掛", hooked.menu and "OK" or "未掛",
         hooked.name and "OK" or "未掛", hooked.header and "OK" or "未掛"))
-    say(("本次已翻譯：選單 %d、句型 %d、片段 %d、未命中 %d"):format(
-        s.menu or 0, s.tpl or 0, s.frag or 0, s.none or 0))
+    say(("本次已翻譯：整句 %d、選單 %d、句型規則 %d、未命中 %d"):format(
+        (s.plain or 0) + (s.fixed or 0), s.menu or 0, s.rule or 0,
+        s.none or 0))
     say("測試：无限指南 22-30级  ->  " .. convert("无限指南 22-30级"))
     say("指令：/rxptc <文字>｜harvest｜export｜reset｜errors｜places｜places export｜forget")
 end
