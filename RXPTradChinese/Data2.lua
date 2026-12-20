@@ -7297,7 +7297,7 @@ Kill Lieutenant Stonebrew as he spawns. Loot him for [Rune of Endless Rage]	擊�
 Use the [Rune of Endless Rage] to train [Endless Rage]	|cFFFCDC00使用|r [|cFF00FF25無盡怒氣符文|r] |cFFFCDC00來學習|r [無盡怒氣]
 Kill Sunscale Scytheclaws. Loot them for their Horns and Feathers	擊殺 |cFFFF5722赤鱗鐮爪龍|r。拾取他們的 |cFF00BCD4龍角|r 和 |cFF00BCD4亂羽|r
 Be careful as they cast [Thrash] (Charges 2 extra attacks every 10 seconds)	|cFFFCDC00小心，它們會施放|r [痛擊]|cFFFCDC00(每 10 秒會額外增加 2 次攻擊次數)|r
-Loot the Stolen Silver on the ground	拾取地上的|cFFDB2EEF[DEPRECATED] 被偷走的銀幣|r
+Loot the Stolen Silver on the ground	拾取地上的|cFFDB2EEF被偷走的銀幣|r
 Collect Laden Mushrooms around The Stagnant Oasis	在死水綠洲周圍收集 |cFF00BCD4飽滿的蘑菇|r
 Click the Bubbling Fissure underwater	在水下點擊 |cFFDB2EEF氣泡裂隙|r
 Kill Kolkar. Loot them for a [Kolkar Booty Key]	擊殺|cFFFF5722科卡爾|r，從它們身上拾取[|cFF00BCD4科卡爾寶箱鑰匙|r]
@@ -7338,7 +7338,7 @@ Turn in Lost in Battle	交任務在戰鬥中失蹤
 Turn in The Stagnant Oasis	交任務 死水綠洲
 Accept Altered Beings	接受任務變異的生物
 Turn in The Angry Scytheclaws	交任務 在迅猛龍的巢穴裡
-Accept Jorn Skyseer	接受任務 [DEPRECATED in 4.x] 喬恩·星眼
+Accept Jorn Skyseer	接受任務 喬恩·星眼
 Turn in Stolen Silver	交任務 被偷走的銀幣
 Delete any leftover [Sunscale Feathers] you still have	|cFFFCDC00刪除你仍然留著的任何|r [赤鱗迅猛龍的羽毛] |cFFFCDC00|r
 Talk to Uthrok. Buy a [Medium Quiver] from him	|cFF0E8312與|r |cFF00FF25阿瑟羅克|r|cFF0E8312對話. |r從他那裡購買 1 個 |cFF0E8312[中型箭袋]|r
@@ -33120,7 +33120,7 @@ Be careful of Horde players if you are on a PVP server	如果你在 PVP 伺服�
 Approach the body of Edward Heartweaver near Rath'mael	走近 Rath'mael 旁邊 Edward Heartweaver 的屍體
 Another player may have already started the event. If it is in progress, skip this step.	可能已經有別的玩家觸發了這個事件。如果正在進行中，就跳過這一步。
 All the quests are picked up inside the dungeon	所有任務都在副本裡面接
-[Cook] the [Stringy Wolf Meat] into [Charred Wolf Meat]	用 [Cook] 把 [Stringy Wolf Meat] 煮成 [Charred Wolf Meat]
+[Cook] the [Stringy Wolf Meat] into [Charred Wolf Meat]	|T133971:0|t[烹飪] |cFFFCDC00把|r |T133970:0|t|cFF00BCD4[多汁狼肉]|r |cFFFCDC00煮成|r |T133974:0|t[炙烤狼肉]
 Use [Read Ley Line] near a ley line to gain [Attuned].	在地脈旁使用 [Read Ley Line] 以獲得 [Attuned]。
 Use [Read Ley Line] near the ley line to gain [Attuned].	在地脈旁使用 [Read Ley Line] 以獲得 [Attuned]。
 Use [Skysight] near an Elemental Convergence to gain [Charged].	在元素交匯處旁使用 [Skysight] 以獲得 [Charged]。
@@ -33172,14 +33172,14 @@ Use the [Gatehouse Shipment] in front of the Gatehouse Door upstairs	在樓上�
 Use the [Well Water Sample Kit] at the Jansen Stead well	在詹森農場的水井使用 [Well Water Sample Kit]
 Use the [Well Water Sample Kit] at the Molsen Farm well	在莫爾森農場的水井使用 [Well Water Sample Kit]
 You MUST complete this quest to unlock [Poisons].	你必須完成這個任務才能解鎖 [Poisons]。
-Abandon Murloc Gills if you did not finish it	如果沒做完，放棄 Murloc Gills
+Abandon Murloc Gills if you did not finish it	如果沒做完就放棄任務「魚人鰓」
 Abandon Red Leather Bandanas if you did not finish it	如果沒做完，放棄 Red Leather Bandanas
 As soon as you enter Undercity you will be automatically PVP flagged, becoming attackable by Horde	一進幽暗城就會自動標記 PVP，部落玩家可以攻擊你
 Be careful of high level Lions, Bears, Spiders or Murlocs as you run over	跑過去的路上小心高等的獅子、熊、蜘蛛和魚人
 NOTE: You may encounter higher level Lions and Bears on the way to the Hillsbrad Fields	注意：前往希爾斯布萊德農場的路上可能會遇到等級較高的獅子和熊
-Buy 400 [Rough Arrows] and 1000 [Sharp Arrows]	購買 400 個 [Rough Arrows] 和 1000 個 [Sharp Arrows]
+Buy 400 [Rough Arrows] and 1000 [Sharp Arrows]	|cFF0E8312購買|r 400 |T132382:0|t[粗糙的箭] 和 1000 |T132382:0|t[尖銳的箭]
 Buy 5 [Ice Cold Milk], or 10 if you can afford them	購買 5 瓶 [Ice Cold Milk]，錢夠的話買 10 瓶
-Buy 6 stacks of [Sharp Arrows] and destroy any remaining [Rough Arrows]	購買 6 組 [Sharp Arrows]，並把剩下的 [Rough Arrows] 丟掉
+Buy 6 stacks of [Sharp Arrows] and destroy any remaining [Rough Arrows]	|cFF0E8312購買 6 組|r |T132382:0|t[尖銳的箭] |cFF0E8312並把剩下的|r |T132382:0|t[粗糙的箭] |cFF0E8312丟掉|r
 Buy a [Heavy Recurve Bow] from him. If you can afford to, buy a [Reinforced Bow] and a [Medium Quiver] as well	向他購買 [Heavy Recurve Bow]。錢夠的話，順便買 [Reinforced Bow] 和 [Medium Quiver]
 Buy the [Balanced Throwing Daggers]	購買 [Balanced Throwing Daggers]
 Click here for a video guide on how to enter the Ruins of Lordaeron dungeon	點這裡看如何進入羅德隆廢墟副本的影片教學
@@ -33189,8 +33189,8 @@ Click the Treaty of Understanding	點擊諒解條約
 Click the green Kobold Tracks on the ground	點擊地上綠色的狗頭人足跡
 Climb the mountain, then walk down past the jagged pattern until your zone changes to the Wetlands	爬上山，然後沿著鋸齒狀的地形往下走，直到區域變成濕地
 Cross the bridge	過橋
-Delete the [Small Throwing Knife] from your bags, as it is no longer needed	把背包裡的 [Small Throwing Knife] 丟掉，已經用不到了
-Delete [Gyromast's Key] from your bags, as it's no longer needed	把背包裡的 [Gyromast's Key] 丟掉，已經用不到了
+Delete the [Small Throwing Knife] from your bags, as it is no longer needed	|cFFFCDC00把揹包裡的|r |T135426:0|t[小型投擲刀] |cFFFCDC00丟掉，已經用不到了|r
+Delete [Gyromast's Key] from your bags, as it's no longer needed	把揹包裡的 |T134459:0|t[吉羅莫斯特的鑰匙] 丟掉，已經用不到了
 Die and respawn at the Auberdine graveyard	死亡後在奧伯丁的墓地復活
 Do not use [Walk on Air] while walking or jumping off the tower. Save it until you reach the mountain.	走路或從塔上跳下來時不要用 [Walk on Air]，留到抵達山上再用。
 Jump and use [Walk on Air] to glide down to Falaath Village.	跳下去並使用 [Walk on Air] 滑翔到法拉斯村。
@@ -33260,7 +33260,7 @@ Run back into the Barrens	跑回貧瘠之地
 Set your hearthstone to Lakeshire	把爐石設到湖畔鎮
 She Nets and Poisons. Skip this step if you are unable to kill her	她會撒網並下毒。打不贏就跳過這一步
 She patrols around in the Trade Quarter	她在貿易區一帶巡邏
-Swim out into the Sea and look for the Stormscale Beastmistress. Kill her and loot for her [Rod of Deep Dominion]	游進海裡尋找風鱗馴獸女王，擊殺她並拾取 [Rod of Deep Dominion]
+Swim out into the Sea and look for the Stormscale Beastmistress. Kill her and loot for her [Rod of Deep Dominion]	遊進海裡尋找 |cFFFF5722風鱗馴獸女王|r，擊殺她並拾取 |T134924:0|t[|cFF00BCD4深海支配之杖|r]
 Take the boat to Southshore	搭船前往南海鎮
 Take the spiral staircase	走螺旋梯
 Take the stairs to Hyusaa Quickbreeze	走樓梯前往 Hyusaa Quickbreeze
@@ -33278,12 +33278,104 @@ Use the /sit emote next to the campfire and sit still for 1 minute to complete t
 Use the [Bloodied Insignia] to start the quest	使用 [Bloodied Insignia] 來開啟任務
 Your [Cooking] skill must be 10 for the turn in at Darkshore for [Strider Meat]	[Cooking] 技能要到 10 才能在黑海岸交掉 [Strider Meat]
 Kill the Moonkin Oracle inside the cave	擊殺洞穴裡的月人先知
+Exit BFD	離開黑暗深淵
+Exit RFK	離開剃刀沼澤
+Exit SFK	離開影牙城堡
+Exit WC	離開哀嚎洞穴
+Exit the dungeon	離開副本
+Loot the Alien Egg on the ground	拾取地上的異型卵
+Open the Document Chest inside the big tent. Loot it for Secret Note #2	打開大帳篷裡的文件箱，拾取密令 #2
+Open the Document Chest inside the tent on the eastern plateau. Loot it for Secret Note #3	打開東側高地帳篷裡的文件箱，拾取密令 #3
+Skip this if you are unable to kill him	打不贏他就跳過這一步
+Skip this step if you cannot obtain them all	如果沒辦法全部湊齊就跳過這一步
+This quest was nerfed in TBC. No adds will spawn	這個任務在 TBC 被削弱了，不會再有增援出現
+/cancelaura Mark of Akir	/cancelaura Mark of Akir
+Copy paste this macro inside Blackfathom Deeps to ghetto Hearth back to Splintertree Post	在黑暗深淵裡貼上這個巨集，可以土法煉鋼傳回碎木崗哨
+Abandon Oh Brother. . .	放棄任務「喔，兄弟……」
+Buy the remaining [Shredder Operating Manual Pages] from the Auction House if they're available	|cFF0E8312如果拍賣場有的話，把剩下的|r |T134332:0|t[伐木機操作手冊書頁] |cFF0E8312買齊|r
+Cast [Tame Beast] on a Elder Ashenvale Bear. Attack mobs with it to learn [Claw (Rank 4)]	|cFFFCDC00對|r |cFFFF5722灰谷長者熊|r |cFFFCDC00施放|r |T132164:0|t[馴獸術]|cFFFCDC00，然後用牠攻擊怪物來學會|r |T132140:0|t[爪擊 (等級 4)]
+Combine them into [Shredder Operating Manuals]	|cFFFCDC00把它們合成|r |T133677:0|t|cFF00BCD4[伐木機操作手冊]|r
+Delete your remaining [Sapphire of Aku'Mai] as they're no longer needed	|cFFFCDC00把剩下的|r |T134133:0|t|cFF00BCD4[阿庫麥爾藍寶石]|r |cFFFCDC00丟掉，已經用不到了|r
+Optionally talk to Je'neu Sancrea back at Zoram'gar Outpost to get another BFD follow-up quest	|cFFFCDC00想做的話，可以回佐拉姆加前哨站找|r |cFF00FF25耶努薩克雷|r |cFFFCDC00接另一個黑暗深淵的後續任務|r
+Swim out into the Sea and look for the Stormscale Beastmistress. 擊殺 her and loot for her [Rod of Deep Dominion]	遊進海裡尋找 |cFFFF5722風鱗馴獸女王|r，擊殺她並拾取 |T134924:0|t[|cFF00BCD4深海支配之杖|r]
+Talk to Naleeia Tattermend inside the tower.	與 |cFF00FF25娜麗婭·碎補|r |cFFFCDC00對話（在塔內）|r。
+Turn in It's All Fun and Games Until...	交付任務「歡樂時光總有盡頭……」
+接受 It's All Fun and Games Until...	接受任務「歡樂時光總有盡頭……」
 ]==]
 
 -- Prefix rules, tried in order after the templates: translate the
 -- instruction verb and keep the name, so a quest that is not in the
 -- id map still reads as Chinese instead of staying wholly English.
 ns.RULES = [==[
+^擊殺 (.+)%. Loot them for their (.+)$	擊殺 %1，拾取他們的 %2	0
+^Kill (.+)%. Loot them for their (.+)$	擊殺 %1，拾取他們的 %2	0
+^擊殺 (.+)%. Loot them for (.+)$	擊殺 %1，拾取 %2	0
+^擊殺 (.+)%. Loot him for (.+)$	擊殺 %1，拾取 %2	0
+^擊殺 (.+)%. Loot her for (.+)$	擊殺 %1，拾取 %2	0
+^Delete your remaining (.+) as they're no longer needed$	把剩下的 %1 丟掉，已經用不到了	0
+^Delete your remaining (.+) as they are no longer needed$	把剩下的 %1 丟掉，已經用不到了	0
+^Delete the (.+) from your bags, as it is no longer needed$	把揹包裡的 %1 丟掉，已經用不到了	0
+^Buy the remaining (.+) from the Auction House if they're available$	如果拍賣場有的話，把剩下的 %1 買齊	0
+^Buy the remaining (.+) from the Auction House$	在拍賣場買齊剩下的 %1	0
+^Cast (%[.-%]) on an? (.+)%. Attack mobs with it to learn (%[.-%])$	對%2施放 %1，然後用它攻擊怪物來學會 %3	0
+^Cast (%[.-%]) on an? (.+) to tame it$	對%2施放 %1 來馴服牠	0
+^Optionally talk to (.+) back at (.+) to get another (.+) follow%-up quest$	想做的話，可以回 %2 找 %1 接另一個 %3 的後續任務	0
+^Optionally talk to (.+) to get another (.+) follow%-up quest$	想做的話，可以找 %1 接另一個 %2 的後續任務	0
+^Abandon (.+) if you did not finish it$	如果沒做完就放棄任務 %1	0
+^Abandon (.+) if you didn't finish it$	如果沒做完就放棄任務 %1	0
+^Buy (%d+) stacks of (.+) and destroy any remaining (.+)$	購買 %1 組 %2，並把剩下的 %3 丟掉	0
+^Buy (%d+) (%[.-%]) and (%d+) (%[.-%])$	購買 %1 個 %2 和 %3 個 %4	0
+^Talk to (.+) downstairs in the crypt$	與地穴樓下的%1 對話	0
+^Travel toward (.+) downstairs in the crypt$	朝地穴樓下的%1 前進	0
+^Travel to (.+) downstairs in the crypt$	前往地穴樓下的%1	0
+^Return to (.+) downstairs in the crypt$	回到地穴樓下的%1 那裡	0
+^Talk to (.+) inside the tower$	與塔內的%1 對話	0
+^Travel toward (.+) inside the tower$	朝塔內的%1 前進	0
+^Travel to (.+) inside the tower$	前往塔內的%1	0
+^Return to (.+) inside the tower$	回到塔內的%1 那裡	0
+^Talk to (.+) atop the tower$	與塔頂的%1 對話	0
+^Travel toward (.+) atop the tower$	朝塔頂的%1 前進	0
+^Travel to (.+) atop the tower$	前往塔頂的%1	0
+^Return to (.+) atop the tower$	回到塔頂的%1 那裡	0
+^Talk to (.+) in the house$	與屋內的%1 對話	0
+^Travel toward (.+) in the house$	朝屋內的%1 前進	0
+^Travel to (.+) in the house$	前往屋內的%1	0
+^Return to (.+) in the house$	回到屋內的%1 那裡	0
+^Talk to (.+) in the barn$	與穀倉裡的%1 對話	0
+^Travel toward (.+) in the barn$	朝穀倉裡的%1 前進	0
+^Travel to (.+) in the barn$	前往穀倉裡的%1	0
+^Return to (.+) in the barn$	回到穀倉裡的%1 那裡	0
+^Talk to (.+) in the inn$	與旅店裡的%1 對話	0
+^Travel toward (.+) in the inn$	朝旅店裡的%1 前進	0
+^Travel to (.+) in the inn$	前往旅店裡的%1	0
+^Return to (.+) in the inn$	回到旅店裡的%1 那裡	0
+^Talk to (.+) in the tent$	與帳篷裡的%1 對話	0
+^Travel toward (.+) in the tent$	朝帳篷裡的%1 前進	0
+^Travel to (.+) in the tent$	前往帳篷裡的%1	0
+^Return to (.+) in the tent$	回到帳篷裡的%1 那裡	0
+^Talk to (.+) upstairs$	與樓上的%1 對話	0
+^Travel toward (.+) upstairs$	朝樓上的%1 前進	0
+^Travel to (.+) upstairs$	前往樓上的%1	0
+^Return to (.+) upstairs$	回到樓上的%1 那裡	0
+^Talk to (.+) downstairs$	與樓下的%1 對話	0
+^Travel toward (.+) downstairs$	朝樓下的%1 前進	0
+^Travel to (.+) downstairs$	前往樓下的%1	0
+^Return to (.+) downstairs$	回到樓下的%1 那裡	0
+^Talk to (.+) outside$	與外面的%1 對話	0
+^Travel toward (.+) outside$	朝外面的%1 前進	0
+^Travel to (.+) outside$	前往外面的%1	0
+^Return to (.+) outside$	回到外面的%1 那裡	0
+^Travel up the ramps? toward (.+)$	沿坡道朝 %1 前進	0
+^Take the stairs to (.+)$	走樓梯前往 %1	0
+^Exit (%a[%a ]-) Mine$	離開%1礦洞	0
+^Exit the dungeon$	離開副本	0
+^Exit the (.+) building$	離開%1大樓	0
+^Skip this step if you cannot obtain them all$	如果沒辦法全部湊齊就跳過這一步	0
+^Skip this if you are unable to kill him$	打不贏他就跳過這一步	0
+^Skip this if you are unable to kill her$	打不贏她就跳過這一步	0
+^This quest was nerfed in TBC%. No adds will spawn$	這個任務在 TBC 被削弱了，不會再有增援出現	0
+^Combine them into (.+)$	把它們合成 %1	0
+^Captain Truman is back at the start of the dungeon$	杜魯曼上尉在副本入口那邊	0
 ^I just leveled up to (%d+)$	我剛剛升到了 %1 級	0
 ^There's a new addon version %((.-)%) available$	有新的插件版本 (%1) 可用	0
 ^There's a new version %((.-)%) available for (.-)$	%1 有新版本 (%2) 可用	0
@@ -35822,6 +35914,38 @@ Alessandro Luca	奧雷薩多·盧卡
 Raleigh	拉林夫·安迪恩
 Faranell	藥劑大師法拉尼爾
 Zikkel	茲科爾
+Afadra Dunwall	阿法德拉·鄧瓦
+Al'Aketh	阿拉凱斯
+Al'Aketh Guardian	阿拉凱斯守衛
+Al'Aketh Guardians	阿拉凱斯守衛
+Al'Akeths	阿拉凱斯
+Alien Egg	異型卵
+Antelariaa Cloudgaze	安特拉莉亞·望雲
+Archmage Ansirem Runeweaver	大法師安希瑞姆·符文編織者
+Baron Anvillaxx	男爵安維拉克斯
+Belandiel Farflight	貝蘭迪爾·遠翔
+Captain Truman	杜魯曼上尉
+Crumpled Paper	皺紙
+Document Chest	文件箱
+Durgen Dirgehammer	杜爾根·輓歌錘
+Elemental Convergence	元素匯聚點
+Falaath Village	法拉斯村
+Faldrim Anvilmar	法德林·安威瑪爾
+Geosculptor Yip	塑地者伊普
+Ghostly Attendant	幽魂侍從
+Helene Peltskinner	海琳·剝皮者
+Hyusaa Quickbreeze	修薩·疾風
+Isaac Chan	艾薩克·陳
+Jason Mathers	傑森·馬瑟斯
+Lee Brown	李·布朗
+Nimsy	尼姆希
+Ozwin Ironsprocket	歐茲溫·鐵齒輪
+Rath'mael	拉斯瑪爾
+Secret Note	密令
+Stonewatch Falls	石堡瀑布
+Stormscale Beastmistress	風鱗馴獸女王
+The Sludge Fen	泥沼沼澤
+Thom Filch	湯姆·菲爾奇
 ]==]
 
 -- Short instruction fragments inside RXP_WARN / RXP_BUY spans.
@@ -46916,9 +47040,76 @@ Blisterweed	281300
 Snufflenose Command Stick	6684
 Snufflenose Owner's Manual	5897
 Crate With Holes	5880
+Amethyst Phial	18152
+Apprentice's Herb Pouch	277113
+Apprentice's Mining Pack	277115
+Apprentice's Skinning Satchel	277114
+Ashtongue Cowl	31946
+Banner of Provocation	21986
+Bastard Sword	1194
+Brazier of Beckoning	22049
+Cenarion Lunardust	15710
+Crystal Phial	5185
+Draught of Water Breathing	5996
+Empty Brown Waterskin	7766
+Empty Cleansing Bowl	12346
+Empty Red Waterskin	7768
+Executor's Motivator	286176
+Extra-Dimensional Ghost Revealer	22115
+Fire Sapta	6636
+Gnarlpine Necklace	8049
+Hissing Serum	281327
+Horn of Awakening	13536
+Kobold Tracking Kit	247970
+Lean Wolf Flanks	1015
+Lord Valthalak's Amulet	22048
+Murloc Fins	1468
+Oronok's Boar Whistle	30462
+Picks	4702
+Prospector's Picks	4702
+Rat Catcher's Flute	17117
+Sathrah's Sacrifice	8155
+Shortsword	2131
+Taming Rod	267272
+Totem of Spirits	30094
+Tourmaline Phial	5621
+Unfilled Red Waterskin	265747
+Violet Scrying Crystal	24474
+Well Water Sample Kit	254545
+Wildmane Cleansing Totem	5416
 ]==]
 
 -- English zone name -> uiMapID; C_Map gives the official zhTW name.
+ns.BRACKET = [==[
+Attuned	共鳴
+Bite	撕咬
+Charged	充能
+Claw	爪擊
+Cook	烹飪
+Cooking	烹飪
+First Aid	急救
+Fishing	釣魚
+Grimoire of Sacrifice	獻祭魔典
+Growl	低吼
+Lightning Bolt	閃電箭
+Lightning Bolts	閃電箭
+Lockpicking	開鎖
+Mark of Akir	阿基爾的印記
+Ravage	蹂躪
+Read Ley Line	解讀地脈
+Skysight	天空視界
+Tame Beast	馴獸術
+Teleport: Darnassus	傳送：達納蘇斯
+Teleport: Ironforge	傳送：鐵爐堡
+Teleport: Orgrimmar	傳送：奧格瑪
+Teleport: Stormwind	傳送：暴風城
+Teleport: Thunder Bluff	傳送：雷霆崖
+Teleport: Undercity	傳送：幽暗城
+Touch of Zanzil	讚吉爾之觸
+Walk on Air	凌空步行
+Rod of Deep Dominion	深海支配之杖
+]==]
+
 ns.ZONE = [==[
 Burning Steppes	36
 Winterspring	83

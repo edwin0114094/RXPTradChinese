@@ -35,6 +35,10 @@ local NPCID = {}
 local NAMEFIX, NAMEFIXS = {}, {}
 local RULES = {}   -- ordered: { pattern, replacement, resolveTail }
 local IDQ, IDO, IDI, ZONE = {}, {}, {}, {}
+-- Names that appear in [square brackets] but that no id table can answer:
+-- spells, professions and quest-item objects are not items, so the client has
+-- no name to give for them.  Taiwan wording, kept by hand.
+local BRACKET = {}
 
 local function loadTSV(blob, target, asNumber)
     local n = 0
@@ -76,12 +80,14 @@ local nIdq   = loadTSV(ns.IDQ,   IDQ)
 local nIdo   = loadTSV(ns.IDO,   IDO)          -- value looks like "840:2"
 local nIdi   = loadTSV(ns.IDI,   IDI)
 local nZone  = loadTSV(ns.ZONE,  ZONE)
+local nBrack = loadTSV(ns.BRACKET, BRACKET)
 
 ns.TPL, ns.MENU, ns.FIXED, ns.PLAIN = nil, nil, nil, nil
 ns.NAMES, ns.NAMES2, ns.FRAG, ns.ZONEEN, ns.NPCID = nil, nil, nil, nil, nil
 ns.NAMEFIX, ns.NAMEFIXS = nil, nil
 ns.RULES = nil
 ns.IDQ, ns.IDO, ns.IDI, ns.ZONE = nil, nil, nil, nil
+ns.BRACKET = nil
 
 ----------------------------------------------------------------------
 -- first-word index, so a cold string does not scan every known name
@@ -609,10 +615,25 @@ local function sweepEnglish(text)
             else
                 out[#out + 1] = "|"; i = i + 1
             end
+        elseif c == "[" then
+            -- A name in square brackets is something the player has to find in
+            -- their bags, spellbook or quest log, so it is resolved as a whole
+            -- by bracketNames or left in English.  Swept word by word it comes
+            -- out as "[Charred 狼 肉]", which matches nothing anywhere and is
+            -- worse than the untouched English name.
+            local e = text:find("]", i + 1, true)
+            if e then out[#out + 1] = text:sub(i, e); i = e + 1
+            else out[#out + 1] = text:sub(i); break end
         else
             local ws, we = text:find("[%a']+", i)
             if not ws then out[#out + 1] = text:sub(i); break end
+            -- Stop at whichever comes first, markup or an opening bracket, and
+            -- hand control back to the top so that character's own branch
+            -- takes it.  Without the bracket in here the scan walks straight
+            -- past "[" and starts swapping the words inside it.
             local brace = text:find("|", i, true)
+            local brak = text:find("[", i, true)
+            if brak and (not brace or brak < brace) then brace = brak end
             if brace and brace < ws then
                 out[#out + 1] = text:sub(i, brace - 1); i = brace
             else
@@ -846,6 +867,18 @@ local function translateEnglish(text)
         return whole, "menu"
     end
 
+    -- Everything from here on goes through patterns anchored with (.+), which
+    -- swallow a trailing full stop into the captured name -- "^Talk to (.+)$"
+    -- captures "Belandiel Farflight." and the name lookup then misses, so the
+    -- line came out as "與 Belandiel Farflight. 對話".  Peel the stop off and
+    -- put a Chinese one back.  The exact tables above have already had their
+    -- turn at the line as written, and an ellipsis is left alone.
+    local nodot = text:match("^(.-[^%.%s])%.$")
+    if nodot and not text:find("%.%.%.$") then
+        local inner, howInner = translateEnglish(nodot)
+        if howInner ~= "none" then return inner .. "。", howInner end
+    end
+
     local key, names, warns, textures, picked = normalise(text)
     local generic = key:gsub("{([QOI])%d+:?%d*}", "{%1}")
 
@@ -1007,20 +1040,83 @@ end
 -- that could also be a place.  Ask the client for its own Taiwan name rather
 -- than inventing one: [Mild Spices] is item 2678 and the game already knows
 -- what it is called.
+local function lookupBracket(name)
+    local id = IDI[name]
+    if id then
+        local tw = official("I", id)
+        if tw and tw ~= "" then return tw end
+    end
+    id = IDQ[name]
+    if id then
+        local tw = official("Q", id)
+        if tw and tw ~= "" then return tw end
+    end
+    return BRACKET[name]
+end
+
 local function bracketNames(s)
     if not s:find("[", 1, true) then return s end
     return (s:gsub("%[([^%]\n]+)%]", function(inner)
         if not inner:find("%a%a") then return nil end
-        local id = IDI[inner]
-        if id then
-            local tw = official("I", id)
-            if tw and tw ~= "" then return "[" .. tw .. "]" end
+
+        -- The bracket often carries RXP's colour markup inside it. The name is
+        -- what the tables are keyed on; the markup goes back on afterwards.
+        local pre, core, post = inner:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
+        if not core or core == "" then pre, core, post = "", inner, "" end
+
+        local lookup = lookupBracket
+        local tw = lookup(core)
+        if tw then return "[" .. pre .. tw .. post .. "]" end
+
+        -- "[Claw (Rank 4)]" and "[Grimoire of Sacrifice (Rank 1)]": the rank is
+        -- not part of the name the client knows, so it comes off for the
+        -- lookup and goes back on afterwards.
+        local base, suffix = core:match("^(.-)%s*(%b())$")
+        if base and base ~= "" then
+            tw = lookup(base)
+            if tw then return "[" .. pre .. tw .. " " .. suffix .. post .. "]" end
         end
-        id = IDQ[inner]
-        if id then
-            local tw = official("Q", id)
-            if tw and tw ~= "" then return "[" .. tw .. "]" end
+
+        -- Not in any table.  A word-by-word sweep is allowed here only if it
+        -- leaves no English behind, for the reason given in sweepEnglish.
+        local swept = sweepEnglish(core)
+        if swept ~= core and not swept:find("%a%a") then
+            return "[" .. pre .. swept .. post .. "]"
         end
+        return nil
+    end))
+end
+
+-- RXP's own zhCN guides leave words inside brackets untranslated, and those
+-- half-finished names came straight into the whole-line tables with them:
+-- "[Teleport: 幽暗城]", "[Gyromast's 鑰匙]".  The English line is right here
+-- and its brackets are in the same order, so the name is looked up from the
+-- English rather than guessed at from the half-translated Chinese.
+local function reBracket(english, translated)
+    if not (english:find("[", 1, true) and translated:find("[", 1, true)) then
+        return translated
+    end
+    local en = {}
+    for inner in english:gmatch("%[([^%]\n]+)%]") do
+        en[#en + 1] = inner:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+    end
+    if #en == 0 then return translated end
+    local k = 0
+    return (translated:gsub("%[([^%]\n]+)%]", function(inner)
+        k = k + 1
+        -- only a bracket that still carries English is in question
+        if not inner:find("%a%a") then return nil end
+        local source = en[k]
+        if not source then return nil end
+        local tw = lookupBracket(source)
+        if not tw then
+            local base, suffix = source:match("^(.-)%s*(%b())$")
+            if base and base ~= "" then
+                local t = lookupBracket(base)
+                if t then tw = t .. " " .. suffix end
+            end
+        end
+        if tw then return "[" .. tw .. "]" end
         return nil
     end))
 end
@@ -1073,6 +1169,7 @@ local function translateOne(text)
             w = sweepEnglish(w)
             w = star .. fixNames(w)
             if ns.Convert then w = ns.Convert(w) end
+            w = reBracket(stripped, w)
             local out = icons .. joinWords(bracketNames(w))
             if lead ~= "" or trail ~= "" then out = lead .. out .. trail end
             harvest(text, out, h)
@@ -1161,6 +1258,7 @@ ns.EnCounts = {
     namefix = nNfix + nNfixS, rules = nRules,
     names = nNames, names2 = nNames2, frag = nFrag,
     quest = nIdq, objective = nIdo, item = nIdi, zone = nZone,
+    bracket = nBrack,
 }
 
 ----------------------------------------------------------------------
